@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "project": "journal",
+  "date": "2026-11-21",
+  "operation_id": "journal:2026-11-21",
+  "phase": "published",
+  "status": "passed_current_publication",
+  "completed_at_utc": "2026-11-23T07:56:44Z",
+  "theme": "蓝光 LOV2 变构开关：从半胱氨酸加合物到谷氨酰胺杠杆与 Jα 螺旋超快解折叠",
+  "bundle_sha256": "a39df69427a5ca9074c66fe248ae6968e856313b6912973b390e2778674669b4",
+  "commit_sha": "e7a4650ae5a2f5e02e48696c8f4863e735731390",
+  "papers": [
+    {
+      "title": "Structural basis of a phototropin light switch",
+      "doi": "10.1126/science.1086810"
+    },
+    {
+      "title": "Unfolding of the C-Terminal Jα Helix in the LOV2 Photoreceptor Domain Observed by Time-Resolved Vibrational Spectroscopy",
+      "doi": "10.1021/acs.jpclett.6b01484"
+    },
+    {
+      "title": "Unraveling the Mechanism of a LOV Domain Optogenetic Sensor: A Glutamine Lever Induces Unfolding of the Jα Helix",
+      "doi": "10.1021/acschembio.0c00543"
+    }
+  ]
+}
