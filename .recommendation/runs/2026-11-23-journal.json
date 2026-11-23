@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "project": "journal",
+  "date": "2026-11-23",
+  "operation_id": "journal:2026-11-23",
+  "phase": "published",
+  "status": "passed_current_publication",
+  "completed_at_utc": "2026-11-23T07:56:44Z",
+  "theme": "通道视紫红质的光门控机制：从晶体结构、统一光循环到飞秒 X 射线激光早期形变",
+  "bundle_sha256": "e9df539d4bf04891299fd476161633789742704f21f6148b2612aa55a56d09f9",
+  "commit_sha": "616dc1137d85e36145a87a14169d6fad548e61c8",
+  "papers": [
+    {
+      "title": "Crystal structure of the channelrhodopsin light-gated cation channel",
+      "doi": "10.1038/nature10870"
+    },
+    {
+      "title": "Unifying photocycle model for light adaptation and temporal evolution of cation conductance in channelrhodopsin-2",
+      "doi": "10.1073/pnas.1818707116"
+    },
+    {
+      "title": "Time-resolved serial femtosecond crystallography reveals early structural changes in channelrhodopsin",
+      "doi": "10.7554/elife.62389"
+    }
+  ]
+}
