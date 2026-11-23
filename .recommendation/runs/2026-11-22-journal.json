@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "project": "journal",
+  "date": "2026-11-22",
+  "operation_id": "journal:2026-11-22",
+  "phase": "published",
+  "status": "passed_current_publication",
+  "completed_at_utc": "2026-11-23T07:56:44Z",
+  "theme": "非天然血红素酶的卡宾转移催化：从 P450 环丙烷化、铁-卡宾中间体捕获到 sp³ C–H 官能团化",
+  "bundle_sha256": "d7dd13473f698b213485b4c2cb658575d7362f4c6b66c7fe1929d73d0e202fb0",
+  "commit_sha": "25a464b94ca484de2dc982550cde844368509a48",
+  "papers": [
+    {
+      "title": "Olefin cyclopropanation via carbene transfer catalyzed by engineered cytochrome P450 enzymes",
+      "doi": "10.1126/science.1231434"
+    },
+    {
+      "title": "Catalytic iron-carbene intermediate revealed in a cytochrome c carbene transferase",
+      "doi": "10.1073/pnas.1807027115"
+    },
+    {
+      "title": "Enzymatic assembly of carbon-carbon bonds via iron-catalysed sp3 C-H functionalization",
+      "doi": "10.1038/s41586-018-0808-5"
+    }
+  ]
+}
