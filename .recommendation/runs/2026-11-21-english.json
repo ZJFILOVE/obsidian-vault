@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "project": "english",
+  "date": "2026-11-21",
+  "operation_id": "english:2026-11-21",
+  "status": "passed_current_publication",
+  "recorded_at_utc": "2026-11-23T08:00:01Z",
+  "bundle_sha256": "032246bb1395f3576f04c1b72253161aadfb48c72bb670fb2290ecd73e5306bf",
+  "commit_sha": "67dd86130cf87932b9cbbb0aca2c807999e5d058",
+  "selection": {
+    "title": "Silicon Valley",
+    "source_url": "https://www.hbomax.com/show/b4583939-e39f-4b5c-822d-5b6cc186172d",
+    "source": "HBO Max",
+    "component": "weekly_tv"
+  }
+}
