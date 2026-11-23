@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "project": "english",
+  "date": "2026-11-22",
+  "operation_id": "english:2026-11-22",
+  "status": "passed_current_publication",
+  "recorded_at_utc": "2026-11-23T08:00:01Z",
+  "bundle_sha256": "225c8a3decfe9a4abf94235771e8bf31397ed3916bfda4972853a799d672b884",
+  "commit_sha": "60d41a6e6790b08a17c87cd46dc2c8054369d9a3",
+  "selection": {
+    "title": "689 — Doktoro Esperanto",
+    "source_url": "https://99percentinvisible.org/episode/689-doktoro-esperanto/",
+    "source": "99% Invisible",
+    "component": "weekly"
+  }
+}
