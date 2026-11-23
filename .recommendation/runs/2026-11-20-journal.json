@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "project": "journal",
+  "date": "2026-11-20",
+  "operation_id": "journal:2026-11-20",
+  "phase": "published",
+  "status": "passed_current_publication",
+  "completed_at_utc": "2026-11-23T07:56:44Z",
+  "theme": "蛋白质语言模型与生成式进化：从跨家族序列生成、零样本抗体进化到多模态演化模拟",
+  "bundle_sha256": "1199c0efa10c3819d0a4573beb7e58a3323c43e6d13d13c6dfacce076a9ee8d8",
+  "commit_sha": "2a5912fb10140c412890f451658a22b57fa84c5c",
+  "papers": [
+    {
+      "title": "Large language models generate functional protein sequences across diverse families",
+      "doi": "10.1038/s41587-022-01618-2"
+    },
+    {
+      "title": "Efficient evolution of human antibodies from general protein language models",
+      "doi": "10.1038/s41587-023-01763-2"
+    },
+    {
+      "title": "Simulating 500 million years of evolution with a language model",
+      "doi": "10.1126/science.ads0018"
+    }
+  ]
+}
