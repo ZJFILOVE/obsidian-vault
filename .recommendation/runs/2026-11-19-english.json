@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "project": "english",
+  "date": "2026-11-19",
+  "operation_id": "english:2026-11-19",
+  "status": "passed_current_publication",
+  "recorded_at_utc": "2026-11-23T08:00:01Z",
+  "bundle_sha256": "41ea09ece39a8db6e6f6c59820cc9fa338a48086d13546da3976b2c5f68e686e",
+  "commit_sha": "69f19dfd3f1c30799480180ba4ace18158b80f4b",
+  "selection": {
+    "title": "What are interest rates?",
+    "source_url": "https://www.bankofengland.co.uk/explainers/what-are-interest-rates",
+    "source": "Bank of England",
+    "component": "daily"
+  }
+}
