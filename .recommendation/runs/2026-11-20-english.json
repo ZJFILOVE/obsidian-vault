@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "project": "english",
+  "date": "2026-11-20",
+  "operation_id": "english:2026-11-20",
+  "status": "passed_current_publication",
+  "recorded_at_utc": "2026-11-23T08:00:01Z",
+  "bundle_sha256": "2926d0485010948ce505be28b3eee3f8c2af05ebbc212dbae41fa5e8e6c2ca78",
+  "commit_sha": "a891087ee78e3e2e854200c5a86b3d5a0c53149c",
+  "selection": {
+    "title": "How Measurement Science Helped Save Firefighting Planes",
+    "source_url": "https://www.nist.gov/blogs/taking-measure/how-measurement-science-helped-save-firefighting-planes",
+    "source": "NIST",
+    "component": "daily"
+  }
+}
