@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "project": "english",
+  "date": "2026-11-23",
+  "operation_id": "english:2026-11-23",
+  "status": "passed_current_publication",
+  "recorded_at_utc": "2026-11-23T08:00:01Z",
+  "bundle_sha256": "88de2395adc2ac851b76c59f7db65bf603460dc2f42a7682fa31bc3a10aa68d1",
+  "commit_sha": "e64010d28a67e59d5177a3c60824fe259dccf4fd",
+  "selection": {
+    "title": "Octopuses keep surprising us – here are eight examples how",
+    "source_url": "https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us-here-are-eight-examples-how.html",
+    "source": "Natural History Museum, London",
+    "component": "daily"
+  }
+}
