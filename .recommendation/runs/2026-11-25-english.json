@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "project": "english",
+  "date": "2026-11-25",
+  "operation_id": "english:2026-11-25",
+  "status": "passed_current_publication",
+  "recorded_at_utc": "2026-11-28T01:40:00Z",
+  "bundle_sha256": "41a651465efaefe0d1bc5ffe2931364f3cec800a9964f53836ef8570a80221a1",
+  "commit_sha": "9ddcbd5a203b112c498994c7c731206f5a213ca1",
+  "selection": {
+    "title": "The Incredible, Elegant DNA Repair System Makes Gene Editing Work",
+    "source_url": "https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123/",
+    "source": "Quanta Magazine",
+    "component": "daily"
+  }
+}
