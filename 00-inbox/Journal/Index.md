@@ -4,6 +4,7 @@ tags: [journal]
 ---
 # Journal 文献精选
 <!-- AUTO:START -->
+- [[00-inbox/Journal/2026-11-27|2026-11-27 · 全原子生物分子建模与设计：从 RoseTTAFold All-Atom、AlphaFold 3 扩散预测到 LigandMPNN 配体感知序列设计]] — 3 篇；精读 Dauparas et al. 2025。
 - [[00-inbox/Journal/2026-11-26|2026-11-26 · 光合系统 II 水裂解的飞秒 X 射线电影：从无辐射损伤基态、Kok 循环中间态到 O–O 键形成结构证据]] — 3 篇；精读 Bhowmick et al. 2023。
 - [[00-inbox/Journal/2026-11-25|2026-11-25 · 从头设计配体与多肽结合蛋白：从 β-桶荧光激活、van der Mer 结合基元到生物活性螺旋肽高亲和力捕获]] — 3 篇；精读 Polizzi et al. 2020。
 - [[00-inbox/Journal/2026-11-24|2026-11-24 · 光遗传学胞内信号与相分离调控：从 PhyB-PIF、CRY2-CIB1 异二聚化到 optoDroplet 液液相分离]] — 3 篇；精读 Shin et al. 2017。
