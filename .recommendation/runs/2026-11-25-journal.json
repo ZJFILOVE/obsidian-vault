@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "project": "journal",
+  "date": "2026-11-25",
+  "operation_id": "journal:2026-11-25",
+  "phase": "published",
+  "status": "passed_current_publication",
+  "completed_at_utc": "2026-11-28T01:33:06Z",
+  "theme": "从头设计配体与多肽结合蛋白：从 β-桶荧光激活、van der Mer 结合基元到生物活性螺旋肽高亲和力捕获",
+  "bundle_sha256": "eed21c5299f01aefbdd45b470f95ab722c1ff2f1cfca7bb74f0eb6bc20ffedd3",
+  "commit_sha": "29affea5f8bb49290c1923972a7c19e8062bfc22",
+  "papers": [
+    {
+      "title": "De novo design of a fluorescence-activating β-barrel",
+      "doi": "10.1038/s41586-018-0509-0"
+    },
+    {
+      "title": "A defined structural unit enables de novo design of small-molecule–binding proteins",
+      "doi": "10.1126/science.abb8330"
+    },
+    {
+      "title": "De novo design of high-affinity binders of bioactive helical peptides",
+      "doi": "10.1038/s41586-023-06953-1"
+    }
+  ]
+}
