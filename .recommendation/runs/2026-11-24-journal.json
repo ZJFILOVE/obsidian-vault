@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "project": "journal",
+  "date": "2026-11-24",
+  "operation_id": "journal:2026-11-24",
+  "phase": "published",
+  "status": "passed_current_publication",
+  "completed_at_utc": "2026-11-28T01:33:06Z",
+  "theme": "光遗传学胞内信号与相分离调控：从 PhyB-PIF、CRY2-CIB1 异二聚化到 optoDroplet 液液相分离",
+  "bundle_sha256": "50f24b49c6c7c8f01d514bd81c31374eabee21dc4328163aa8539bdbcc23646a",
+  "commit_sha": "b839f6e36bc50d0666419a7f48d8cea63643ebbd",
+  "papers": [
+    {
+      "title": "Spatiotemporal control of cell signalling using a light-switchable protein interaction",
+      "doi": "10.1038/nature08446"
+    },
+    {
+      "title": "Rapid blue-light–mediated induction of protein interactions in living cells",
+      "doi": "10.1038/nmeth.1524"
+    },
+    {
+      "title": "Spatiotemporal Control of Intracellular Phase Transitions Using Light-Activated optoDroplets",
+      "doi": "10.1016/j.cell.2016.11.054"
+    }
+  ]
+}
