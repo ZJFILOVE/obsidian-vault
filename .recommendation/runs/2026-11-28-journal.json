@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "project": "journal",
+  "date": "2026-11-28",
+  "operation_id": "journal:2026-11-28",
+  "phase": "published",
+  "status": "passed_current_publication",
+  "completed_at_utc": "2026-11-28T01:33:06Z",
+  "theme": "可逆光开关荧光蛋白的顺反异构与质子转移：从早期晶体机制、飞秒激发态扭曲到微秒级完整开关轨迹",
+  "bundle_sha256": "9e1cfbb42efb24852c34325b559de098c68d15fa2900238afd91520b2c80e340",
+  "commit_sha": "4ce027887eb2c611f28709c1d27947013e140523",
+  "papers": [
+    {
+      "title": "Structure and mechanism of the reversible photoswitch of a fluorescent protein",
+      "doi": "10.1073/pnas.0502772102"
+    },
+    {
+      "title": "Chromophore twisting in the excited state of a photoswitchable fluorescent protein captured by time-resolved serial femtosecond crystallography",
+      "doi": "10.1038/nchem.2853"
+    },
+    {
+      "title": "Photoswitching mechanism of a fluorescent protein revealed by time-resolved crystallography and transient absorption spectroscopy",
+      "doi": "10.1038/s41467-020-14537-0"
+    }
+  ]
+}
