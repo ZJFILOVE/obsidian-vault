@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "project": "journal",
+  "date": "2026-11-27",
+  "operation_id": "journal:2026-11-27",
+  "phase": "published",
+  "status": "passed_current_publication",
+  "completed_at_utc": "2026-11-28T01:33:06Z",
+  "theme": "全原子生物分子建模与设计：从 RoseTTAFold All-Atom、AlphaFold 3 扩散预测到 LigandMPNN 配体感知序列设计",
+  "bundle_sha256": "b493cf85e770ef8c99e56606c0806f7ecfa4912428ff3e0fe5cf862ae14d0455",
+  "commit_sha": "d3cd37436ceb3857d23105a9943f0901b312052e",
+  "papers": [
+    {
+      "title": "Generalized biomolecular modeling and design with RoseTTAFold All-Atom",
+      "doi": "10.1126/science.adl2528"
+    },
+    {
+      "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+      "doi": "10.1038/s41586-024-07487-w"
+    },
+    {
+      "title": "Atomic context-conditioned protein sequence design using LigandMPNN",
+      "doi": "10.1038/s41592-025-02626-1"
+    }
+  ]
+}
