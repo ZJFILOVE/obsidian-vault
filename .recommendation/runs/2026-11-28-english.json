@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "project": "english",
+  "date": "2026-11-28",
+  "operation_id": "english:2026-11-28",
+  "status": "passed_current_publication",
+  "recorded_at_utc": "2026-11-28T01:40:00Z",
+  "bundle_sha256": "b23200eeabb8120a2a09c3b59bb0b6c010ffa98786b3e20911f18c90c7f59165",
+  "commit_sha": "5bb4eb599a725e4342f632ab5e3dd447cbfca9a8",
+  "selection": {
+    "title": "Succession",
+    "source_url": "https://www.hbomax.com/shows/succession/a8484031-f244-4661-9fb7-0932bd1ba872",
+    "source": "HBO Max",
+    "component": "weekly-tv"
+  }
+}
