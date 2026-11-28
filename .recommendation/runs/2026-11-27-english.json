@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "project": "english",
+  "date": "2026-11-27",
+  "operation_id": "english:2026-11-27",
+  "status": "passed_current_publication",
+  "recorded_at_utc": "2026-11-28T01:40:00Z",
+  "bundle_sha256": "4b689d77abf9275110a27214fa62553987ac24b02a8b3428be4f8af6464d2f1c",
+  "commit_sha": "a4fd160328bcdaca1058bb0eb9e63b0ea404582d",
+  "selection": {
+    "title": "3 Questions: Tackling energy challenges in a changing world",
+    "source_url": "https://news.mit.edu/2026/3-questions-tackling-energy-challenges-changing-world-1124",
+    "source": "MIT News",
+    "component": "daily"
+  }
+}
