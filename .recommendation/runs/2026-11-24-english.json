@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "project": "english",
+  "date": "2026-11-24",
+  "operation_id": "english:2026-11-24",
+  "status": "passed_current_publication",
+  "recorded_at_utc": "2026-11-28T01:40:00Z",
+  "bundle_sha256": "28df196ed5455bfdffb31a79fd0f3185336389ca6a4a9184bc3d44d0ca2886e7",
+  "commit_sha": "f8caf99f8d44844658c7fd6aba3e4f3d10f26bc2",
+  "selection": {
+    "title": "Bioluminescence: light in the dark",
+    "source_url": "https://www.nhm.ac.uk/discover/what-is-bioluminescence.html",
+    "source": "Natural History Museum, London",
+    "component": "daily"
+  }
+}
