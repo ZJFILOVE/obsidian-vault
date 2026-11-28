@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "project": "news-youtube-reddit",
+  "date": "2026-11-28",
+  "operation_id": "news-youtube-reddit:2026-11-28",
+  "status": "passed_current_publication",
+  "recorded_at_utc": "2026-11-28T01:36:35Z",
+  "bundle_sha256": "bb912b803352ecc1a76724dc916f7a18d49f76a3475a788946e105cca2f905bf",
+  "commit_sha": "584980a1f444e9b6cda0293abc9799b118a86049",
+  "counts": {
+    "news": 4,
+    "youtube": 5,
+    "reddit": 10
+  }
+}
