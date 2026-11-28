@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "project": "music",
+  "date": "2026-11-26",
+  "operation_id": "music:2026-11-26",
+  "status": "passed_current_publication",
+  "recorded_at": "2026-11-28T01:44:44Z",
+  "bundle": {
+    "path": ".recommendation/transactions/music/2026-11-26.json",
+    "bundle_sha256": "3dfbe676c0c808226209b8fc6db1263705c00e1d25cb241ffe8ebac735c5bf75",
+    "plan_sha256": "942c971fc0333b5a1a2f4df088b95b74baf91187df92539d7aa418d52590c43c"
+  },
+  "commits": {
+    "music_daily": "87f6e9389b25a0af50206daf59f9074c2c84a018",
+    "obsidian_vault": "86124f490b915e9da6c40e569befdb2e3f0559ef"
+  },
+  "track_ids": [
+    "965771855",
+    "1440838060",
+    "1476740045",
+    "1544573393",
+    "258198956"
+  ],
+  "verification": "apple_music_live_catalog_cn"
+}
