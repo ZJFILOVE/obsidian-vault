@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "project": "journal",
+  "date": "2026-11-26",
+  "operation_id": "journal:2026-11-26",
+  "phase": "published",
+  "status": "passed_current_publication",
+  "completed_at_utc": "2026-11-28T01:33:06Z",
+  "theme": "光合系统 II 水裂解的飞秒 X 射线电影：从无辐射损伤基态、Kok 循环中间态到 O–O 键形成结构证据",
+  "bundle_sha256": "00e40acd4f4889f33c524e55ccb028cdba5bb29a68dddb747e99d0e82f9bc810",
+  "commit_sha": "32cec037a6601f6cd966668da1098c867cf8ec69",
+  "papers": [
+    {
+      "title": "Native structure of photosystem II at 1.95 Å resolution viewed by femtosecond X-ray pulses",
+      "doi": "10.1038/nature13991"
+    },
+    {
+      "title": "Structures of the intermediates of Kok’s photosynthetic water oxidation clock",
+      "doi": "10.1038/s41586-018-0681-2"
+    },
+    {
+      "title": "Structural evidence for intermediates during O2 formation in photosystem II",
+      "doi": "10.1038/s41586-023-06038-z"
+    }
+  ]
+}
