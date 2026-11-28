@@ -1,0 +1,5298 @@
+{
+  "part": 1,
+  "sectors": [
+    {
+      "l1Id": "new-energy",
+      "l1Name": "新能源与电力设备",
+      "l1Order": 1,
+      "l1Summary": "围绕全球能源脱碳转型与新型电力系统重构，覆盖光伏、锂电储能、风电、特高压电网、核电燃机及绿氢装备的全产业链制造与运营。",
+      "subsectors": [
+        {
+          "l2Id": "photovoltaics",
+          "l2Name": "光伏产业链",
+          "l2Order": 1,
+          "l2Summary": "从高纯晶硅、单晶拉棒切片、高效电池组件到逆变器、核心设备与电站运营的完整光电转换价值链。",
+          "segments": [
+            {
+              "id": "pv-polysilicon",
+              "l3Name": "多晶硅料与工业硅",
+              "chainPosition": "上游原材料",
+              "chainOrder": 1,
+              "summary": "光伏产业链最上游的高能耗化工提纯环节，具备极强的规模效应、电价成本壁垒与显著的供需周期弹性。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "600438.SH",
+                  "name": "通威股份",
+                  "note": "全球高纯晶硅与高效电池片双龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "603260.SH",
+                  "name": "合盛硅业",
+                  "note": "全球工业硅与有机硅一体化规模霸主"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "03800.HK",
+                  "name": "协鑫科技",
+                  "note": "FBR硅烷流化床颗粒硅低碳工艺龙头"
+                },
+                {
+                  "market": "US",
+                  "ticker": "DQ",
+                  "name": "大全新能源 (Daqo New Energy)",
+                  "note": "低成本高纯度N型多晶硅核心供应商"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "WCH.DE",
+                  "name": "瓦克化学 (Wacker Chemie)",
+                  "note": "德国半导体级与太阳能级超纯多晶硅标杆"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "4063.T",
+                  "name": "信越化学工业 (Shin-Etsu Chemical)",
+                  "note": "金属硅及半导体级硅材料全球技术标杆"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "456040.KS",
+                  "name": "OCI Holdings",
+                  "note": "韩国非中国供应链多晶硅核心供应商"
+                }
+              ]
+            },
+            {
+              "id": "pv-wafers-consumables",
+              "l3Name": "单晶硅片与金刚线/石英坩埚耗材",
+              "chainPosition": "上游晶体加工与耗材",
+              "chainOrder": 2,
+              "summary": "通过直拉单晶(CZ)与金刚线薄片化切割将硅料制成N型大尺寸硅片，高纯石英砂坩埚与钨丝金刚线决定拉晶良率与非硅成本。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "601012.SH",
+                  "name": "隆基绿能",
+                  "note": "全球单晶硅片与BC组件技术引领者"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002129.SZ",
+                  "name": "TCL中环",
+                  "note": "G12大尺寸N型单晶硅片全球双寡头之一"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "603688.SH",
+                  "name": "石英股份",
+                  "note": "高纯石英砂及光伏半导体石英制品核心龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300700.SZ",
+                  "name": "岱勒新材",
+                  "note": "电镀金刚石线规模制造龙头（同业代表：美畅股份(300861.SZ)）"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "BEKB.BR",
+                  "name": "贝卡尔特 (Bekaert)",
+                  "note": "比利时全球特种钢丝与切割线材技术先驱"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "5384.T",
+                  "name": "Fujimi Incorporated",
+                  "note": "日本晶圆精密研磨切片耗材隐形冠军"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "010060.KS",
+                  "name": "OCI Company",
+                  "note": "韩国精细硅材料与特种炭素石英配套供应商"
+                }
+              ]
+            },
+            {
+              "id": "pv-cells-silver-paste",
+              "l3Name": "光伏电池片(TOPCon/HJT/BC)与导电银浆",
+              "chainPosition": "中游光电转换核心",
+              "chainOrder": 3,
+              "summary": "光伏技术迭代最核心战场，围绕TOPCon、HJT异质结、xBC背接触电池转换效率突破及低温/激光烧结导电银浆降本展开竞争。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "002865.SZ",
+                  "name": "钧达股份",
+                  "note": "专业化N型TOPCon高效电池片出货龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "600732.SH",
+                  "name": "爱旭股份",
+                  "note": "ABC背接触无银化高效电池技术先锋"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300842.SZ",
+                  "name": "帝科股份",
+                  "note": "TOPCon与BC光伏导电银浆核心龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688503.SH",
+                  "name": "聚和材料",
+                  "note": "全球光伏正面导电银浆市占率领先企业"
+                },
+                {
+                  "market": "US",
+                  "ticker": "FSLR",
+                  "name": "第一太阳能 (First Solar)",
+                  "note": "美国本土CdTe碲化镉薄膜光伏电池组件霸主"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "5711.T",
+                  "name": "三菱综合材料 (Mitsubishi Materials)",
+                  "note": "高纯电子银粉及电子浆料上游技术标杆"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "009830.KS",
+                  "name": "韩华思路信 (Hanwha Solutions",
+                  "note": "欧美市场N型电池组件一体化核心玩家（同业代表：Qcells)）"
+                }
+              ]
+            },
+            {
+              "id": "pv-modules-auxiliary",
+              "l3Name": "光伏组件与辅材(光伏玻璃/胶膜/边框背板)",
+              "chainPosition": "中游集成与封装材料",
+              "chainOrder": 4,
+              "summary": "组件端比拼全球渠道品牌与融资可贷性(Bankability)，EVA/POE胶膜与光伏压延玻璃则以配方工艺和窑炉规模构筑高集中度。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "688223.SH",
+                  "name": "晶科能源",
+                  "note": "全球N型TOPCon光伏组件出货领军企业"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "603806.SH",
+                  "name": "福斯特",
+                  "note": "全球光伏EVA/POE封装胶膜绝对寡头(市占超50%)"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "00968.HK",
+                  "name": "信义光能",
+                  "note": "全球超白光伏压延玻璃与太阳能电站双龙头"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "06865.HK",
+                  "name": "福莱特玻璃 (A股601865.SH)",
+                  "note": "大窑炉低成本光伏玻璃寡头之一"
+                },
+                {
+                  "market": "US",
+                  "ticker": "CSIQ",
+                  "name": "阿特斯阳光电力 (Canadian Solar, A股688472.SH)",
+                  "note": "全球化组件渠道与大储集成领先巨头"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "SGO.PA",
+                  "name": "圣戈班 (Saint-Gobain)",
+                  "note": "法国特种建筑光伏BIPV与功能玻璃全球巨头"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "5201.T",
+                  "name": "艾杰旭 (AGC Inc.)",
+                  "note": "BIPV光伏建筑一体化及钙钛矿封装特种玻璃先锋"
+                }
+              ]
+            },
+            {
+              "id": "pv-inverters-trackers",
+              "l3Name": "光伏逆变器与智能跟踪支架",
+              "chainPosition": "中下游电力电子与系统部件",
+              "chainOrder": 5,
+              "summary": "光伏系统的“大脑”与“骨骼”，逆变器兼具电力电子技术、电网并网认证与全球售后渠道高壁垒，是产业链ROE与现金流最优环节。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "300274.SZ",
+                  "name": "阳光电源",
+                  "note": "全球光伏逆变器与大型储能系统双料霸主"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "605117.SH",
+                  "name": "德业股份",
+                  "note": "新兴市场户用光储混合逆变器高盈利标杆"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688408.SH",
+                  "name": "中信博",
+                  "note": "全球智能光伏跟踪支架系统核心龙头"
+                },
+                {
+                  "market": "US",
+                  "ticker": "ENPH",
+                  "name": "Enphase Energy",
+                  "note": "北美户用微型逆变器与家庭能源管理龙头"
+                },
+                {
+                  "market": "US",
+                  "ticker": "NXT",
+                  "name": "Nextracker",
+                  "note": "全球市占率第一的公用事业级智能光伏跟踪支架商"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "S92.DE",
+                  "name": "SMA Solar Technology",
+                  "note": "德国老牌组串与集中式光伏逆变器龙头"
+                }
+              ]
+            },
+            {
+              "id": "pv-manufacturing-equipment",
+              "l3Name": "光伏核心制造设备(长晶/丝印/镀膜)",
+              "chainPosition": "上游核心装备",
+              "chainOrder": 6,
+              "summary": "受益于硅片大尺寸化与TOPCon/HJT/BC/钙钛矿每次技术路线更迭的“卖铲人”，技术绑定头部大厂研发周期。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "300316.SZ",
+                  "name": "晶盛机电",
+                  "note": "单晶硅生长炉与半导体长晶设备绝对龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300724.SZ",
+                  "name": "捷佳伟创",
+                  "note": "TOPCon/HJT/钙钛矿整线湿法与镀膜设备龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300751.SZ",
+                  "name": "迈为股份",
+                  "note": "光伏丝网印刷整线与HJT异质结PECVD设备霸主"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688516.SH",
+                  "name": "奥特维",
+                  "note": "光伏组件串焊机与硅片分选设备冠军"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "SMHN.DE",
+                  "name": "苏斯微纳 (SÜSS MicroTec)",
+                  "note": "德国精密光刻涂布与特种微结构工艺装备商"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6728.T",
+                  "name": "爱发科 (ULVAC)",
+                  "note": "真空薄膜沉积PVD/CVD设备重要技术先驱"
+                }
+              ]
+            },
+            {
+              "id": "pv-station-epc",
+              "l3Name": "光伏电站运营与分布式EPC",
+              "chainPosition": "下游开发与终端运营",
+              "chainOrder": 7,
+              "summary": "重资产长久期稳定现金流模式，核心竞争力在于低成本绿色融资、优质并网消纳资源获取与电力市场化交易能力。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "601877.SH",
+                  "name": "正泰电器",
+                  "note": "中国户用分布式光伏开发运营与低压电器双龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "000591.SZ",
+                  "name": "太阳能",
+                  "note": "中节能旗下大型集中式地面光伏电站投资运营商"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "03868.HK",
+                  "name": "信义能源",
+                  "note": "高分红纯大型地面光伏电站运营平台"
+                },
+                {
+                  "market": "US",
+                  "ticker": "NEE",
+                  "name": "NextEra Energy",
+                  "note": "全球最大风光储清洁能源公用事业与开发巨头"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "IBE.MC",
+                  "name": "伊维尔德罗拉 (Iberdrola)",
+                  "note": "欧洲最大清洁电力与全球光伏风电开发运营巨头"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "RWE.DE",
+                  "name": "莱茵集团 (RWE AG)",
+                  "note": "德国及欧美大型公用事业级风光储电站运营龙头"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "9519.T",
+                  "name": "RENOVA Inc.",
+                  "note": "日本本土光伏与生物质可再生能源独立开发商"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "l2Id": "lithium-storage",
+          "l2Name": "锂电与储能",
+          "l2Order": 2,
+          "l2Summary": "覆盖上游锂钴镍资源、四大主材(正极/负极/隔膜/电解液)、动力与储能电芯模组及固态电池前瞻体系。",
+          "segments": [
+            {
+              "id": "li-upstream-minerals",
+              "l3Name": "锂钴镍上游资源开发",
+              "chainPosition": "上游矿产资源",
+              "chainOrder": 1,
+              "summary": "掌控南美锂三角盐湖、澳洲硬岩锂辉石及印尼红土镍矿/刚果金铜钴矿，资源禀赋与提炼成本曲线位置决定穿越周期的盈利安全垫。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "002460.SZ",
+                  "name": "赣锋锂业",
+                  "note": "全球锂矿资源多元化布局与锂盐深加工一体化巨头(港股01772.HK)"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002466.SZ",
+                  "name": "天齐锂业",
+                  "note": "坐拥格林布什顶级锂辉石矿与SQM股权的资源龙头(港股09696.HK)"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "000792.SZ",
+                  "name": "盐湖股份",
+                  "note": "中国察尔汗盐湖低成本氯化锂与碳酸锂基石企业"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "603799.SH",
+                  "name": "华友钴业",
+                  "note": "印尼湿法镍钴冶炼与三元前驱体全球一体化龙头"
+                },
+                {
+                  "market": "US",
+                  "ticker": "ALB",
+                  "name": "美国雅保 (Albemarle)",
+                  "note": "全球最大锂化合物生产商与盐湖矿山双轮驱动巨头"
+                },
+                {
+                  "market": "US",
+                  "ticker": "SQM",
+                  "name": "智利化工矿业 (SQM)",
+                  "note": "智利阿塔卡马世界级低成本盐湖提锂寡头"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "ERA.PA",
+                  "name": "埃赫曼 (Eramet)",
+                  "note": "法国印尼镍矿与阿根廷Centenario盐湖提锂资源巨头"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "5713.T",
+                  "name": "住友金属矿山 (Sumitomo Metal Mining)",
+                  "note": "菲律宾与印尼镍钴精炼及车用电池材料先驱"
+                }
+              ]
+            },
+            {
+              "id": "li-cathode-materials",
+              "l3Name": "正极材料(磷酸铁锂/三元/锰铁锂)",
+              "chainPosition": "中游核心电池材料",
+              "chainOrder": 2,
+              "summary": "占锂电池成本比例最高的决定性主材，磷酸铁锂(LFP)高压实快充路线主导中国与储能，高镍三元(NCM/NCA)深耕高端长续航欧美市场。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "300919.SZ",
+                  "name": "湖南裕能",
+                  "note": "全球磷酸铁锂正极材料出货量绝对冠军"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688005.SH",
+                  "name": "容百科技",
+                  "note": "高镍三元与超高镍正极材料中国领军企业"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300073.SZ",
+                  "name": "当升科技",
+                  "note": "深度绑定海外日韩欧美车企的高端正极出口先锋"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "UMI.BR",
+                  "name": "优美科 (Umicore)",
+                  "note": "比利时欧洲本土电池正极材料与贵金属闭环回收龙头"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "5713.T",
+                  "name": "住友金属矿山 (Sumitomo Metal Mining)",
+                  "note": "松下与丰田体系NCA高镍正极核心供应商"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "247540.KQ",
+                  "name": "EcoPro BM",
+                  "note": "全球高镍NCA/NCM三元正极材料头部巨头"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "003670.KS",
+                  "name": "POSCO Future M",
+                  "note": "浦项制铁旗下正负极材料矿冶一体化龙头"
+                }
+              ]
+            },
+            {
+              "id": "li-anode-conductive",
+              "l3Name": "负极材料与导电剂(碳纳米管/炭黑)",
+              "chainPosition": "中游核心电池材料",
+              "chainOrder": 3,
+              "summary": "人造石墨凭石墨化自供率构筑成本护城河，硅碳/硅氧负极与单壁碳纳米管导电剂是提升快充倍率与能量密度的核心增量。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "603659.SH",
+                  "name": "璞泰来",
+                  "note": "高端人造石墨负极、涂覆隔膜与锂电设备平台龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "600884.SH",
+                  "name": "杉杉股份",
+                  "note": "人造石墨与快充硅基负极全球规模领先者"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "835185.BJ",
+                  "name": "贝特瑞",
+                  "note": "全球天然石墨、人造石墨与硅基负极出货冠军"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688116.SH",
+                  "name": "天奈科技",
+                  "note": "全球锂电碳纳米管(CNT)新型导电浆料龙头"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "IMR.PA",
+                  "name": "益瑞石 (Imerys)",
+                  "note": "法国全球高纯导电炭黑与特种石墨矿物巨头"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "4004.T",
+                  "name": "力森诺科 (Resonac Holdings)",
+                  "note": "高端石墨负极材料与半导体电材技术标杆"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "003670.KS",
+                  "name": "POSCO Future M",
+                  "note": "非中国供应链少数具备天然/人造石墨负极量产龙头"
+                }
+              ]
+            },
+            {
+              "id": "li-separators",
+              "l3Name": "锂电隔膜与涂覆材料",
+              "chainPosition": "中游核心电池材料",
+              "chainOrder": 4,
+              "summary": "四大主材中重资产设备壁垒与工艺良率分化最大的环节，超薄高强度湿法基膜叠加陶瓷/芳纶/PVDF涂覆构筑极高毛利护城河。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "002812.SZ",
+                  "name": "恩捷股份",
+                  "note": "全球湿法锂电隔膜产能与市占率绝对霸主"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300568.SZ",
+                  "name": "星源材质",
+                  "note": "干湿法隔膜并重及海外涂层专利授权龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002080.SZ",
+                  "name": "中材科技",
+                  "note": "玻纤风电叶片与锂电湿法涂覆隔膜双主业央企"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "SYENS.BR",
+                  "name": "世索科 (Syensqo)",
+                  "note": "比利时锂电隔膜涂覆与正极粘结剂特种PVDF全球霸主"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "3407.T",
+                  "name": "旭化成 (Asahi Kasei)",
+                  "note": "Hipore湿法与Celgard干法隔膜全球鼻祖"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "3402.T",
+                  "name": "东丽 (Toray Industries)",
+                  "note": "高安全性耐热芳纶涂覆隔膜技术领先者"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "361610.KS",
+                  "name": "SK IE Technology (SKIET)",
+                  "note": "韩国逐层拉伸高端湿法锂电隔膜代表企业"
+                }
+              ]
+            },
+            {
+              "id": "li-electrolyte-salts",
+              "l3Name": "电解液与六氟磷酸锂/新型锂盐添加剂",
+              "chainPosition": "中游核心电池材料",
+              "chainOrder": 5,
+              "summary": "锂电池的“血液”，决定高低温循环寿命与高电压匹配能力，核心盈利取决于六氟磷酸锂(LiPF6)、双氟磺酰亚胺锂(LiFSI)及溶剂垂直一体化。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "002709.SZ",
+                  "name": "天赐材料",
+                  "note": "液体六氟磷酸锂与LiFSI全产业链一体化全球寡头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300037.SZ",
+                  "name": "新宙邦",
+                  "note": "高端锂电电解液添加剂与有机氟化学品隐形冠军"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002407.SZ",
+                  "name": "多氟多",
+                  "note": "晶体六氟磷酸锂及钠电氟系材料规模代表"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "AKE.PA",
+                  "name": "阿科玛 (Arkema)",
+                  "note": "法国超纯LiFSI新型锂盐与氟聚合物欧洲龙头"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "4044.T",
+                  "name": "中央硝子 (Central Glass)",
+                  "note": "欧洲与北美高端车用电解液及氟系添加剂名企"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "4028.T",
+                  "name": "石原产业",
+                  "note": "日本高纯六氟磷酸锂及特种氟气化工代表（同业代表：关东电化工业(4047.T)）"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "348370.KQ",
+                  "name": "Enchem (亿恩科)",
+                  "note": "北美IRA合规产能布局最快的韩国电解液龙头"
+                }
+              ]
+            },
+            {
+              "id": "li-ev-battery-cells",
+              "l3Name": "动力电池电芯与PACK模组",
+              "chainPosition": "中下游核心制造",
+              "chainOrder": 6,
+              "summary": "新能源汽车心脏，集电化学研发、极限制造良率、规模采购议价与CTP/CTC结构创新于一体，全球呈现高度集中的龙头寡头格局。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "300750.SZ",
+                  "name": "宁德时代",
+                  "note": "全球动力电池与储能电芯市占率第一绝对霸主"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300014.SZ",
+                  "name": "亿纬锂能",
+                  "note": "消费锂原电池、大圆柱动力与大铁锂储能全能龙头"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "03931.HK",
+                  "name": "中创新航",
+                  "note": "中国排名前列的乘用车与储能锂电核心供应商"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002074.SZ",
+                  "name": "国轩高科",
+                  "note": "大众汽车战略入股的国际化磷酸铁锂动力电池商"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6752.T",
+                  "name": "松下控股 (Panasonic Holdings)",
+                  "note": "高能量密度圆柱动力电池鼻祖与特斯拉北美核心伙伴"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "373220.KS",
+                  "name": "LG新能源 (LG Energy Solution)",
+                  "note": "除中国外全球最大软包与圆柱动力电池巨头"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "006400.KS",
+                  "name": "三星SDI (Samsung SDI)",
+                  "note": "高端方形动力电池与全固态电池研发标杆"
+                }
+              ]
+            },
+            {
+              "id": "li-ess-integration-pcs",
+              "l3Name": "大储/工商业/户用储能系统与PCS变流器",
+              "chainPosition": "下游系统集成与应用",
+              "chainOrder": 7,
+              "summary": "解决风光间歇性与AI算力中心调峰刚需的关键设施，构网型(Grid-Forming)PCS变流器、EMS能量管理算法与海外电网服务构成核心溢价。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "300274.SZ",
+                  "name": "阳光电源",
+                  "note": "PowerTitan液冷大储集成系统全球出货与盈利标杆"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688411.SH",
+                  "name": "海博思创",
+                  "note": "国内电网侧大储集成与大功率储能PCS核心代表（同业代表：上能电气(300827.SZ)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688063.SH",
+                  "name": "派能科技",
+                  "note": "欧洲与全球户用低压储能电池系统代表企业"
+                },
+                {
+                  "market": "US",
+                  "ticker": "TSLA",
+                  "name": "特斯拉 (Tesla Megapack)",
+                  "note": "Megapack公用事业大储与Powerwall户储全球标杆"
+                },
+                {
+                  "market": "US",
+                  "ticker": "FLNC",
+                  "name": "Fluence Energy",
+                  "note": "西门子与AES合资孵化的欧美电网级储能集成与AI竞价软件龙头"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "WRT1V.HE",
+                  "name": "瓦锡兰 (Wärtsilä)",
+                  "note": "芬兰全球电网级储能系统集成与灵活性平衡电源巨头"
+                }
+              ]
+            },
+            {
+              "id": "li-equipment-solid-state",
+              "l3Name": "锂电设备与固态电池前瞻体系",
+              "chainPosition": "上游装备与下一代技术",
+              "chainOrder": 8,
+              "summary": "涵盖涂布、辊压、卷绕叠片与化成分容整线装备，并向干法电极、等静压与硫化物/氧化物全固态电池工艺加速演进。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "300450.SZ",
+                  "name": "先导智能",
+                  "note": "全球唯一具备锂电及全固态电池整线交付能力的装备龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688006.SH",
+                  "name": "杭可科技",
+                  "note": "锂电后段充放电机与高压化成分容设备全球领跑者"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300457.SZ",
+                  "name": "赢合科技",
+                  "note": "锂电前中段涂布辊压及卷绕叠片核心装备商"
+                },
+                {
+                  "market": "US",
+                  "ticker": "QS",
+                  "name": "QuantumScape",
+                  "note": "大众深度绑定的无负极陶瓷隔膜固态电池研发先驱"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "DUE.DE",
+                  "name": "杜尔集团 (Dürr AG)",
+                  "note": "德国双面同时涂布与干法电极高端锂电装备代表"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "5019.T",
+                  "name": "出光兴产 (Idemitsu Kosan)",
+                  "note": "携手丰田攻克硫化物全固态电解质量产的日本材料巨头"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "006400.KS",
+                  "name": "三星SDI (Samsung SDI)",
+                  "note": "全球硫化物全固态电池中试产线与车规量产领跑者"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "l2Id": "wind-power",
+          "l2Name": "风电产业链",
+          "l2Order": 3,
+          "l2Summary": "风机大型化与深远海化双轮驱动，涵盖海陆整机、玻纤碳纤叶片、海工管桩海缆及精密轴承铸锻件。",
+          "segments": [
+            {
+              "id": "wind-turbines-oem",
+              "l3Name": "陆风与海风整机",
+              "chainPosition": "中游整机集成",
+              "chainOrder": 1,
+              "summary": "风电产业链链主环节，双馈与半直驱大型化技术快速摊薄度电成本，海上风电高可靠性与新兴市场出海打开盈利修复空间。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "002202.SZ",
+                  "name": "金风科技 (港股02208.HK)",
+                  "note": "全球风电整机新增装机冠军与风电场开发龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "601615.SH",
+                  "name": "明阳智能",
+                  "note": "半直驱大兆瓦海上风电与漂浮式风机领军者"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300772.SZ",
+                  "name": "运达股份",
+                  "note": "陆风大型化成本控制与海外订单高增代表（同业代表：三一重能(688349.SH)）"
+                },
+                {
+                  "market": "US",
+                  "ticker": "GEV",
+                  "name": "GE Vernova",
+                  "note": "北美陆上风电整机霸主与全球电力装备巨头"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "VWS.CO",
+                  "name": "维斯塔斯 (Vestas Wind Systems)",
+                  "note": "丹麦除中国外全球最大海陆风电整机与运维龙头"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "ENR.DE",
+                  "name": "西门子能源 (Siemens Energy",
+                  "note": "欧洲海上风电整机累计装机绝对霸主（同业代表：Gamesa)）"
+                }
+              ]
+            },
+            {
+              "id": "wind-blades-composites",
+              "l3Name": "风电叶片与玻纤/碳纤维增强材料",
+              "chainPosition": "上游复合材料与部件",
+              "chainOrder": 2,
+              "summary": "随百米级海风叶片向更轻更强演进，高模量玻璃纤维与大丝束碳纤维拉挤主梁成为决定气动效率与载荷极限的核心材料壁垒。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "600176.SH",
+                  "name": "中国巨石",
+                  "note": "全球规模最大、成本最低的高模风电玻纤纱绝对寡头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002080.SZ",
+                  "name": "中材科技",
+                  "note": "国内风电叶片市占率第一与泰山玻纤一体化龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "600458.SH",
+                  "name": "时代新材",
+                  "note": "中车旗下高分子减振与大兆瓦海风叶片骨干企业"
+                },
+                {
+                  "market": "US",
+                  "ticker": "OC",
+                  "name": "欧文斯科宁 (Owens Corning)",
+                  "note": "北美玻璃纤维复合材料与工业保温材料巨头"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "GUR.SW",
+                  "name": "固瑞特 (Gurit Holding)",
+                  "note": "瑞士全球风电叶片芯材、结构胶与模具隐形冠军"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "3402.T",
+                  "name": "东丽 (Toray Industries)",
+                  "note": "超长海上风电叶片碳纤维拉挤梁全球核心材料商"
+                }
+              ]
+            },
+            {
+              "id": "wind-towers-subsea-cables",
+              "l3Name": "风电塔筒/海工管桩与深远海海缆",
+              "chainPosition": "中游海工与输电核心抗通缩环节",
+              "chainOrder": 3,
+              "summary": "海上风电抗通缩能力最强的双壁垒环节：超高压交直流海缆依赖码头岸线、立塔交联工艺与海试业绩，海工单桩导管架依赖深水自有码头。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "603606.SH",
+                  "name": "东方电缆",
+                  "note": "中国超高压交直流海底电缆与脐带缆技术壁垒标杆"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "600522.SH",
+                  "name": "中天科技",
+                  "note": "全球海缆总包、特高压导线与光通信综合龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002487.SZ",
+                  "name": "大金重工",
+                  "note": "率先大规模打入欧洲海风单桩与塔筒市场的出口龙头"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "PRY.MI",
+                  "name": "普睿司曼 (Prysmian)",
+                  "note": "意大利全球第一大海底高压直流海缆与特种光缆霸主"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "NKT.CO",
+                  "name": "NKT A/S",
+                  "note": "欧洲北海海上风电高压直流并网海缆核心双雄（同业代表：耐克森(NEX.PA)）"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "5802.T",
+                  "name": "住友电工 (Sumitomo Electric)",
+                  "note": "全球525kV高压直流海底电缆顶级寡头之一"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "112610.KS",
+                  "name": "CS Wind (重山风力)",
+                  "note": "全球产能布局最广的跨国风电塔筒与海工基础龙头"
+                }
+              ]
+            },
+            {
+              "id": "wind-bearings-castings",
+              "l3Name": "风电主轴/轴承/铸锻件与变流器",
+              "chainPosition": "上游精密机械与电控部件",
+              "chainOrder": 4,
+              "summary": "大兆瓦风机内部承受极端交变载荷的精密金属件与电控部件，大尺寸球墨铸铁轮毂底座与无软带主轴轴承具备显著规模与国产替代逻辑。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "603218.SH",
+                  "name": "日月股份",
+                  "note": "全球最大风电大型球墨铸铁件与核电铸件龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300850.SZ",
+                  "name": "新强联",
+                  "note": "大兆瓦风电主轴轴承与偏航变桨轴承国产替代先锋"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300443.SZ",
+                  "name": "金雷股份",
+                  "note": "全球风电锻造主轴与铸造主轴细分冠军"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "SKF-B.ST",
+                  "name": "斯凯孚 (SKF)",
+                  "note": "瑞典全球精密工业轴承与风电主轴轴承百年霸主"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "SHA0.DE",
+                  "name": "舍弗勒 (Schaeffler)",
+                  "note": "德国高端风电主轴齿轮箱轴承核心供应商"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6472.T",
+                  "name": "恩梯恩 (NTN)",
+                  "note": "日本精密风电主轴与增速机轴承核心供应商（同业代表：捷太格特(6473.T)）"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "l2Id": "grid-nuclear-hydrogen",
+          "l2Name": "氢能、核电与新型电网",
+          "l2Order": 4,
+          "l2Summary": "AI算力用电激增、欧美老旧电网改造与新能源并网催生的全球电力基础设施超级周期，涵盖特高压一次/二次设备、核电、燃机与绿氢。",
+          "segments": [
+            {
+              "id": "grid-uhv-primary",
+              "l3Name": "特高压与输变电一次设备(变压器/开关GIS)",
+              "chainPosition": "中游主网核心硬件",
+              "chainOrder": 1,
+              "summary": "负责电能升压、远距离特高压交直流传输与变电分配，取向硅钢电力变压器与高压组合电器(GIS)在全球缺电与电网升级中供不应求。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "002028.SZ",
+                  "name": "思源电气",
+                  "note": "民营高压开关GIS、变压器与海外电网出口标杆龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "600312.SH",
+                  "name": "平高电气",
+                  "note": "特高压百万伏级GIS组合电器与换流变国家队主力（同业代表：中国西电(601179.SH)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "600089.SH",
+                  "name": "特变电工",
+                  "note": "全球特高压变压器制造龙头与能源资源综合巨头"
+                },
+                {
+                  "market": "US",
+                  "ticker": "ETN",
+                  "name": "伊顿 (Eaton)",
+                  "note": "北美电气化配电变压器、开关柜与数据中心电力管理巨头"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "ENR.DE",
+                  "name": "西门子能源 (Siemens Energy)",
+                  "note": "全球特高压直流输电(HVDC)与大型电力变压器领军巨头"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6501.T",
+                  "name": "日立制作所 (Hitachi Energy)",
+                  "note": "收购ABB电网业务后稳居全球高压变压器与HVDC第一梯队"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "267260.KS",
+                  "name": "HD现代电气 (HD Hyundai Electric)",
+                  "note": "北美超高压电力变压器紧缺周期最大受益韩国龙头"
+                }
+              ]
+            },
+            {
+              "id": "grid-automation-meters",
+              "l3Name": "电网自动化/继电保护与智能电表",
+              "chainPosition": "中下游电网二次智能化",
+              "chainOrder": 2,
+              "summary": "新型电力系统的神经中枢，继电保护、能量管理系统(EMS/DMS)与智能电表保障高比例风光接入下的频率电压安全稳定。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "600406.SH",
+                  "name": "国电南瑞",
+                  "note": "中国电网调度自动化、继电保护与柔直换流阀绝对霸主"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "000400.SZ",
+                  "name": "许继电气",
+                  "note": "特高压直流输电换流阀控保系统与智能配用电核心龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "603556.SH",
+                  "name": "海兴电力",
+                  "note": "全球新兴市场与欧洲智能电表AMI系统出海冠军（同业代表：三星医疗(601567.SH)）"
+                },
+                {
+                  "market": "US",
+                  "ticker": "ITRI",
+                  "name": "Itron",
+                  "note": "北美公用事业智能电表网络与配网自动化龙头（同业代表：Hubbell(HUBB)）"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "SU.PA",
+                  "name": "施耐德电气 (Schneider Electric)",
+                  "note": "法国全球中低压配电智能化、微电网与能效软件霸主"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "ABBN.SW",
+                  "name": "ABB集团",
+                  "note": "瑞士全球配电自动化、断路器与电气保护核心巨头"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "010120.KS",
+                  "name": "LS Electric",
+                  "note": "韩国低压配电自动化与数据中心配电盘龙头"
+                }
+              ]
+            },
+            {
+              "id": "nuclear-power-equipment",
+              "l3Name": "核电主设备与核级阀门材料",
+              "chainPosition": "上游高安全壁垒装备",
+              "chainOrder": 3,
+              "summary": "受核安全许可证制度严格管控的寡头市场，涵盖三代压水堆(华龙一号/AP1000)反应堆压力容器、蒸汽发生器、核级阀门及SMR小型模块化反应堆。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "600875.SH",
+                  "name": "东方电气",
+                  "note": "核岛蒸汽发生器、常规岛汽轮发电机组与水电全能央企(01072.HK)"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "601727.SH",
+                  "name": "上海电气",
+                  "note": "核岛主设备堆内构件与控制棒驱动机构龙头(02727.HK)"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "000777.SZ",
+                  "name": "中核科技",
+                  "note": "中核集团旗下核级特种阀门核心上市平台"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002438.SZ",
+                  "name": "江苏神通",
+                  "note": "核电核级蝶阀球阀与乏燃料后处理设备细分冠军"
+                },
+                {
+                  "market": "US",
+                  "ticker": "BWXT",
+                  "name": "BWX Technologies",
+                  "note": "北美核反应堆核心部件、核海军动力与SMR制造垄断者"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "RR.L",
+                  "name": "罗尔斯·罗伊斯 (Rolls-Royce)",
+                  "note": "英国核潜艇动力霸主与欧洲小型模块化核反应堆(SMR)领跑者"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "7011.T",
+                  "name": "三菱重工 (Mitsubishi Heavy Industries)",
+                  "note": "日本压水堆核岛主设备与新一代革新轻水堆绝对主力"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "034020.KS",
+                  "name": "斗山能源 (Doosan Enerbility)",
+                  "note": "全球大型核岛锻件与欧美SMR反应堆核心代工制造中心"
+                }
+              ]
+            },
+            {
+              "id": "gas-turbines-distributed",
+              "l3Name": "燃气轮机与分布式发电装备",
+              "chainPosition": "中游高效调峰与自备电源",
+              "chainOrder": 4,
+              "summary": "AI数据中心缺电自建电源(Behind-the-Meter)与电网调峰核心利器，重型燃气轮机热端单晶涡轮叶片被誉为“现代工业皇冠上的明珠”。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "GEV",
+                  "name": "GE Vernova",
+                  "note": "全球重型燃气轮机与航改燃机市占率第一霸主"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "ENR.DE",
+                  "name": "西门子能源 (Siemens Energy)",
+                  "note": "全球HL级高效重型燃气轮机三大寡头之一"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "7011.T",
+                  "name": "三菱重工 (Mitsubishi Heavy Industries)",
+                  "note": "JAC系列高效率掺氢重型燃气轮机全球技术领导者"
+                },
+                {
+                  "market": "US",
+                  "ticker": "CAT",
+                  "name": "卡特彼勒 (Caterpillar)",
+                  "note": "数据中心大功率柴油/天然气往复式备用发电机组双雄（同业代表：康明斯(CMI)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002353.SZ",
+                  "name": "杰瑞股份",
+                  "note": "北美涡轮压裂发电装备与重型燃机高温合金单晶叶片核心商（同业代表：应流股份(603308.SH)）"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "034020.KS",
+                  "name": "斗山能源 (Doosan Enerbility)",
+                  "note": "全球第五家掌握大型H级燃气轮机自主制造技术的企业"
+                }
+              ]
+            },
+            {
+              "id": "hydrogen-electrolyzer-fuelcell",
+              "l3Name": "绿氢电解槽与燃料电池系统",
+              "chainPosition": "中游氢能核心装备",
+              "chainOrder": 5,
+              "summary": "深度脱碳终极拼图，碱性(ALK)/质子交换膜(PEM)制氢电解槽用于绿氨绿醇化工冶金，固体氧化物燃料电池(SOFC)正快速切入AI数据中心供电。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "BE",
+                  "name": "Bloom Energy",
+                  "note": "固体氧化物燃料电池(SOFC)AI数据中心现场发电龙头"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "NCH2.DE",
+                  "name": "蒂森克虏伯新纪元 (thyssenkrupp nucera)",
+                  "note": "德国全球GW级大型碱性绿氢电解槽工程霸主"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "NEL.OL",
+                  "name": "Nel ASA",
+                  "note": "挪威老牌碱性与PEM质子交换膜制氢电解槽技术纯正标的"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "601012.SH",
+                  "name": "隆基绿能 (隆基氢能)",
+                  "note": "中国大型碱性绿氢电解槽出货量领军企业"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688339.SH",
+                  "name": "亿华通",
+                  "note": "中国氢燃料电池商用车电堆与动力系统代表(02402.HK)"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "7012.T",
+                  "name": "川崎重工 (Kawasaki Heavy Industries)",
+                  "note": "全球液氢远洋运输船与纯氢燃气轮机全产业链先驱"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "336260.KS",
+                  "name": "斗山燃料电池 (Doosan Fuel Cell)",
+                  "note": "韩国发电用PAFC与SOFC燃料电池系统核心龙头"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "l1Id": "semiconductors",
+      "l1Name": "半导体与AI算力硬件",
+      "l1Order": 2,
+      "l1Summary": "数字经济与人工智能革命的物理底座，囊括IC设计、晶圆代工与先进封装、前道/后道半导体设备、电子材料EDA/IP、HBM存储及AI数据中心光铜液冷供电基础设施。",
+      "subsectors": [
+        {
+          "l2Id": "ic-design",
+          "l2Name": "芯片设计",
+          "l2Order": 1,
+          "l2Summary": "Fabless轻资产高研发投入模式，凭借架构生态(CUDA/x86/ARM)、制程迭代与软硬协同赚取半导体价值链最高毛利。",
+          "segments": [
+            {
+              "id": "ic-ai-gpu-asic",
+              "l3Name": "AI训练与推理GPU/ASIC加速芯片",
+              "chainPosition": "上游核心算力芯片设计",
+              "chainOrder": 1,
+              "summary": "大模型时代的“算力石油”，通用GPU依托软件栈生态统治训练与推理，云厂商定制ASIC(TPU/Trainium)则在超大规模推理侧高速渗透。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "NVDA",
+                  "name": "英伟达 (NVIDIA)",
+                  "note": "全球AI并行计算GPU与CUDA软件网络全栈生态绝对霸主"
+                },
+                {
+                  "market": "US",
+                  "ticker": "AVGO",
+                  "name": "博通 (Broadcom)",
+                  "note": "全球云巨头定制AI ASIC(XPU)与以太网交换芯片双料冠军"
+                },
+                {
+                  "market": "US",
+                  "ticker": "AMD",
+                  "name": "超威半导体 (AMD)",
+                  "note": "Instinct系列AI加速GPU核心挑战者与数据中心CPU巨头"
+                },
+                {
+                  "market": "US",
+                  "ticker": "MRVL",
+                  "name": "迈威尔科技 (Marvell Technology)",
+                  "note": "云端定制AI加速ASIC与数据中心光互连DSP核心龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688256.SH",
+                  "name": "寒武纪",
+                  "note": "中国本土云端AI智能训练与推理加速芯片核心代表"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688041.SH",
+                  "name": "海光信息",
+                  "note": "国产高端服务器CPU与DCU深算AI加速卡双轮龙头"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6526.T",
+                  "name": "Socionext (索喜科技)",
+                  "note": "日本先进制程定制SoC与数据中心/车用ASIC设计龙头"
+                }
+              ]
+            },
+            {
+              "id": "ic-cpu-processors",
+              "l3Name": "服务器与PC CPU处理器",
+              "chainPosition": "上游通用计算芯片设计",
+              "chainOrder": 2,
+              "summary": "通用计算与操作系统指令集核心载体，x86双寡头格局稳固，同时ARM架构正加速向云原生服务器与低功耗AI PC渗透。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "AMD",
+                  "name": "超威半导体 (AMD)",
+                  "note": "EPYC霄龙服务器CPU与Ryzen桌面处理器市占率持续攀升"
+                },
+                {
+                  "market": "US",
+                  "ticker": "INTC",
+                  "name": "英特尔 (Intel)",
+                  "note": "x86企业服务器与商用PC处理器传统巨头"
+                },
+                {
+                  "market": "US",
+                  "ticker": "ARM",
+                  "name": "安谋控股 (Arm Holdings)",
+                  "note": "移动计算统治者并依托Neoverse大举扩张云服务器CPU"
+                },
+                {
+                  "market": "US",
+                  "ticker": "QCOM",
+                  "name": "高通 (Qualcomm)",
+                  "note": "骁龙X系列原生NPU架构引领Windows on ARM AI PC"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688041.SH",
+                  "name": "海光信息",
+                  "note": "兼容x86生态的国产信创与商用高端服务器CPU绝对主力"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688047.SH",
+                  "name": "龙芯中科",
+                  "note": "LoongArch自主指令集与飞腾ARM国产CPU核心代表（同业代表：中国长城(000066.SZ)）"
+                }
+              ]
+            },
+            {
+              "id": "ic-mobile-iot-soc",
+              "l3Name": "移动SoC与端侧AI物联网芯片",
+              "chainPosition": "上游终端主控芯片设计",
+              "chainOrder": 3,
+              "summary": "高度集成CPU/GPU/NPU/基带与ISP，决定智能手机、AI眼镜、智能家居及可穿戴设备的端侧多模态推理性能与超低功耗表现。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "QCOM",
+                  "name": "高通 (Qualcomm)",
+                  "note": "安卓旗舰手机骁龙SoC、5G基带与AR眼镜芯片全球霸主"
+                },
+                {
+                  "market": "US",
+                  "ticker": "AAPL",
+                  "name": "苹果 (Apple Silicon)",
+                  "note": "自研A系列/M系列端侧高能效SoC芯片行业标杆"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688608.SH",
+                  "name": "恒玄科技",
+                  "note": "AI智能眼镜、TWS耳机与智能手表超低功耗SoC龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "603893.SH",
+                  "name": "瑞芯微",
+                  "note": "国产端侧AIoT边缘计算多场景旗舰SoC核心供应商"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688018.SH",
+                  "name": "乐鑫科技",
+                  "note": "全球Wi-Fi/蓝牙物联网MCU通信SoC开源生态隐形冠军"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "NOD.OL",
+                  "name": "Nordic Semiconductor",
+                  "note": "挪威全球低功耗蓝牙(BLE)与短距无线物联网SoC霸主"
+                }
+              ]
+            },
+            {
+              "id": "ic-analog-pmic",
+              "l3Name": "模拟芯片(电源管理PMIC/信号链)",
+              "chainPosition": "上游模拟与电源管理芯片设计",
+              "chainOrder": 4,
+              "summary": "处理连续物理信号(声光热电)与电压转换，生命周期长达10年以上，具备料号海量、依赖资深工程师经验与12英寸晶圆成本复利的护城河。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "TXN",
+                  "name": "德州仪器 (Texas Instruments)",
+                  "note": "全球最大模拟芯片帝国，12英寸自有晶圆厂构筑极致成本壁垒"
+                },
+                {
+                  "market": "US",
+                  "ticker": "ADI",
+                  "name": "亚德诺半导体 (Analog Devices)",
+                  "note": "工业、通信与医疗高精度信号链ADC/DAC转换器绝对王者"
+                },
+                {
+                  "market": "US",
+                  "ticker": "MPWR",
+                  "name": "芯源系统 (Monolithic Power Systems)",
+                  "note": "AI服务器GPU核心多相电源管理PMIC高成长龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300661.SZ",
+                  "name": "圣邦股份",
+                  "note": "中国料号最齐全的信号链与电源管理模拟IC平台龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688052.SH",
+                  "name": "纳芯微",
+                  "note": "车规与工业级隔离芯片、磁传感器及模拟芯片代表"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "STMPA.PA",
+                  "name": "意法半导体 (STMicroelectronics)",
+                  "note": "欧洲工业与汽车模拟混合信号芯片综合巨头"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6963.T",
+                  "name": "罗姆半导体 (ROHM)",
+                  "note": "日本车载与工业高可靠性模拟电源IC代表企业"
+                }
+              ]
+            },
+            {
+              "id": "ic-rf-cis",
+              "l3Name": "射频前端与CIS图像传感器",
+              "chainPosition": "上游射频与图像传感芯片设计",
+              "chainOrder": 5,
+              "summary": "智能手机与智能汽车的“眼睛”(CMOS图像传感器)与“咽喉”(PA/滤波器射频模组)，高端堆叠式CIS与BAW滤波器呈美日寡头主导与国产突围态势。",
+              "seedCompanies": [
+                {
+                  "market": "JP",
+                  "ticker": "6758.T",
+                  "name": "索尼集团 (Sony Semiconductor)",
+                  "note": "全球高端智能手机与数码相机CMOS图像传感器(CIS)绝对霸主"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "603501.SH",
+                  "name": "韦尔股份 (豪威集团)",
+                  "note": "全球前三CIS巨头，车载CIS与国产旗舰机主摄快速突破"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688213.SH",
+                  "name": "思特威",
+                  "note": "安防CIS全球第一并高速拓展高端手机与车载CIS"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300782.SZ",
+                  "name": "卓胜微",
+                  "note": "中国射频前端开关/LNA龙头并自建芯卓产线攻坚滤波器模组"
+                },
+                {
+                  "market": "US",
+                  "ticker": "SWKS",
+                  "name": "思佳讯 (Skyworks Solutions)",
+                  "note": "苹果供应链5G射频前端PA与滤波模组核心巨头"
+                },
+                {
+                  "market": "US",
+                  "ticker": "QRVO",
+                  "name": "Qorvo",
+                  "note": "全球高频BAW滤波器与国防氮化镓射频芯片龙头"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "STMPA.PA",
+                  "name": "意法半导体 (STMicroelectronics)",
+                  "note": "3D ToF光学飞行时间与全局快门图像传感器欧洲龙头"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "005930.KS",
+                  "name": "三星电子 (ISOCELL)",
+                  "note": "全球第二大手机2亿超高像素CMOS图像传感器供应商"
+                }
+              ]
+            },
+            {
+              "id": "ic-mcu-fpga-interface",
+              "l3Name": "MCU/FPGA与高速接口芯片",
+              "chainPosition": "上游控制逻辑与高速互连芯片设计",
+              "chainOrder": 6,
+              "summary": "MCU掌控工业家电车身控制，FPGA提供可编程硬件重构能力，内存接口(RCD/MRCD)与PCIe Retimer芯片则是AI服务器高速互连刚需。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "688008.SH",
+                  "name": "澜起科技",
+                  "note": "全球DDR5内存接口芯片霸主与PCIe Retimer/CXL互连龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "603986.SH",
+                  "name": "兆易创新",
+                  "note": "中国32位通用MCU与NOR Flash存储双赛道领军企业"
+                },
+                {
+                  "market": "US",
+                  "ticker": "ALAB",
+                  "name": "Astera Labs",
+                  "note": "AI机柜PCIe/UAlink/CXL智能高速互连Retimer纯正新贵"
+                },
+                {
+                  "market": "US",
+                  "ticker": "LSCC",
+                  "name": "莱迪思半导体 (Lattice)",
+                  "note": "低功耗中小型FPGA与全球通用MCU核心供应商（同业代表：Microchip(MCHP)）"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "STMPA.PA",
+                  "name": "意法半导体 (STMicroelectronics)",
+                  "note": "STM32系列统治全球工业与物联网通用32位MCU生态"
+                },
+                {
+                  "market": "US",
+                  "ticker": "NXPI",
+                  "name": "恩智浦半导体 (NXP Semiconductors)",
+                  "note": "荷兰总部美股上市，全球汽车MCU微控制器与安全NFC龙头"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6723.T",
+                  "name": "瑞萨电子 (Renesas Electronics)",
+                  "note": "全球车规级与工业级MCU微控制器市占率领先巨头"
+                }
+              ]
+            },
+            {
+              "id": "ic-auto-soc-power-semi",
+              "l3Name": "车规级智驾SoC与功率半导体(IGBT/SiC/GaN)",
+              "chainPosition": "上游智驾SoC与功率半导体设计制造",
+              "chainOrder": 7,
+              "summary": "智能电动车硅含量倍增双引擎：高算力智驾SoC驱动端到端自动驾驶，IGBT与碳化硅(SiC)/氮化镓(GaN)掌控800V高压电驱与AI服务器高效电源。",
+              "seedCompanies": [
+                {
+                  "market": "EU",
+                  "ticker": "IFX.DE",
+                  "name": "英飞凌 (Infineon Technologies)",
+                  "note": "德国全球第一大功率半导体(IGBT/SiC/GaN)与车规芯片霸主"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "STMPA.PA",
+                  "name": "意法半导体 (STMicroelectronics)",
+                  "note": "车规级碳化硅(SiC)MOSFET规模量产先驱"
+                },
+                {
+                  "market": "US",
+                  "ticker": "ON",
+                  "name": "安森美 (ON Semiconductor)",
+                  "note": "北美车规级SiC功率模块与车载感知芯片核心龙头"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "09660.HK",
+                  "name": "地平线机器人 (Horizon Robotics)",
+                  "note": "中国本土乘用车高阶智驾SoC(征程系列)前装龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "603290.SH",
+                  "name": "斯达半导",
+                  "note": "中国车规与电网级IGBT/SiC功率模块双龙头（同业代表：时代电气(688187.SH)）"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6963.T",
+                  "name": "罗姆(ROHM)",
+                  "note": "日本碳化硅功率器件与工业IGBT模块技术标杆（同业代表：富士电机(6504.T)）"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "l2Id": "foundry-osat",
+          "l2Name": "晶圆制造与封测",
+          "l2Order": 2,
+          "l2Summary": "重资本开支与极致工艺良率驱动的制造中枢，先进制程与CoWoS异构封装共同突破摩尔定律物理微缩瓶颈。",
+          "segments": [
+            {
+              "id": "fab-advanced-foundry",
+              "l3Name": "先进制程晶圆代工",
+              "chainPosition": "中游核心晶圆制造",
+              "chainOrder": 1,
+              "summary": "7nm及以下至2nm GAA纳米片逻辑代工，单座晶圆厂资本开支超200亿美元，全球AI芯片与旗舰SoC产能高度集中于极少数技术寡头。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "TSM",
+                  "name": "台积电 (TSMC)",
+                  "note": "垄断全球90%以上先进制程AI逻辑芯片代工的绝对霸主"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "005930.KS",
+                  "name": "三星电子 (Samsung Foundry)",
+                  "note": "全球率先导入3nm GAA环绕栅极工艺的代工第二极"
+                },
+                {
+                  "market": "US",
+                  "ticker": "INTC",
+                  "name": "英特尔 (Intel Foundry)",
+                  "note": "推进Intel 18A背部供电先进制程与欧美本土代工复兴"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "00981.HK",
+                  "name": "中芯国际 (A股688981.SH)",
+                  "note": "中国大陆规模最大、技术最先进的集成电路晶圆代工基石"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6758.T",
+                  "name": "索尼",
+                  "note": "日本先进图像传感器堆栈晶圆制造及本土2nm战略联盟（同业代表：Rapidus股东生态(NTT 9432.T等)）"
+                }
+              ]
+            },
+            {
+              "id": "fab-mature-specialty-foundry",
+              "l3Name": "成熟与特色工艺晶圆代工",
+              "chainPosition": "中游特色晶圆制造",
+              "chainOrder": 2,
+              "summary": "聚焦28nm及以上BCD模拟电源、嵌入式闪存(eNVM)、高压显示驱动、RF-SOI及车规功率代工，靠差异化工艺平台与折旧完毕后的高现金流取胜。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "GFS",
+                  "name": "格芯 (GlobalFoundries)",
+                  "note": "欧美本土RF-SOI射频、硅光与车规特色工艺代工龙头"
+                },
+                {
+                  "market": "US",
+                  "ticker": "UMC",
+                  "name": "联华电子 (UMC)",
+                  "note": "28nm OLED显示驱动与通信特色工艺高分红代工巨头"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "01347.HK",
+                  "name": "华虹半导体 (A股688347.SH)",
+                  "note": "嵌入式非易失性存储与功率器件特色工艺大陆龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688249.SH",
+                  "name": "晶合集成",
+                  "note": "全球显示驱动芯片(DDIC)代工龙头并快速拓展CIS与MCU"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688469.SH",
+                  "name": "芯联集成",
+                  "note": "本土车规IGBT/SiC与MEMS传感器特色代工主力（同业代表：华润微(688396.SH)）"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "XFAB.PA",
+                  "name": "X-FAB Silicon Foundries",
+                  "note": "欧洲车规混合信号、MEMS与碳化硅纯特色工艺代工商"
+                }
+              ]
+            },
+            {
+              "id": "fab-advanced-packaging-osat",
+              "l3Name": "CoWoS/Chiplet先进封装与传统封测OSAT",
+              "chainPosition": "中游后道封装测试",
+              "chainOrder": 3,
+              "summary": "后摩尔时代算力提升关键杠杆，通过2.5D硅中介层(CoWoS)、3D混合键合(Hybrid Bonding)与Chiplet异构集成将逻辑芯片与HBM紧密互联。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "ASX",
+                  "name": "日月光投控 (ASE Technology)",
+                  "note": "全球第一大独立封测OSAT巨头，VIPack先进封装快速放量"
+                },
+                {
+                  "market": "US",
+                  "ticker": "AMKR",
+                  "name": "安靠科技 (Amkor Technology)",
+                  "note": "全球第二大OSAT，欧美市场2.5D先进封装与车规封测主力"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "600584.SH",
+                  "name": "长电科技",
+                  "note": "中国大陆第一、全球第三大封测龙头，XDFOI Chiplet量产"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002156.SZ",
+                  "name": "通富微电",
+                  "note": "深度绑定AMD大客户的高性能CPU/GPU先进封测核心伙伴"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "00522.HK",
+                  "name": "ASMPT",
+                  "note": "香港上市先进封装热压键合(TCB)与混合键合装备兼封测桥梁"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "000660.KS",
+                  "name": "SK海力士",
+                  "note": "MR-MUF高良率HBM先进堆叠封装工艺全球标杆（同业代表：SFA半导体(036540.KQ)）"
+                }
+              ]
+            },
+            {
+              "id": "fab-ic-substrates-probe",
+              "l3Name": "IC封装基板(ABF/BT)与引线框架/探针卡",
+              "chainPosition": "上游封装载板材料与晶圆测试耗材",
+              "chainOrder": 4,
+              "summary": "ABF载板是高算力AI芯片CoWoS封装不可或缺的高层数互连底座(正演进至玻璃基板)，MEMS探针卡则是HBM与SoC晶圆测试的高毛利耗材。",
+              "seedCompanies": [
+                {
+                  "market": "JP",
+                  "ticker": "4062.T",
+                  "name": "揖斐电 (Ibiden)",
+                  "note": "英伟达与英特尔高端AI服务器ABF封装载板全球第一寡头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002916.SZ",
+                  "name": "深南电路",
+                  "note": "中国本土BT存储载板与FC-BGA/ABF封装基板突破先锋（同业代表：兴森科技(002436.SZ)）"
+                },
+                {
+                  "market": "US",
+                  "ticker": "FORM",
+                  "name": "FormFactor",
+                  "note": "全球HBM高带宽存储与逻辑晶圆测试MEMS探针卡霸主"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "ATS.VI",
+                  "name": "奥特斯 (AT&S)",
+                  "note": "奥地利欧洲唯一高端IC封装载板(ABF)与高密度互连龙头"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6871.T",
+                  "name": "日本电子材料 (Micronics Japan)",
+                  "note": "全球存储晶圆测试探针卡核心供应商"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "058470.KQ",
+                  "name": "LEENO Industrial (丽诺工业)",
+                  "note": "超高净利率的半导体测试探针(LEENO PIN)与测试座隐形冠军"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "009150.KS",
+                  "name": "三星电机 (Samsung Electro-Mechanics)",
+                  "note": "服务器AI加速卡高端FC-BGA封装基板韩国主力"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "l2Id": "semi-equipment",
+          "l2Name": "半导体设备",
+          "l2Order": 3,
+          "l2Summary": "人类精密光学、等离子体物理与超精密机械的巅峰结晶，前道光刻/刻蚀/薄膜/量测与后道测试键合均呈极高技术垄断与国产替代主线。",
+          "segments": [
+            {
+              "id": "semieq-lithography-track",
+              "l3Name": "光刻机/掩模版检测与涂胶显影设备",
+              "chainPosition": "上游前道核心图形化设备",
+              "chainOrder": 1,
+              "summary": "决定芯片最小线宽极限的皇冠装备，EUV极紫外光刻机全球独家垄断，涂胶显影机(Track)与光刻机Inline联机运行具备极强客户粘性。",
+              "seedCompanies": [
+                {
+                  "market": "EU",
+                  "ticker": "ASML.AS",
+                  "name": "阿斯麦 (ASML Holding)",
+                  "note": "荷兰全球唯一EUV及High-NA极紫外光刻机绝对垄断霸主"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "8035.T",
+                  "name": "东京电子 (Tokyo Electron)",
+                  "note": "垄断全球近90%EUV联机涂胶显影机(Coater/Developer)的巨头"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6920.T",
+                  "name": "Lasertec (芝浦激光)",
+                  "note": "EUV光掩模版缺陷检测设备全球市占率近100%隐形冠军"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "7731.T",
+                  "name": "尼康 (Nikon)",
+                  "note": "ArF/KrF光刻机及纳米压印光刻(NIL)先进封装光刻代表（同业代表：佳能(7751.T)）"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "SMHN.DE",
+                  "name": "苏斯微纳 (SÜSS MicroTec)",
+                  "note": "德国CoWoS先进封装临时键合与光刻涂布设备冠军"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688037.SH",
+                  "name": "芯源微",
+                  "note": "中国本土前道Barc/KrF/ArF涂胶显影机与后道键合清洗先锋"
+                }
+              ]
+            },
+            {
+              "id": "semieq-etch-deposition",
+              "l3Name": "刻蚀(Etch)与薄膜沉积(CVD/PVD/ALD)设备",
+              "chainPosition": "上游前道价值量最大设备群",
+              "chainOrder": 2,
+              "summary": "占晶圆厂设备投资超40%的最大赛道，3D NAND高深宽比刻蚀与GAA原子层沉积(ALD)不断推升单晶圆刻蚀与成膜道数。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "AMAT",
+                  "name": "应用材料 (Applied Materials)",
+                  "note": "全球平台型半导体设备巨头，PVD物理气相沉积与CVD霸主"
+                },
+                {
+                  "market": "US",
+                  "ticker": "LRCX",
+                  "name": "泛林集团 (Lam Research)",
+                  "note": "全球介质/导体刻蚀机与3D NAND极高深宽比刻蚀绝对领导者"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "ASM.AS",
+                  "name": "ASM International",
+                  "note": "荷兰先进制程GAA晶体管原子层沉积(ALD)设备全球第一龙头"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "AIXA.DE",
+                  "name": "爱思强 (Aixtron)",
+                  "note": "德国碳化硅(SiC)与氮化镓(GaN)化合物外延MOCVD设备霸主"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "8035.T",
+                  "name": "东京电子 (Tokyo Electron)",
+                  "note": "介质刻蚀与成膜设备全球前三核心寡头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002371.SZ",
+                  "name": "北方华创",
+                  "note": "中国半导体设备平台型绝对龙头，ICP刻蚀/PVD/CVD全面开花"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688012.SH",
+                  "name": "中微公司",
+                  "note": "CCP电容性刻蚀国际一流龙头与国产PECVD/ALD薄膜领军者（同业代表：拓荆科技(688072.SH)）"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "036930.KQ",
+                  "name": "周星工程 (Jusung)",
+                  "note": "韩国存储产线ALD与PECVD薄膜沉积核心本土设备商（同业代表：Wonik IPS(240810.KQ)）"
+                }
+              ]
+            },
+            {
+              "id": "semieq-metrology-inspection",
+              "l3Name": "量测检测(Metrology/Inspection)设备",
+              "chainPosition": "上游前道良率控制设备",
+              "chainOrder": 3,
+              "summary": "晶圆制造的“质量眼睛”，利用深紫外宽光谱光学与电子束(e-Beam)实时检测纳米级颗粒缺陷、套刻精度与三维膜厚，算法与精密光学壁垒极高。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "KLAC",
+                  "name": "科磊 (KLA Corporation)",
+                  "note": "统治全球超50%份额的晶圆明暗场光学检测与量测绝对霸主"
+                },
+                {
+                  "market": "US",
+                  "ticker": "ONTO",
+                  "name": "Onto Innovation",
+                  "note": "CoWoS与HBM先进封装三维光学检测量测高速成长双星（同业代表：Camtek(CAMT)）"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6501.T",
+                  "name": "日立高新 (Hitachi High-Tech",
+                  "note": "全球CD-SEM关键尺寸扫描电子显微镜量测垄断者（同业代表：日立6501.T)）"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "ASML.AS",
+                  "name": "阿斯麦 (YieldStar & HMI)",
+                  "note": "电子束多束检测与光刻套刻量测核心供应商"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688361.SH",
+                  "name": "中科飞测",
+                  "note": "中国无图形/图形晶圆缺陷检测与光学膜厚量测突破先锋（同业代表：精测电子(300567.SZ)）"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "140860.KQ",
+                  "name": "Park Systems (朴氏系统)",
+                  "note": "全球工业级原子力显微镜(AFM)半导体纳米量测隐形冠军"
+                }
+              ]
+            },
+            {
+              "id": "semieq-clean-cmp-implant",
+              "l3Name": "清洗/CMP/离子注入与热处理前道设备",
+              "chainPosition": "上游前道关键工序设备",
+              "chainOrder": 4,
+              "summary": "随着芯片堆叠层数倍增，晶圆单步清洗次数激增、化学机械抛光(CMP)全局平坦化与高压退火/离子注入成为保障良率的关键支柱。",
+              "seedCompanies": [
+                {
+                  "market": "JP",
+                  "ticker": "7735.T",
+                  "name": "迪恩士 (SCREEN Holdings)",
+                  "note": "全球单片式与槽式晶圆清洗设备市占率第一霸主"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6361.T",
+                  "name": "荏原制作所 (Ebara Corporation)",
+                  "note": "与美国应用材料二分天下的全球CMP化学机械抛光机巨头"
+                },
+                {
+                  "market": "US",
+                  "ticker": "AMAT",
+                  "name": "应用材料",
+                  "note": "全球CMP设备、RTP快速热处理与SiC高能离子注入机领导者（同业代表：亚舍立(ACLS)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688082.SH",
+                  "name": "盛美上海",
+                  "note": "兆声波单片清洗、电镀与立式炉管国际化半导体设备龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688120.SH",
+                  "name": "华海清科",
+                  "note": "中国12英寸CMP化学机械抛光与减薄设备绝对龙头"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "403870.KQ",
+                  "name": "HPSP",
+                  "note": "垄断先进制程高介电常数高压氢退火设备(HPA)的韩国高毛利独角兽"
+                }
+              ]
+            },
+            {
+              "id": "semieq-ate-backend-bonding",
+              "l3Name": "后道测试机(ATE)/分选机/划片键合设备",
+              "chainPosition": "上游后道测试与先进封装装备",
+              "chainOrder": 5,
+              "summary": "AI大模型GPU复杂度与HBM多层垂直堆叠直接引爆SoC/存储测试机时长倍增，同时推动热压键合(TC Bonder)与混合键合(Hybrid Bonding)爆发。",
+              "seedCompanies": [
+                {
+                  "market": "JP",
+                  "ticker": "6857.T",
+                  "name": "爱德万测试 (Advantest)",
+                  "note": "全球AI芯片SoC与HBM高速自动化测试机(ATE)第一霸主"
+                },
+                {
+                  "market": "US",
+                  "ticker": "TER",
+                  "name": "泰瑞达 (Teradyne)",
+                  "note": "与爱德万形成全球半导体ATE测试机双寡头垄断的美股巨头"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6146.T",
+                  "name": "迪思科 (DISCO Corporation)",
+                  "note": "垄断全球超70%晶圆精密划片切割机与HBM超薄研磨机"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "BESI.AS",
+                  "name": "BE Semiconductor (Besi)",
+                  "note": "荷兰全球3D芯片混合键合(Hybrid Bonding)设备绝对领跑者"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "042700.KS",
+                  "name": "韩美半导体 (HANMI Semiconductor)",
+                  "note": "SK海力士与美光HBM热压键合机(TC Bonder)核心功臣"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300604.SZ",
+                  "name": "长川科技",
+                  "note": "中国本土模拟混合信号与数字SoC测试机/分选机双龙头（同业代表：华峰测控(688200.SH)）"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "l2Id": "semi-materials-eda",
+          "l2Name": "半导体材料与EDA/IP",
+          "l2Order": 4,
+          "l2Summary": "晶圆厂持续运转的高频消耗品与芯片设计的软件母机，日欧美在超高纯度电子化学品与EDA软件上构筑了深厚护城河。",
+          "segments": [
+            {
+              "id": "semimat-silicon-compound-wafers",
+              "l3Name": "半导体大硅片与化合物衬底(SiC/GaN/SOI)",
+              "chainPosition": "上游核心衬底材料",
+              "chainOrder": 1,
+              "summary": "占比最大的晶圆制造基底材料，12英寸9N-11N级大硅片全球前五大厂商市占超85%，SOI绝缘体上硅与8英寸碳化硅衬底赋能射频与高压功率。",
+              "seedCompanies": [
+                {
+                  "market": "JP",
+                  "ticker": "4063.T",
+                  "name": "信越化学工业 (Shin-Etsu Chemical)",
+                  "note": "全球第一大12英寸半导体大硅片霸主，净利率行业标杆"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "3436.T",
+                  "name": "胜高 (SUMCO)",
+                  "note": "全球第二大纯正半导体高纯硅晶圆制造商"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "WAF.DE",
+                  "name": "世创电子 (Siltronic)",
+                  "note": "德国全球前四大半导体12英寸大硅片核心制造商"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "SOI.PA",
+                  "name": "Soitec",
+                  "note": "法国垄断全球RF-SOI、FD-SOI与光子绝缘体衬底技术寡头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688126.SH",
+                  "name": "沪硅产业",
+                  "note": "中国大陆12英寸大硅片与重掺外延硅片国产化龙头（同业代表：立昂微(605358.SH)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688234.SH",
+                  "name": "天岳先进",
+                  "note": "导电型6/8英寸碳化硅(SiC)衬底打入国际大厂的中国冠军"
+                }
+              ]
+            },
+            {
+              "id": "semimat-photoresist",
+              "l3Name": "光刻胶及配套显影剥离试剂",
+              "chainPosition": "上游图形化耗材",
+              "chainOrder": 2,
+              "summary": "光刻工艺中对纯度(ppt级金属杂质控制)与感光树脂配方极其敏感的核心材料，日本企业垄断全球80%以上ArFi与EUV高端光刻胶市场。",
+              "seedCompanies": [
+                {
+                  "market": "JP",
+                  "ticker": "4186.T",
+                  "name": "东京应化工业 (Tokyo Ohka Kogyo)",
+                  "note": "全球EUV/ArF/KrF全谱系半导体光刻胶纯正龙头"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "4063.T",
+                  "name": "信越化学",
+                  "note": "高端EUV与ArF浸没式光刻胶全球核心寡头（同业代表：富士胶片(4901.T)）"
+                },
+                {
+                  "market": "US",
+                  "ticker": "DD",
+                  "name": "杜邦 (DuPont Electronics)",
+                  "note": "欧美KrF/ArF光刻胶与先进封装光敏材料巨头"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "MRK.DE",
+                  "name": "德国默克 (Merck KGaA)",
+                  "note": "全球DSA定向自组装、AZ特种光刻材料与剥离液巨头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300655.SZ",
+                  "name": "晶瑞电材",
+                  "note": "中国本土KrF/I线半导体光刻胶量产突破龙头（同业代表：彤程新材(603650.SH)）"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "005250.KQ",
+                  "name": "东进世美肯 (Dongjin Semichem)",
+                  "note": "率先通过三星EUV光刻胶认证的韩国电子材料龙头"
+                }
+              ]
+            },
+            {
+              "id": "semimat-specialty-gases-chemicals",
+              "l3Name": "电子特气/前驱体与超纯湿电子化学品",
+              "chainPosition": "上游刻蚀沉积清洗耗材",
+              "chainOrder": 3,
+              "summary": "贯穿刻蚀、ALD/CVD原子级沉积与超净清洗全流程，高介电常数前驱体(Precursor)与电子特气需随先进制程节点同步联合定制研发。",
+              "seedCompanies": [
+                {
+                  "market": "EU",
+                  "ticker": "AI.PA",
+                  "name": "液化空气集团 (Air Liquide)",
+                  "note": "法国全球晶圆厂大宗现场制气、电子特气与ALD前驱体霸主"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "MRK.DE",
+                  "name": "德国默克 (Merck Versum)",
+                  "note": "薄膜沉积前驱体与特种电子气体全球领军企业"
+                },
+                {
+                  "market": "US",
+                  "ticker": "ENTG",
+                  "name": "英特格 (Entegris)",
+                  "note": "超纯化学品过滤纯化、晶圆传输FOUP盒与特气前驱体龙头"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "4091.T",
+                  "name": "日本酸素控股 (Nippon Sanso)",
+                  "note": "日本电子特气与高k前驱体核心供应商(4401.T ADEKA为HBM前驱体王牌)（同业代表：艾迪科(4401.T)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002409.SZ",
+                  "name": "雅克科技",
+                  "note": "收购韩国UP Chemical切入SK海力士/台积电高端前驱体龙头"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "357780.KQ",
+                  "name": "Soulbrain (秀博瑞殷)",
+                  "note": "韩国存储晶圆厂高选择比蚀刻液与前驱体核心供应商"
+                }
+              ]
+            },
+            {
+              "id": "semimat-cmp-pads-targets",
+              "l3Name": "CMP抛光垫/抛光液与高纯溅射靶材",
+              "chainPosition": "上游平坦化与金属互连材料",
+              "chainOrder": 4,
+              "summary": "CMP抛光垫/抛光液实现纳米级晶圆表面全局平坦化，超高纯铜/钽/钛/铝溅射靶材则在PVD工艺中形成芯片内部数十亿条微纳金属导线。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "DD",
+                  "name": "杜邦 (DuPont)",
+                  "note": "垄断全球约80%高端半导体CMP聚氨酯抛光垫市场"
+                },
+                {
+                  "market": "US",
+                  "ticker": "ENTG",
+                  "name": "英特格 (Entegris",
+                  "note": "全球半导体CMP化学机械抛光液行业标准制定者（同业代表：原CMC Materials)）"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "5016.T",
+                  "name": "JX金属 (JX Advanced Metals)",
+                  "note": "全球先进制程超高纯铜钽溅射靶材绝对霸主"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "5384.T",
+                  "name": "Fujimi Incorporated",
+                  "note": "日本硅晶圆与先进制程金属互连CMP抛光液隐形冠军"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "UMI.BR",
+                  "name": "优美科 (Umicore)",
+                  "note": "比利时光电薄膜与贵金属精密溅射靶材欧洲核心供应商"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688019.SH",
+                  "name": "安集科技",
+                  "note": "打破海外垄断的中国大陆CMP抛光液与功能性湿化学品龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300054.SZ",
+                  "name": "鼎龙股份",
+                  "note": "中国唯一全面规模量产12英寸CMP抛光垫的国产替代标杆"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300666.SZ",
+                  "name": "江丰电子",
+                  "note": "打入台积电先进制程的超高纯金属溅射靶材与设备零部件龙头"
+                }
+              ]
+            },
+            {
+              "id": "semimat-eda-ip",
+              "l3Name": "EDA电子设计自动化与半导体核心IP核",
+              "chainPosition": "最上游工业软件与设计底座",
+              "chainOrder": 5,
+              "summary": "撬动6000亿美元半导体产业的“黄金支点”，百亿晶体管SoC设计完全依赖三大EDA工具链与ARM/高速SerDes接口IP，订阅制毛利率高达80%以上。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "SNPS",
+                  "name": "新思科技 (Synopsys)",
+                  "note": "全球第一大EDA软件巨头与全球高速接口IP核第一大供应商"
+                },
+                {
+                  "market": "US",
+                  "ticker": "CDNS",
+                  "name": "楷登电子 (Cadence Design Systems)",
+                  "note": "模拟全定制EDA、硬件仿真器与系统级多物理场仿真霸主"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "SIE.DE",
+                  "name": "西门子数字化工业软件 (Siemens EDA)",
+                  "note": "原Mentor Graphics，垄断物理验证Calibre与DFT可测性设计"
+                },
+                {
+                  "market": "US",
+                  "ticker": "ARM",
+                  "name": "安谋控股 (Arm Holdings)",
+                  "note": "按版税抽成的全球处理器指令集与CPU/GPU核心IP绝对帝国"
+                },
+                {
+                  "market": "US",
+                  "ticker": "RMBS",
+                  "name": "Rambus",
+                  "note": "HBM/DDR5高速内存控制器IP与安全芯片接口龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "301269.SZ",
+                  "name": "华大九天",
+                  "note": "中国模拟/平板EDA国家队龙头与本土第一大芯片IP定制平台（同业代表：芯原股份(688521.SH)）"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "l2Id": "memory",
+          "l2Name": "存储芯片",
+          "l2Order": 5,
+          "l2Summary": "半导体中标准化程度最高、资本与产能周期最剧烈的核心品种，AI大模型正将存储从周期大宗品重塑为定制化算力瓶颈(HBM与eSSD)。",
+          "segments": [
+            {
+              "id": "mem-hbm-dram",
+              "l3Name": "HBM高带宽存储与DRAM芯片",
+              "chainPosition": "上游核心高速运行内存原厂",
+              "chainOrder": 1,
+              "summary": "由韩美三大原厂高度垄断(CR3>95%)，通过TSV硅通孔垂直堆叠的HBM3E/HBM4打破AI大模型“内存墙”，采取按年锁量锁价的高利润定制模式。",
+              "seedCompanies": [
+                {
+                  "market": "KR",
+                  "ticker": "000660.KS",
+                  "name": "SK海力士 (SK hynix)",
+                  "note": "全球HBM高带宽存储技术与英伟达供应链市占率第一霸主"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "005930.KS",
+                  "name": "三星电子 (Samsung Electronics)",
+                  "note": "全球总产能最大的DRAM与NAND综合存储帝国"
+                },
+                {
+                  "market": "US",
+                  "ticker": "MU",
+                  "name": "美光科技 (Micron Technology)",
+                  "note": "美国本土唯一DRAM与高能效HBM3E/HBM4存储原厂寡头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "603986.SH",
+                  "name": "兆易创新",
+                  "note": "全球利基型NOR Flash前三并深度布局利基型定制DRAM"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688110.SH",
+                  "name": "东芯股份",
+                  "note": "车载与工业级SRAM/DRAM利基型存储设计核心龙头（同业代表：北京君正(300223.SZ)）"
+                }
+              ]
+            },
+            {
+              "id": "mem-nand-ssd-modules",
+              "l3Name": "NAND Flash晶圆与企业级/消费级存储模组",
+              "chainPosition": "中游NAND闪存晶圆与企业级存储模组",
+              "chainOrder": 2,
+              "summary": "200层以上3D NAND原厂掌控晶圆供给，下游企业级大容量QLC eSSD与高速主控芯片则承接AI训练语料库与推理KV Cache海量温热数据存储。",
+              "seedCompanies": [
+                {
+                  "market": "JP",
+                  "ticker": "285A.T",
+                  "name": "铠侠控股 (Kioxia Holdings)",
+                  "note": "3D NAND闪存发明者，全球核心NAND晶圆原厂阵营（同业代表：西部数据体系(WDC/SNDK)）"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "005930.KS",
+                  "name": "三星电子",
+                  "note": "统治全球企业级QLC eSSD与3D NAND晶圆的韩国双巨头（同业代表：SK海力士(000660.KS, 含Solidigm)）"
+                },
+                {
+                  "market": "US",
+                  "ticker": "WDC",
+                  "name": "西部数据 (Western Digital)",
+                  "note": "AI数据中心海量近线HAMR机械硬盘与闪存存储巨头（同业代表：希捷(STX)）"
+                },
+                {
+                  "market": "US",
+                  "ticker": "SIMO",
+                  "name": "慧荣科技 (Silicon Motion)",
+                  "note": "全球NAND主控芯片龙头与全闪存企业级存储阵列先锋（同业代表：Pure Storage(PSTG)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "301308.SZ",
+                  "name": "江波龙",
+                  "note": "中国企业级eSSD、Lexar品牌与自研主控存储模组龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "001309.SZ",
+                  "name": "德明利",
+                  "note": "NAND主控固件算法与端侧AI嵌入式封测一体存储模组代表（同业代表：佰维存储(688525.SH)）"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "l2Id": "ai-infra",
+          "l2Name": "AI算力基础设施",
+          "l2Order": 6,
+          "l2Summary": "围绕单机柜功耗冲向120kW+的NVL72/超节点AI集群，涵盖整机集成、光通信、高速铜连接/高阶PCB、液冷温控与高密度机柜供电。",
+          "segments": [
+            {
+              "id": "aiinfra-servers-odm",
+              "l3Name": "AI服务器整机ODM/OEM与机柜集成",
+              "chainPosition": "中下游算力集群集成",
+              "chainOrder": 1,
+              "summary": "将GPU加速卡、主板、液冷歧管与盲插铜缆集成为高密度整机柜系统，供应链垂直整合能力、快速交付速度与大客户绑定决定份额。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "601138.SH",
+                  "name": "工业富联 (FII)",
+                  "note": "全球云巨头AI服务器GPU模组、基板与NVL72整机柜代工霸主"
+                },
+                {
+                  "market": "US",
+                  "ticker": "DELL",
+                  "name": "戴尔科技 (Dell Technologies)",
+                  "note": "企业级与二线云厂商AI算力集群交付与服务龙头"
+                },
+                {
+                  "market": "US",
+                  "ticker": "SMCI",
+                  "name": "超微电脑 (Super Micro Computer)",
+                  "note": "模块化快速定制与液冷AI服务器集成代表厂商（同业代表：慧与(HPE)）"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "00992.HK",
+                  "name": "联想集团",
+                  "note": "全球x86与海神温水液冷AI服务器核心OEM巨头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "000977.SZ",
+                  "name": "浪潮信息",
+                  "note": "中国本土AI服务器整机与新华三算力交换网络双龙头（同业代表：紫光股份(000938.SZ)）"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6702.T",
+                  "name": "富士通 (Fujitsu)",
+                  "note": "日本超算“富岳”与主权AI算力集群核心系统集成商（同业代表：NEC(6701.T)）"
+                }
+              ]
+            },
+            {
+              "id": "aiinfra-optical-transceivers",
+              "l3Name": "高速光模块(800G/1.6T)/光芯片与CPO硅光",
+              "chainPosition": "中游算力网络高速光互连核心器件",
+              "chainOrder": 2,
+              "summary": "万卡AI集群跨机柜Scale-Out低延迟通信命脉，中国厂商主导800G/1.6T光模块精密封装制造，美日厂商卡位EML激光器光芯片、光纤与CPO光电共封。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "300308.SZ",
+                  "name": "中际旭创",
+                  "note": "全球800G/1.6T与硅光高速数通光模块市占率第一霸主"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300502.SZ",
+                  "name": "新易盛",
+                  "note": "高净利率海外云巨头高速光模块核心高成长龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300394.SZ",
+                  "name": "天孚通信",
+                  "note": "高速光引擎、FAU光纤阵列与CPO无源光器件精密平台龙头"
+                },
+                {
+                  "market": "US",
+                  "ticker": "COHR",
+                  "name": "Coherent",
+                  "note": "全球InP磷化铟100G/200G EML激光器光芯片与数通光模块巨头"
+                },
+                {
+                  "market": "US",
+                  "ticker": "LITE",
+                  "name": "Lumentum Holdings",
+                  "note": "高速EML光芯片、超窄线宽激光器与OCS光交换机核心龙头"
+                },
+                {
+                  "market": "US",
+                  "ticker": "GLW",
+                  "name": "康宁 (Corning)",
+                  "note": "AI智算中心高密度抗弯曲光纤光缆连接系统鼻祖"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "NOKIA.HE",
+                  "name": "诺基亚 (Nokia, 整合Infinera)",
+                  "note": "芬兰全球DCI数据中心相干光模块与全光骨干网设备巨头"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "5803.T",
+                  "name": "藤仓 (Fujikura)",
+                  "note": "AI超算超高密度蛛网光缆与光纤熔接机全球隐形冠军"
+                }
+              ]
+            },
+            {
+              "id": "aiinfra-copper-pcb-ccl",
+              "l3Name": "高速铜缆连接器(DAC/AEC)与高多层HDI PCB/覆铜板CCL",
+              "chainPosition": "中游机柜高速铜互连与高阶PCB制造",
+              "chainOrder": 3,
+              "summary": "机柜内短距Scale-Up首选低成本低功耗高速铜缆，AI加速卡主板与交换机则驱动高阶HDI/20层+高多层PCB及M8/M9超低损耗覆铜板量价齐升。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "APH",
+                  "name": "安费诺 (Amphenol)",
+                  "note": "垄断AI机柜高速背板铜缆连接器系统的全球精密连接霸主（同业代表：泰科电子(TEL)）"
+                },
+                {
+                  "market": "US",
+                  "ticker": "CRDO",
+                  "name": "Credo Technology",
+                  "note": "AI集群有源铜缆(AEC)与低功耗SerDes互连领创龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002463.SZ",
+                  "name": "沪电股份",
+                  "note": "全球AI服务器OAM加速卡、UBB基板与800G交换机高阶PCB双雄（同业代表：胜宏科技(300476.SZ)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "600183.SH",
+                  "name": "生益科技",
+                  "note": "高频高速极低损耗覆铜板(CCL)国产突围与全球第二大巨头"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "00148.HK",
+                  "name": "建滔集团",
+                  "note": "全球铜箔、玻纤布到覆铜板全垂直一体化规模龙头（同业代表：建滔积层板(01888.HK)）"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "4004.T",
+                  "name": "力森诺科(Resonac)",
+                  "note": "统治M7/M8级AI服务器超低介质损耗覆铜板材料(Megtron)（同业代表：松下电工(6752.T)）"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "007660.KS",
+                  "name": "ISU Petasys (梨树佩塔西斯)",
+                  "note": "英伟达与谷歌AI加速卡超高多层MLB印制电路板韩国核心商"
+                }
+              ]
+            },
+            {
+              "id": "aiinfra-liquid-cooling",
+              "l3Name": "数据中心液冷温控系统与精密空调",
+              "chainPosition": "中游算力中心液冷温控系统集成",
+              "chainOrder": 4,
+              "summary": "单芯片TDP突破1000W迫使数据中心从风冷全面切换至冷板式与浸没式液冷，CDU冷量分配单元、快换接头(UQD)与零泄漏系统集成构筑准入壁垒。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "VRT",
+                  "name": "维谛技术 (Vertiv Holdings)",
+                  "note": "北美AI数据中心全栈液冷CDU、风液混合热管理与供电头号龙头"
+                },
+                {
+                  "market": "US",
+                  "ticker": "MOD",
+                  "name": "摩丁制造 (Modine)",
+                  "note": "超大规模数据中心冷水机组Chiller与精密冷却系统核心商（同业代表：特灵科技(TT)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002837.SZ",
+                  "name": "英维克",
+                  "note": "中国全链条冷板液冷机柜、CDU、快接头与储能温控龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300499.SZ",
+                  "name": "高澜股份",
+                  "note": "数据中心与特高压纯水/氟化液冷热管理核心供应商（同业代表：申菱环境(301018.SZ)）"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "ALFA.ST",
+                  "name": "阿法拉伐 (Alfa Laval)",
+                  "note": "板式换热器全球霸主与收购Motivair布局液冷的欧洲巨头（同业代表：施耐德(SU.PA)）"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6594.T",
+                  "name": "尼得科 (Nidec Corporation)",
+                  "note": "AI服务器冷板液冷CDU分液模块与高可靠水泵核心供应商"
+                }
+              ]
+            },
+            {
+              "id": "aiinfra-power-psu-ups",
+              "l3Name": "AI服务器电源(PSU/BBU)与数据中心UPS配电",
+              "chainPosition": "中游高功率密度AI供电与配电设备",
+              "chainOrder": 5,
+              "summary": "AI机柜功耗飙升驱动服务器电源向5.5kW-12kW钛金级高功率密度、HVDC高压直流(800V)及BBU锂电备电电容平波方案跃迁。",
+              "seedCompanies": [
+                {
+                  "market": "EU",
+                  "ticker": "SU.PA",
+                  "name": "施耐德电气 (Schneider Electric)",
+                  "note": "全球数据中心UPS不间断电源与中低压智能配电柜市占第一"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "LR.PA",
+                  "name": "罗格朗 (Legrand)",
+                  "note": "法国全球数据中心母线槽、智能PDU机柜配电隐形冠军"
+                },
+                {
+                  "market": "US",
+                  "ticker": "ETN",
+                  "name": "伊顿 (Eaton)",
+                  "note": "北美超大规模AI智算中心供配电系统与中压变压器巨头"
+                },
+                {
+                  "market": "US",
+                  "ticker": "VRT",
+                  "name": "维谛技术 (Vertiv Holdings)",
+                  "note": "全栈AI机柜高压直流配电、UPS与热管理一体化龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002851.SZ",
+                  "name": "麦格米特",
+                  "note": "打入英伟达机柜供应链的高功率AI服务器PSU电源模块龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300870.SZ",
+                  "name": "欧陆通",
+                  "note": "国产高功率密度服务器电源模块核心供应商"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6981.T",
+                  "name": "村田制作所 (Murata)",
+                  "note": "AI服务器高功率密度DC-DC电源模块与BBU电芯供应商"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "l1Id": "software-internet",
+      "l1Name": "软件、云计算与互联网平台",
+      "l1Order": 3,
+      "l1Summary": "由网络效应、高转换成本与云订阅经常性收入(ARR)构筑的轻资产印钞机集群，覆盖公有云与大模型底座、企业工业软件安全及全球互联网电商金融科技平台（不含游戏影视音乐泛娱乐）。",
+      "subsectors": [
+        {
+          "l2Id": "cloud-data",
+          "l2Name": "云计算与数据底座",
+          "l2Order": 1,
+          "l2Summary": "数字世界的电力公司与AI智能引擎，超大规模IaaS/PaaS与现代数据栈支撑全球企业算力弹性调度与Agentic AI部署。",
+          "segments": [
+            {
+              "id": "cloud-hyperscale-iaas",
+              "l3Name": "超大规模公有云IaaS/PaaS平台",
+              "chainPosition": "上游底层云算力与云操作系统底座",
+              "chainOrder": 1,
+              "summary": "年均千亿美元级Capex构筑全球绝对规模壁垒，通过全球数据中心光纤骨干网向万千企业出租弹性算力、存储与托管AI模型服务。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "AMZN",
+                  "name": "亚马逊 (AWS)",
+                  "note": "全球公有云IaaS开创者与市场份额第一盈利引擎"
+                },
+                {
+                  "market": "US",
+                  "ticker": "MSFT",
+                  "name": "微软 (Microsoft Azure)",
+                  "note": "企业级混合云与OpenAI生态深度绑定的全球云双雄之一"
+                },
+                {
+                  "market": "US",
+                  "ticker": "GOOGL",
+                  "name": "谷歌 (Google Cloud)",
+                  "note": "自研TPU集群与Vertex AI全栈驱动的高速增长公有云巨头"
+                },
+                {
+                  "market": "US",
+                  "ticker": "ORCL",
+                  "name": "甲骨文 (Oracle OCI)",
+                  "note": "凭借RDMA高速裸金属集群强势崛起的AI训练云基础设施黑马"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "09988.HK",
+                  "name": "阿里巴巴 (阿里云, 美股BABA)",
+                  "note": "亚太第一大公有云平台与通义千问开源大模型云底座"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "03888.HK",
+                  "name": "金山软件",
+                  "note": "小米与金山生态算力及政务企业公有云核心服务商（同业代表：金山云(03896.HK)）"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "035420.KS",
+                  "name": "NAVER (Naver Cloud)",
+                  "note": "韩国本土主权公有云与企业云基础设施领军者"
+                }
+              ]
+            },
+            {
+              "id": "cloud-llm-ai-native",
+              "l3Name": "大模型基础底座与AI原生生产力平台",
+              "chainPosition": "中游认知智能与Agent应用底座",
+              "chainOrder": 2,
+              "summary": "围绕多模态基础大模型预训练/后训练与企业级Agent决策编排，将数据资产转化为自动化知识工作流与垂直高附加值决策系统。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "MSFT",
+                  "name": "微软 (Microsoft Copilot)",
+                  "note": "Office 365 Copilot与GitHub Copilot全球企业AI商业化标杆"
+                },
+                {
+                  "market": "US",
+                  "ticker": "PLTR",
+                  "name": "Palantir Technologies",
+                  "note": "本体论(Ontology)驱动的AIP企业与国防AI决策操作系统龙头"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "REL.L",
+                  "name": "励讯集团 (RELX plc)",
+                  "note": "英国LexisNexis法律科研独家权威语料驱动的AI原生专业生产力典范"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002230.SZ",
+                  "name": "科大讯飞",
+                  "note": "星火认知大模型及教育医疗司法垂直AI应用本土龙头"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "09888.HK",
+                  "name": "百度集团-SW",
+                  "note": "全栈自研昆仑芯、飞桨框架与文心大模型中国AI先驱"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "00020.HK",
+                  "name": "商汤-W (SenseTime)",
+                  "note": "大装置算力底座与“日日新”多模态原生大模型代表"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "06682.HK",
+                  "name": "第四范式",
+                  "note": "企业级先知AI决策平台与行业垂直大模型落地先锋"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "035420.KS",
+                  "name": "NAVER (HyperCLOVA X)",
+                  "note": "韩语生态自主超大规模基础大模型核心平台"
+                }
+              ]
+            },
+            {
+              "id": "cloud-database-middleware",
+              "l3Name": "数据库/数据仓库与中间件基础设施",
+              "chainPosition": "中游数据存储治理核心软件",
+              "chainOrder": 3,
+              "summary": "企业核心交易账本(OLTP)与海量分析湖仓(OLAP)载体，因数据结构深度耦合业务逻辑而具备软件行业最极致的客户粘性与高净留存率(NRR)。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "ORCL",
+                  "name": "甲骨文 (Oracle Database)",
+                  "note": "统治全球金融电信核心交易关系型数据库的常青霸主"
+                },
+                {
+                  "market": "US",
+                  "ticker": "SNOW",
+                  "name": "Snowflake",
+                  "note": "存算分离多云原生云数据仓库与企业AI数据共享平台开创者"
+                },
+                {
+                  "market": "US",
+                  "ticker": "MDB",
+                  "name": "MongoDB",
+                  "note": "全球NoSQL文档型数据库标准与Kafka实时数据流中间件龙头（同业代表：Confluent(CFLT)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688692.SH",
+                  "name": "达梦数据",
+                  "note": "中国纯正自主研发关系型数据库与共享集群信创第一股"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688031.SH",
+                  "name": "星环科技",
+                  "note": "国产企业级大数据分布式湖仓、向量数据库与中间件代表（同业代表：海量数据(603138.SH)）"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "018260.KS",
+                  "name": "三星SDS (Samsung SDS)",
+                  "note": "韩国企业级云数据管理、中间件与生成式AI集成IT巨头"
+                }
+              ]
+            },
+            {
+              "id": "cloud-cdn-observability",
+              "l3Name": "CDN边缘计算与可观测性运维软件(DevOps/APM)",
+              "chainPosition": "中游边缘计算分发与IT可观测性软件",
+              "chainOrder": 4,
+              "summary": "随微服务与Serverless云架构复杂度指数级上升，边缘节点智能分发与全栈日志/指标/链路追踪可观测性成为保障全球在线业务不宕机的刚需。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "NET",
+                  "name": "Cloudflare",
+                  "note": "全球分布式边缘计算Workers、CDN加速与DDoS防护创新龙头"
+                },
+                {
+                  "market": "US",
+                  "ticker": "DDOG",
+                  "name": "Datadog",
+                  "note": "云原生基础设施监控、APM应用性能管理与日志可观测性王者"
+                },
+                {
+                  "market": "US",
+                  "ticker": "DT",
+                  "name": "Dynatrace",
+                  "note": "AI驱动的企业级全栈自动化可观测性与DevSecOps软件研发流水线（同业代表：GitLab(GTLB)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300017.SZ",
+                  "name": "网宿科技",
+                  "note": "中国独立CDN内容分发、边缘计算与安全加速龙头"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "TMV.DE",
+                  "name": "TeamViewer",
+                  "note": "德国全球远程设备连接运维与工业AR数字工作流隐形冠军"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "3774.T",
+                  "name": "IIJ (Internet Initiative Japan)",
+                  "note": "日本骨干网络云连接与本土GPU云托管基础设施先驱（同业代表：樱花互联网(3778.T)）"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "l2Id": "enterprise-software",
+          "l2Name": "企业级与工业软件",
+          "l2Order": 2,
+          "l2Summary": "深植企业财务人事流、创意研发流、工厂制造流与网络安全防线的核心生产力工具，具备极高的流程替换壁垒。",
+          "segments": [
+            {
+              "id": "entsoft-erp-crm-hcm",
+              "l3Name": "企业管理SaaS(ERP/CRM/HCM/财务税控)",
+              "chainPosition": "中游企业核心经营管理SaaS软件",
+              "chainOrder": 1,
+              "summary": "沉淀企业人财物产供销核心制度的工作流记录系统(System of Record)，一旦上线极难替换，正通过内嵌AI Agent从按席位收费迈向按结果收费。",
+              "seedCompanies": [
+                {
+                  "market": "EU",
+                  "ticker": "SAP.DE",
+                  "name": "思爱普 (SAP SE)",
+                  "note": "德国全球跨国制造业与五百强核心ERP企业资源计划绝对霸主"
+                },
+                {
+                  "market": "US",
+                  "ticker": "CRM",
+                  "name": "赛富时 (Salesforce)",
+                  "note": "全球SaaS商业模式鼻祖、CRM客户关系管理与Agentforce领导者"
+                },
+                {
+                  "market": "US",
+                  "ticker": "NOW",
+                  "name": "ServiceNow",
+                  "note": "企业IT数字工作流编排之王与全球云端HCM人力财务双璧（同业代表：Workday(WDAY)）"
+                },
+                {
+                  "market": "US",
+                  "ticker": "INTU",
+                  "name": "Intuit",
+                  "note": "北美中小企业财税软件QuickBooks与个人报税TurboTax垄断者"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "00268.HK",
+                  "name": "金蝶国际",
+                  "note": "中国大型与成长型企业云原生EBC/ERP SaaS转型标杆"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "600588.SH",
+                  "name": "用友网络",
+                  "note": "中国大型央国企ERP与财务管理软件本土龙头"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "4684.T",
+                  "name": "OBIC (欧比克)",
+                  "note": "营业利润率超60%的日本本土ERP神话与云财税SaaS先锋（同业代表：Money Forward(3994.T)）"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "012510.KS",
+                  "name": "Douzone Bizon (多尊信息)",
+                  "note": "韩国本土企业ERP、云财税与AI企业办公软件绝对龙头"
+                }
+              ]
+            },
+            {
+              "id": "entsoft-collab-creative-vertical",
+              "l3Name": "协同办公/创意设计与垂直行业SaaS",
+              "chainPosition": "下游协同创意工具与垂直行业SaaS",
+              "chainOrder": 2,
+              "summary": "高频文档创意工具靠行业文件格式标准锁死生态，建筑、医疗、餐饮、电商等垂直SaaS(Vertical SaaS)则深耕行业专属Know-How与支付闭环。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "ADBE",
+                  "name": "奥多比 (Adobe)",
+                  "note": "全球平面影视数字创意软件(Creative Cloud)与PDF生态绝对垄断者"
+                },
+                {
+                  "market": "US",
+                  "ticker": "VEEV",
+                  "name": "Veeva Systems",
+                  "note": "全球生命科学医药研发CRM垂直SaaS霸主与北美餐饮SaaS标杆（同业代表：Toast(TOST)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688111.SH",
+                  "name": "金山办公",
+                  "note": "中国自主WPS Office协同办公与WPS AI国民级生产力软件龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002410.SZ",
+                  "name": "广联达",
+                  "note": "建筑工程造价垂直软件垄断者与中国金融证券核心交易IT霸主（同业代表：恒生电子(600570.SZ)）"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "NEM.DE",
+                  "name": "内梅切克 (Nemetschek)",
+                  "note": "德国欧洲建筑工程BIM设计与数字媒体三维创作软件隐形冠军"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "4478.T",
+                  "name": "Freee",
+                  "note": "日本云端人事会计协同与企业名片发票数字化垂直SaaS代表（同业代表：Sansan(4443.T)）"
+                }
+              ]
+            },
+            {
+              "id": "entsoft-cad-cae-plm-mes",
+              "l3Name": "工业研发软件(CAD/CAE/PLM)与工控DCS/MES",
+              "chainPosition": "上游工业研发设计软件与工控数字孪生",
+              "chainOrder": 3,
+              "summary": "浓缩百年航空汽车与流程化工物理定律的工业大脑，三维几何内核(CAD)、多物理场有限元仿真(CAE)与流程集散控制(DCS)壁垒深不可测。",
+              "seedCompanies": [
+                {
+                  "market": "EU",
+                  "ticker": "DSY.PA",
+                  "name": "达索系统 (Dassault Systèmes)",
+                  "note": "法国CATIA三维航空汽车设计与3DEXPERIENCE数字孪生PLM全球霸主"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "SIE.DE",
+                  "name": "西门子 (Siemens Digital Industries)",
+                  "note": "NX CAD/Teamcenter PLM与全球第一大TIA工业PLC自动化软件生态"
+                },
+                {
+                  "market": "US",
+                  "ticker": "ADSK",
+                  "name": "欧特克 (Autodesk)",
+                  "note": "AutoCAD工程建筑三维设计标准与工业物联PLM领导者（同业代表：PTC(PTC)）"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "HEXA-B.ST",
+                  "name": "海克斯康 (Hexagon AB)",
+                  "note": "瑞典精密工业测量传感器与CAE工程设计数字孪生跨国巨头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688777.SH",
+                  "name": "中控技术",
+                  "note": "中国流程工业DCS集散控制系统、SIS安全仪表与工业AI绝对龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688083.SH",
+                  "name": "中望软件",
+                  "note": "国产自主二维/三维CAD研发先锋与大型钢铁制造MES/PLC龙头（同业代表：宝信软件(600845.SH)）"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6841.T",
+                  "name": "横河电机 (Yokogawa Electric)",
+                  "note": "全球石油化工LNG流程工业DCS控制系统与精密仪表日系巨头"
+                }
+              ]
+            },
+            {
+              "id": "entsoft-cybersecurity",
+              "l3Name": "网络安全/身份认证与零信任云安全",
+              "chainPosition": "中游网络安全防御与零信任云安全",
+              "chainOrder": 4,
+              "summary": "AI驱动的网络勒索与多云远程办公倒逼企业从传统边界防火墙全面升级至零信任(SASE)、终端威胁检测响应(EDR/XDR)与统一安全平台化。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "PANW",
+                  "name": "派拓网络 (Palo Alto Networks)",
+                  "note": "全球市值最大全栈平台化网络安全、云安全与AI SOC领导者"
+                },
+                {
+                  "market": "US",
+                  "ticker": "CRWD",
+                  "name": "CrowdStrike",
+                  "note": "云原生AI终端威胁检测与响应(EDR/XDR)Falcon平台标杆"
+                },
+                {
+                  "market": "US",
+                  "ticker": "FTNT",
+                  "name": "飞塔信息 (Fortinet)",
+                  "note": "自研SPU安全芯片构建极致性价比防火墙与SD-WAN之王"
+                },
+                {
+                  "market": "US",
+                  "ticker": "ZS",
+                  "name": "Zscaler",
+                  "note": "全球大型跨国企业云原生零信任安全交换网关(SSE)开创者"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "HO.PA",
+                  "name": "泰雷兹 (Thales Cyber & Digital)",
+                  "note": "法国整合Imperva与Gemalto的数据加密、身份认证与云安全巨头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300454.SZ",
+                  "name": "深信服",
+                  "note": "中国企业级全栈云网端安全、零信任VPN与安全GPT代表"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "4704.T",
+                  "name": "趋势科技 (Trend Micro)",
+                  "note": "日本跨国企业级混合云安全与终端防护软件老牌巨头"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "053800.KQ",
+                  "name": "安哲秀研究所 (AhnLab)",
+                  "note": "韩国最具代表性的本土端点反病毒与企业网络安全龙头"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "l2Id": "internet-platforms",
+          "l2Name": "互联网平台与金融科技",
+          "l2Order": 3,
+          "l2Summary": "聚合数十亿用户流量、双边履约网络与支付清算闭环的超级消费互联网生态（不含纯游戏影视内容平台）。",
+          "segments": [
+            {
+              "id": "inet-search-social-ads",
+              "l3Name": "搜索引擎与AI数字广告营销平台",
+              "chainPosition": "下游流量分发入口与AI数字广告变现",
+              "chainOrder": 1,
+              "summary": "掌控全球商业意图搜索与社交推荐信息流入口，AI推荐大模型大幅提升广告点击转化率(ROI)，拥有互联网行业最顶级的自由现金流。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "GOOGL",
+                  "name": "Alphabet (Google Search & YouTube)",
+                  "note": "垄断全球商业意图搜索入口与视频信息流广告的现金牛帝国"
+                },
+                {
+                  "market": "US",
+                  "ticker": "META",
+                  "name": "Meta Platforms",
+                  "note": "30亿+日活社交矩阵叠加AI精准广告投放系统的印钞巨兽"
+                },
+                {
+                  "market": "US",
+                  "ticker": "APP",
+                  "name": "AppLovin",
+                  "note": "AXON AI算法引爆移动应用广告变现效率与开放互联网DSP龙头（同业代表：The Trade Desk(TTD)）"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "00700.HK",
+                  "name": "腾讯控股",
+                  "note": "微信超级社交生态、视频号与搜一搜AI广告内循环中国互联网底座"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "01024.HK",
+                  "name": "快手-W",
+                  "note": "短视频直播内容社区商业化与中文社交媒体广场代表（同业代表：微博-SW(09898.HK)）"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "4689.T",
+                  "name": "LY Corporation (LINE雅虎)",
+                  "note": "统治日本国民级即时通讯LINE与Yahoo! Japan搜索广告门户"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "035420.KS",
+                  "name": "NAVER",
+                  "note": "分别垄断韩国本土搜索引擎入口与国民级社交生态的双巨头（同业代表：Kakao(035720.KS)）"
+                }
+              ]
+            },
+            {
+              "id": "inet-domestic-ecommerce",
+              "l3Name": "国内综合电商与社交电商平台",
+              "chainPosition": "下游线上综合零售与社交电商平台",
+              "chainOrder": 2,
+              "summary": "连接千万产业带商家与亿万消费者的数字商业底座，核心比拼供应链履约效率(自营次日达)、极致性价比算法匹配与商家货币化率(Take Rate)。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "AMZN",
+                  "name": "亚马逊 (Amazon Retail)",
+                  "note": "北美与欧洲Prime会员生态及FBA自建重物流电商霸主"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "09988.HK",
+                  "name": "阿里巴巴-W (淘天集团, 美股BABA)",
+                  "note": "中国最大综合电商货架交易生态与88VIP高价值消费基本盘"
+                },
+                {
+                  "market": "US",
+                  "ticker": "PDD",
+                  "name": "拼多多",
+                  "note": "C2M产业带极致性价比社交电商与高人效运营标杆"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "09618.HK",
+                  "name": "京东集团-SW (美股JD)",
+                  "note": "自营3C家电正品心智与全国仓配一体高效供应链龙头"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "ZAL.DE",
+                  "name": "Zalando",
+                  "note": "欧洲最大时尚鞋服电商平台与中东欧本土综合电商霸主（同业代表：Allegro(ALE.WA)）"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "4755.T",
+                  "name": "乐天集团 (Rakuten)",
+                  "note": "日本积分经济圈综合电商龙头与日本第一大潮流服饰电商（同业代表：ZOZO(3092.T)）"
+                },
+                {
+                  "market": "US",
+                  "ticker": "CPNG",
+                  "name": "Coupang (酷澎, 韩国电商霸主美股上市)",
+                  "note": "凭Rocket黎明达自建物流统治韩国电商市场的“韩国亚马逊”"
+                }
+              ]
+            },
+            {
+              "id": "inet-crossborder-ecommerce",
+              "l3Name": "跨境电商平台与独立站出海生态",
+              "chainPosition": "下游全球化跨境电商与独立站出海平台",
+              "chainOrder": 3,
+              "summary": "依托中国柔性制造供应链高效直连全球消费者，分为全托管/半托管跨境平台、SaaS独立站建站底座及高溢价品牌大卖三种核心商业范式。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "SHOP",
+                  "name": "Shopify",
+                  "note": "赋能全球百万DTC品牌独立站建站、履约与Shop Pay支付的操作系统"
+                },
+                {
+                  "market": "US",
+                  "ticker": "MELI",
+                  "name": "MercadoLibre (美客多)",
+                  "note": "拉美跨境与本土电商及Mercado Pago数字金融绝对霸主"
+                },
+                {
+                  "market": "US",
+                  "ticker": "SE",
+                  "name": "Sea Limited (Shopee)",
+                  "note": "东南亚与台湾地区市占第一的电商与数字金融生态巨头"
+                },
+                {
+                  "market": "US",
+                  "ticker": "PDD",
+                  "name": "拼多多 (Temu)",
+                  "note": "全托管/半托管重塑全球跨境性价比供应链的出海平台巨头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300866.SZ",
+                  "name": "安克创新",
+                  "note": "数码充电、便携储能与智能安防全球化自主品牌出海标杆"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "301376.SZ",
+                  "name": "致欧科技",
+                  "note": "欧美线上家居家具大件跨境出海头部自主品牌"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "PRX.AS",
+                  "name": "Prosus",
+                  "note": "荷兰上市全球新兴市场分类电商与互联网平台投资控股巨头"
+                }
+              ]
+            },
+            {
+              "id": "inet-local-services-mobility",
+              "l3Name": "本地生活/外卖餐饮与网约车共享出行平台",
+              "chainPosition": "下游高频即时履约与城市共享出行网络",
+              "chainOrder": 4,
+              "summary": "极度依赖城市级双边密度(骑手/司机与商户/乘客)的高频LBS即时履约网络，规模临界点突破后具备强大的运营杠杆与到店酒旅交叉变现力。",
+              "seedCompanies": [
+                {
+                  "market": "HK",
+                  "ticker": "03690.HK",
+                  "name": "美团-W",
+                  "note": "中国分钟级即时配送外卖、闪购与到店酒旅本地生活绝对霸主"
+                },
+                {
+                  "market": "US",
+                  "ticker": "UBER",
+                  "name": "优步 (Uber Technologies)",
+                  "note": "全球最大网约车出行与Uber Eats即时外卖协同网络巨头"
+                },
+                {
+                  "market": "US",
+                  "ticker": "DASH",
+                  "name": "DoorDash",
+                  "note": "北美餐饮外卖与生鲜杂货即时零售市占率第一龙头"
+                },
+                {
+                  "market": "US",
+                  "ticker": "YMM",
+                  "name": "满帮集团",
+                  "note": "中国跨城数字干线货运车货智能匹配平台垄断龙头"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "09699.HK",
+                  "name": "顺丰同城",
+                  "note": "中国规模最大的独立第三方即时配送履约平台"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "DHER.DE",
+                  "name": "Delivery Hero",
+                  "note": "覆盖欧亚拉美中东40余国(含韩国Baemin)的德国跨国外卖巨头"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "035720.KS",
+                  "name": "Kakao (Kakao Mobility)",
+                  "note": "掌控韩国国民级出租车代驾与本地出行服务的生态平台"
+                }
+              ]
+            },
+            {
+              "id": "inet-fintech-payments-brokers",
+              "l3Name": "数字支付钱包/互联网券商与金融科技SaaS",
+              "chainPosition": "下游线上支付清算与数字化零售券商平台",
+              "chainOrder": 5,
+              "summary": "切入高频收单清算、跨境低成本汇款与零佣金移动证券交易，凭借极低获客成本、高活跃度保证金利息与算法风控颠覆传统零售金融前台。",
+              "seedCompanies": [
+                {
+                  "market": "EU",
+                  "ticker": "ADYEN.AS",
+                  "name": "Adyen",
+                  "note": "荷兰单一代码库构建的全球跨国大商户统一收单清算科技标杆"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "WISE.L",
+                  "name": "Wise plc",
+                  "note": "英国重构全球个人与中小企业低成本实时跨境汇款网络先锋"
+                },
+                {
+                  "market": "US",
+                  "ticker": "PYPL",
+                  "name": "PayPal",
+                  "note": "欧美在线电子钱包鼻祖与Square商户生态+Cash App双轮巨头（同业代表：Block(XYZ)）"
+                },
+                {
+                  "market": "US",
+                  "ticker": "HOOD",
+                  "name": "Robinhood",
+                  "note": "美股新一代移动散户期权加密券商与全球低成本自动化盈透证券（同业代表：Interactive Brokers(IBKR)）"
+                },
+                {
+                  "market": "US",
+                  "ticker": "FUTU",
+                  "name": "富途控股",
+                  "note": "中国香港与新加坡及全球华人跨境互联网港美股券商绝对龙头（同业代表：老虎证券(TIGR)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300059.SZ",
+                  "name": "东方财富",
+                  "note": "中国最大财经流量门户、天天基金代销与互联网零售证券龙头"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "8473.T",
+                  "name": "SBI Holdings",
+                  "note": "日本第一大互联网综合金融券商集团与本土在线支付网关霸主（同业代表：GMO Payment(3769.T)）"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "377300.KS",
+                  "name": "Kakao Pay",
+                  "note": "依托KakaoTalk生态的韩国国民级移动支付与数字理财平台"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "l1Id": "auto-robotics-mfg",
+      "l1Name": "智能汽车、机器人与高端制造",
+      "l1Order": 4,
+      "l1Summary": "物理世界机电一体化与具身AI融合的主战场，覆盖新能源与全球整车、智能电驱底盘汽零、人形机器人核心部件、机床工业自动化、工程船海及航空航天重工。",
+      "subsectors": [
+        {
+          "l2Id": "vehicles",
+          "l2Name": "整车制造",
+          "l2Order": 1,
+          "l2Summary": "电动化垂直整合与端到端自动驾驶重塑百年汽车工业格局，涵盖纯电混动新势力、跨国车企巨头及重卡两轮商用动力。",
+          "segments": [
+            {
+              "id": "veh-ev-nev-makers",
+              "l3Name": "新能源纯电与混动乘用车整车",
+              "chainPosition": "下游电动智能终端品牌",
+              "chainOrder": 1,
+              "summary": "以三电垂直一体化降本、高压超充架构与智驾座舱软件定义为核武器，从中国本土内卷加速迈向全球化产能出海与高阶Robotaxi商业化。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "TSLA",
+                  "name": "特斯拉 (Tesla)",
+                  "note": "全球纯电动车开创者、FSD端到端自动驾驶与Robotaxi标杆"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002594.SZ",
+                  "name": "比亚迪 (港股01211.HK)",
+                  "note": "全球新能源汽车销量冠军，刀片电池与DM混动全产业链垂直整合霸主"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "601127.SH",
+                  "name": "赛力斯",
+                  "note": "与华为鸿蒙智行深度合作打造问界高端智能豪华SUV黑马"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "02015.HK",
+                  "name": "理想汽车-W (美股LI)",
+                  "note": "精准定义家庭增程与高压纯电SUV的新势力率先规模盈利标杆"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "01810.HK",
+                  "name": "小米集团-W (小米汽车)",
+                  "note": "人车家全生态爆款智能轿跑新贵与全栈自研智驾先锋（同业代表：小鹏汽车-W(09868.HK)）"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "09863.HK",
+                  "name": "零跑汽车",
+                  "note": "全域自研性价比出海新锐(Stellantis入股)与极氪银河新能源巨头（同业代表：吉利汽车(00175.HK)）"
+                }
+              ]
+            },
+            {
+              "id": "veh-global-legacy-hybrid",
+              "l3Name": "全球综合传统车企与混动巨头",
+              "chainPosition": "下游跨国多品牌整车帝国",
+              "chainOrder": 2,
+              "summary": "拥有全球经销服务网络、强悍油电混动(HEV)利润池或顶奢跑车定价权，依靠高分红回购与稳健现金流在电动化转型期展现强劲韧性。",
+              "seedCompanies": [
+                {
+                  "market": "JP",
+                  "ticker": "7203.T",
+                  "name": "丰田汽车 (Toyota Motor)",
+                  "note": "全球汽车产销第一帝国，THS油电混动技术统治全球高利润市场"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "RACE.MI",
+                  "name": "法拉利 (Ferrari, 美股RACE)",
+                  "note": "按顶奢配额限量销售、营业利润率近30%的超跑皇冠明珠"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "BMW.DE",
+                  "name": "宝马集团 (BMW)",
+                  "note": "德国豪华车标杆(Neue Klasse纯电平台)与全球多品牌汽车工业巨头（同业代表：大众集团(VOW3.DE)）"
+                },
+                {
+                  "market": "US",
+                  "ticker": "GM",
+                  "name": "通用汽车 (General Motors)",
+                  "note": "北美高利润全尺寸皮卡SUV霸主与大规模股票回购价值代表（同业代表：福特(F)）"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "005380.KS",
+                  "name": "现代汽车 (Hyundai Motor)",
+                  "note": "跃居全球销量前三、北美混动与Genesis豪华品牌盈利强劲的韩系双雄（同业代表：起亚(000270.KS)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "601633.SH",
+                  "name": "长城汽车 (港股02333.HK)",
+                  "note": "中国硬派越野坦克SUV、皮卡霸主与高毛利海外出口标杆"
+                }
+              ]
+            },
+            {
+              "id": "veh-commercial-twowheel",
+              "l3Name": "商用车(重卡/客车/特种车)与两轮摩托动力",
+              "chainPosition": "下游生产资料运输与个性化动力",
+              "chainOrder": 3,
+              "summary": "重卡客车作为生产资料聚焦全生命周期成本(TCO)、天然气/电动化替代与一带一路出口；大排量玩乐摩托与全地形车(UTV)则享全球高毛利品牌溢价。",
+              "seedCompanies": [
+                {
+                  "market": "EU",
+                  "ticker": "VOLV-B.ST",
+                  "name": "沃尔沃集团 (AB Volvo)",
+                  "note": "统治欧美高端重型卡车、电动重卡与商用动力的欧洲双巨头（同业代表：戴姆勒卡车(DTG.DE)）"
+                },
+                {
+                  "market": "US",
+                  "ticker": "PCAR",
+                  "name": "帕卡 (PACCAR)",
+                  "note": "拥有Kenworth与Peterbilt顶级重卡品牌、连续数十年盈利的北美标杆"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "000338.SZ",
+                  "name": "潍柴动力 (港股02338.HK)",
+                  "note": "全球重卡大马力天然气/柴油发动机与重卡出口绝对龙头（同业代表：中国重汽(03808.HK)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "600066.SH",
+                  "name": "宇通客车",
+                  "note": "全球最大大中型客车与高毛利海外新能源电动巴士出口霸主"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "603129.SH",
+                  "name": "春风动力",
+                  "note": "北美欧洲全地形车(ATV/UTV)中大排量摩托与智能短交通出海双星（同业代表：九号公司(689009.SH)）"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "7267.T",
+                  "name": "本田技研 (Honda)",
+                  "note": "统治全球燃油及大排量两轮摩托车市场的日本绝对霸主（同业代表：雅马哈发动机(7272.T)）"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "l2Id": "auto-parts",
+          "l2Name": "智能电动汽零",
+          "l2Order": 2,
+          "l2Summary": "围绕汽车“电动化、智能化、轻量化”单车价值量跃升，中国Tier-1凭极致响应速度崛起并与欧美日传统汽零巨头全球竞合。",
+          "segments": [
+            {
+              "id": "autopart-adas-lidar",
+              "l3Name": "智能驾驶域控制器/算法与激光雷达毫米波感知",
+              "chainPosition": "中游智能驾驶域控与激光雷达感知部件",
+              "chainOrder": 1,
+              "summary": "城市NOA与L3/L4自动驾驶加速下沉至10-20万元主流车型，高算力智驾域控制器、数字化固态激光雷达与4D毫米波雷达迎来规模效应拐点。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "002920.SZ",
+                  "name": "德赛西威",
+                  "note": "英伟达Orin/Thor高阶智驾域控制器与智能座舱中国双料龙头"
+                },
+                {
+                  "market": "US",
+                  "ticker": "HSAI",
+                  "name": "禾赛科技 (港股02525.HK)",
+                  "note": "全球前装量产车载与机器人激光雷达市占率领先的中国双雄（同业代表：速腾聚创(02498.HK)）"
+                },
+                {
+                  "market": "US",
+                  "ticker": "MBLY",
+                  "name": "Mobileye Global",
+                  "note": "全球累计出货超亿颗ADAS视觉辅助驾驶芯片与系统老牌霸主"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "FR.PA",
+                  "name": "法雷奥 (Valeo)",
+                  "note": "欧美智能驾驶超声波/激光感知传感器与电子电气架构Tier-1巨头（同业代表：安波福(APTV)）"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6902.T",
+                  "name": "电装 (DENSO Corporation)",
+                  "note": "丰田体系全球第二大综合汽车电子、ADAS传感器与热管理巨头"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "012330.KS",
+                  "name": "现代摩比斯 (Hyundai Mobis)",
+                  "note": "韩国最大智驾电控、线控模块与全栈汽零Tier-1旗舰"
+                }
+              ]
+            },
+            {
+              "id": "autopart-smart-cockpit-hud",
+              "l3Name": "智能座舱域控/HUD/车载显示与车载声学",
+              "chainPosition": "中游智能座舱域控、HUD与车载声学部件",
+              "chainOrder": 2,
+              "summary": "消费者感知最直观的差异化配置，AR-HUD抬头显示、多联OLED吸顶屏与杜比全景声功放扬声器显著推升单车电子座舱ASP。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "002906.SZ",
+                  "name": "华阳集团",
+                  "note": "AR-HUD抬头显示、座舱域控与车载无线充电国产核心龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "600699.SH",
+                  "name": "均胜电子",
+                  "note": "全球汽车安全气囊方向盘第二大巨头并深耕智能座舱人机交互"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688533.SH",
+                  "name": "上声电子",
+                  "note": "全球新能源车企车载扬声器与独立功放声学系统隐形冠军"
+                },
+                {
+                  "market": "US",
+                  "ticker": "VC",
+                  "name": "伟世通 (Visteon)",
+                  "note": "全球数字仪表集群、座舱域控制器与顶级车载音响标杆（同业代表：哈曼(三星005930.KS旗下)）"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "FRVIA.PA",
+                  "name": "佛瑞亚 (Forvia)",
+                  "note": "佛吉亚与海拉合并的欧洲智能座舱内饰与电子照明巨擘"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "066570.KS",
+                  "name": "LG电子 (VS车载事业部)",
+                  "note": "欧美车企高端P-OLED车载信息娱乐大屏与远程信息处理主力"
+                }
+              ]
+            },
+            {
+              "id": "autopart-chassis-suspension",
+              "l3Name": "线控底盘(转向/制动)/空气悬架与减震系统",
+              "chainPosition": "中游线控底盘执行器与空气悬架系统",
+              "chainOrder": 3,
+              "summary": "高阶自动驾驶的最终物理执行端，One-Box线控制动(EMB)、线控转向(SBW)与双腔空气悬架+CDC电磁减震正打破德日外资长期垄断。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "601689.SH",
+                  "name": "拓普集团",
+                  "note": "平台型汽零标杆，覆盖轻量化底盘、线控转向制动、空悬与机器人执行器"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "603596.SH",
+                  "name": "伯特利",
+                  "note": "中国本土One-Box线控制动WCBS、EPB与转向国产替代龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "603197.SH",
+                  "name": "保隆科技",
+                  "note": "国产乘用车双腔空气悬架、储气罐与传感器量产龙头"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "CON.DE",
+                  "name": "大陆集团 (Continental)",
+                  "note": "德国线控制动MK C2与电子空气悬架系统传统Tier-1巨头"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "BRE.MI",
+                  "name": "布雷博 (Brembo)",
+                  "note": "意大利全球超跑与高端新能源车高性能制动卡钳线控制动霸主"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "7259.T",
+                  "name": "爱信 (Aisin Corporation)",
+                  "note": "日本自动变速箱、电驱桥与底盘制动控制核心巨头"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "204320.KS",
+                  "name": "HL万都 (HL Mando)",
+                  "note": "率先量产线控转向(Steer-by-Wire)与线控制动的韩国底盘龙头"
+                }
+              ]
+            },
+            {
+              "id": "autopart-thermal-diecasting",
+              "l3Name": "汽车热管理模块与一体化压铸轻量化结构件",
+              "chainPosition": "中游整车热管理模块与一体化压铸结构件",
+              "chainOrder": 4,
+              "summary": "电动车热泵热管理系统单车价值量是燃油车3倍以上(电子膨胀阀/集成冷媒流道板)，万吨级铝镁合金一体化压铸则重塑白车身制造效率。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "002050.SZ",
+                  "name": "三花智控",
+                  "note": "全球新能源汽车热管理电子膨胀阀霸主，并切入人形机器人旋转执行器"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002126.SZ",
+                  "name": "银轮股份",
+                  "note": "新能源车与商用车热管理龙头，拓展数据中心液冷与储能温控"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "600933.SH",
+                  "name": "爱柯迪",
+                  "note": "精密铝合金高压压铸件与新能源汽车轻量化结构件出海标杆"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "00558.HK",
+                  "name": "力劲科技",
+                  "note": "全球超大型万吨级一体化压铸机(Giga Press)首创与核心供应商"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "FR.PA",
+                  "name": "法雷奥 (Valeo)",
+                  "note": "法国全球整车800V热泵热管理与电池冷却模块顶级Tier-1巨头"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6902.T",
+                  "name": "电装 (DENSO)",
+                  "note": "全球整车热泵空调与精密热管理系统市占率第一霸主"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "018880.KS",
+                  "name": "翰昂系统 (Hanon Systems)",
+                  "note": "全球前三独立汽车热能与电动车热泵管理跨国供应商"
+                }
+              ]
+            },
+            {
+              "id": "autopart-interior-lighting-safety",
+              "l3Name": "汽车内外饰/车灯照明/座椅与被动安全",
+              "chainPosition": "中游智能车灯、座椅内饰与被动安全件",
+              "chainOrder": 5,
+              "summary": "DLP投影矩阵ADB智能车灯、零重力通风按摩电动座椅具备显著消费升级属性，安全气囊与安全带则由全球极少数高壁垒寡头垄断。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "ALV",
+                  "name": "奥托立夫 (Autoliv, 瑞典/美股)",
+                  "note": "垄断全球超40%汽车安全气囊与安全带市场的被动安全绝对霸主"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "601799.SH",
+                  "name": "星宇股份",
+                  "note": "中国自主乘用车智能ADB/DLP矩阵大灯与氛围灯独立龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "603997.SH",
+                  "name": "继峰股份",
+                  "note": "乘用车座椅国产替代破局者与新能源豪华智能仪表板内饰总成黑马（同业代表：新泉股份(603179.SH)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "600741.SH",
+                  "name": "华域汽车",
+                  "note": "国内规模最大综合内外饰总成商与全球电池盒及外饰铝饰条龙头（同业代表：敏实集团(00425.HK)）"
+                },
+                {
+                  "market": "US",
+                  "ticker": "LEA",
+                  "name": "李尔 (Lear)",
+                  "note": "统治全球豪华车与乘用车整椅市场的北美两大座椅寡头（同业代表：安道拓(ADNT)）"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "7276.T",
+                  "name": "小糸制作所 (Koito)",
+                  "note": "全球第一大汽车车灯照明巨头与日系汽车座椅内饰核心龙头（同业代表：丰田纺织(3116.T)）"
+                }
+              ]
+            },
+            {
+              "id": "autopart-tires-glass-wiring",
+              "l3Name": "乘用商用轮胎与汽车福耀玻璃/高压连接器线束",
+              "chainPosition": "中游轮胎、汽车玻璃与高压连接线束",
+              "chainOrder": 6,
+              "summary": "轮胎兼具前装配套与70%后市场刚性替换消费属性，天幕镀膜调光汽车玻璃全球一超多强，800V高压铝线束连接器随电动化单车价值翻倍。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "600660.SH",
+                  "name": "福耀玻璃 (港股03606.HK)",
+                  "note": "全球市占率超35%、净利率冠绝全球汽车制造业的汽车玻璃绝对霸主"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "601058.SH",
+                  "name": "赛轮轮胎",
+                  "note": "液体黄金轮胎技术突破与全球化海外工厂高盈利中国轮胎双雄（同业代表：森麒麟(002984.SZ)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "605333.SH",
+                  "name": "沪光股份",
+                  "note": "新能源汽车高低压整车线束与车载高频高速连接器国产龙头（同业代表：电连技术(300679.SZ)）"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "ML.PA",
+                  "name": "米其林 (Michelin)",
+                  "note": "全球高端轮胎与超跑电动车原配胎定价权双标杆（同业代表：倍耐力(PIRC.MI)）"
+                },
+                {
+                  "market": "US",
+                  "ticker": "TEL",
+                  "name": "泰科电子 (TE Connectivity)",
+                  "note": "垄断全球汽车高压连接器与整车高低压线束架构的跨国霸主（同业代表：安波福(APTV)）"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "5108.T",
+                  "name": "普利司通 (Bridgestone)",
+                  "note": "全球最大橡胶轮胎巨头之一与全球前三汽车线束霸主（同业代表：住友电工(5802.T)）"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "161390.KS",
+                  "name": "韩泰轮胎 (Hankook Tire)",
+                  "note": "iON电动车专用胎表现强劲的全球前七大韩国轮胎龙头"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "l2Id": "robotics",
+          "l2Name": "具身智能与机器人",
+          "l2Order": 3,
+          "l2Summary": "AI从数字屏幕走向物理世界交互的终极载体，人形机器人整机量产元年开启，精密丝杠、谐波减速器、空心杯电机与六维力传感器卡位硬件价值高地。",
+          "segments": [
+            {
+              "id": "robot-humanoid-embodied-ai",
+              "l3Name": "人形机器人整机与通用具身智能平台",
+              "chainPosition": "下游整机系统与具身大模型大脑",
+              "chainOrder": 1,
+              "summary": "融合多模态世界模型(VLA)与高自由度双足/轮式全身运动控制，率先在汽车总装工厂、仓储物流与特种商业场景开启规模化实训上岗。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "TSLA",
+                  "name": "特斯拉 (Tesla Optimus)",
+                  "note": "复用FSD视觉神经网络与车规供应链推进百万台级人形机器人量产"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "09880.HK",
+                  "name": "优必选 (UBTECH)",
+                  "note": "港股人形机器人第一股，Walker S系列进入多家车企总装产线实训"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "02432.HK",
+                  "name": "越疆科技 (Dobot)",
+                  "note": "全球协作机器人与具身智能灵巧操作平台先锋"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "005380.KS",
+                  "name": "现代汽车 (控股波士顿动力 Boston Dynamics)",
+                  "note": "旗下Atlas电驱人形机器人代表全球双足运动控制最高工程水准"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "277810.KQ",
+                  "name": "Rainbow Robotics",
+                  "note": "三星电子控股的韩国双足人形机器人先驱与韩国第一大协作机器人龙头（同业代表：斗山机器人(454910.KS)）"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "7012.T",
+                  "name": "川崎重工",
+                  "note": "日本Kaleido人形机器人研发积淀与全球具身智能生态重要资本推手（同业代表：软银集团(9984.T)）"
+                }
+              ]
+            },
+            {
+              "id": "robot-reducers-leadscrews",
+              "l3Name": "机器人精密减速器(谐波/RV)与行星滚柱丝杠导轨",
+              "chainPosition": "上游高壁垒精密机械传动核心",
+              "chainOrder": 2,
+              "summary": "占人形机器人BOM成本最高的纯机械硬件，反向式行星滚柱丝杠与柔轮谐波减速器依赖特种轴承钢热处理及微米级螺纹磨床加工壁垒。",
+              "seedCompanies": [
+                {
+                  "market": "JP",
+                  "ticker": "6324.T",
+                  "name": "哈默纳科 (Harmonic Drive Systems)",
+                  "note": "全球谐波减速器发明者与高端人形/协作机器人绝对技术标杆"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6268.T",
+                  "name": "纳博特斯克 (Nabtesco)",
+                  "note": "垄断全球60%大型多关节工业机器人RV精密减速器的隐形霸主"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6481.T",
+                  "name": "THK",
+                  "note": "全球直线运动导轨(LM Guide)鼻祖与精密滚珠丝杠巨头（同业代表：日本精工(6471.T)）"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "SKF-B.ST",
+                  "name": "斯凯孚 (SKF, 旗下Ewellix生态)",
+                  "note": "欧洲行星滚柱丝杠与精密机器人交叉滚子轴承技术源头（同业代表：舍弗勒(SHA0.DE)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688017.SH",
+                  "name": "绿的谐波",
+                  "note": "打破日企垄断的中国谐波减速器与机电一体化旋转关节龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002472.SZ",
+                  "name": "双环传动",
+                  "note": "国产RV减速器精密齿轮冠军与重金布局高精度行星滚柱丝杠龙头（同业代表：恒立液压(601100.SH)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "603009.SH",
+                  "name": "北特科技",
+                  "note": "人形机器人反向行星滚柱丝杠与精密螺纹磨床量产先锋（同业代表：贝斯特(300580.SZ)）"
+                }
+              ]
+            },
+            {
+              "id": "robot-motors-force-sensors",
+              "l3Name": "空心杯/无框力矩伺服电机与六维力/触觉编码器传感器",
+              "chainPosition": "上游灵巧手驱动与触觉力控神经",
+              "chainOrder": 3,
+              "summary": "20+自由度灵巧手依赖高功率密度无铁芯空心杯电机与微型腱绳驱动，六维力矩传感器、电子皮肤触觉与磁光电编码器赋予机器人精细交互闭环。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "603728.SH",
+                  "name": "鸣志电器",
+                  "note": "收购瑞士T Motion跻身全球前列的空心杯电机与精密步进驱动龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688160.SH",
+                  "name": "步科股份",
+                  "note": "协作与人形机器人无框力矩电机及低压伺服驱控核心供应商"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "603662.SH",
+                  "name": "柯力传感",
+                  "note": "工业应变式传感器龙头并加速量产人形机器人六维力矩传感器"
+                },
+                {
+                  "market": "US",
+                  "ticker": "NOVT",
+                  "name": "Novanta",
+                  "note": "旗下ATI垄断全球高端机器人六维力传感器、Celera领跑精密编码器"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "RSW.L",
+                  "name": "雷尼绍 (Renishaw)",
+                  "note": "英国全球超高精度光栅磁栅位置编码器与精密测量隐形冠军"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6594.T",
+                  "name": "尼得科 (Nidec)",
+                  "note": "全球精密微特无刷电机与减速驱动模组绝对霸主"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6479.T",
+                  "name": "美蓓亚三美 (MinebeaMitsumi)",
+                  "note": "超微型滚珠轴承、谐波电机与六维力传感器组件日系隐形霸主"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "l2Id": "heavy-advanced-mfg",
+          "l2Name": "高端装备与国防重工",
+          "l2Order": 4,
+          "l2Summary": "大国重器与现代工业母机基石，涵盖五轴机床激光、工业自动化四大家族、工程矿山机械、远洋造船及商业航天国防航发。",
+          "segments": [
+            {
+              "id": "heavy-cnc-machine-laser",
+              "l3Name": "数控机床/硬质合金刀具与工业激光加工设备",
+              "chainPosition": "上游工业母机数控机床与激光加工装备",
+              "chainOrder": 1,
+              "summary": "制造一切机器的“工业母机”，五轴联动数控系统是航空叶盘核心壁垒，数控刀片作为“工业牙齿”具高频耗材属性，万瓦光纤激光正全面替代传统切割焊接。",
+              "seedCompanies": [
+                {
+                  "market": "JP",
+                  "ticker": "6954.T",
+                  "name": "发那科 (FANUC)",
+                  "note": "垄断全球高端机床CNC数控系统大脑与小型加工中心绝对霸主"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6141.T",
+                  "name": "DMG森精机 (DMG MORI)",
+                  "note": "德日合璧全球高端五轴联动复合加工中心与精密模具机床顶级名企（同业代表：牧野铣床(6135.T)）"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "SAND.ST",
+                  "name": "山特维克 (Sandvik)",
+                  "note": "瑞典可乐满(Coromant)领衔全球高端硬质合金数控切削刀具第一王者"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "000988.SZ",
+                  "name": "华工科技",
+                  "note": "中国工业激光切割焊接智能装备与光电产业核心双龙头（同业代表：大族激光(002008.SZ)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688305.SH",
+                  "name": "科德数控",
+                  "note": "自研数控系统的五轴联动航空机床先锋与国产大型龙门卧加龙头（同业代表：海天精工(601882.SH)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300747.SZ",
+                  "name": "锐科激光",
+                  "note": "国产光纤激光器龙头与毛利率近80%的激光切割运动控制软件隐形冠军（同业代表：柏楚电子(688188.SH)）"
+                }
+              ]
+            },
+            {
+              "id": "heavy-industrial-automation",
+              "l3Name": "传统四大家族与国产工业机器人/自动化产线",
+              "chainPosition": "中游工厂自动化PLC伺服与工业机械臂",
+              "chainOrder": 2,
+              "summary": "汽车焊装、3C装配与光伏锂电无人黑灯工厂基石，PLC控制器、通用伺服系统、变频器与六轴/SCARA工业机械臂构成万亿级FA工厂自动化生态。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "300124.SZ",
+                  "name": "汇川技术",
+                  "note": "中国工控自动化绝对之王，伺服变频PLC与SCARA机器人全面超越外资"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002747.SZ",
+                  "name": "埃斯顿",
+                  "note": "中国本土六轴多关节工业机器人出货量第一龙头"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "ABBN.SW",
+                  "name": "ABB集团",
+                  "note": "全球工业机器人四大家族之首与全球工厂自动化PLC霸主（同业代表：西门子(SIE.DE)）"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6506.T",
+                  "name": "安川电机 (Yaskawa)",
+                  "note": "工业机器人四大家族日系双璧，交流伺服电机与黄小仙机械臂标杆（同业代表：发那科(6954.T)）"
+                },
+                {
+                  "market": "US",
+                  "ticker": "ROK",
+                  "name": "罗克韦尔自动化 (Rockwell)",
+                  "note": "北美离散制造Allen-Bradley PLC与流程控制自动化霸主（同业代表：艾默生(EMR)）"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "ATCO-A.ST",
+                  "name": "阿特拉斯·科普柯 (Atlas Copco)",
+                  "note": "瑞典全球工业空压机、半导体真空泵与工业装配工具传奇复利巨头"
+                }
+              ]
+            },
+            {
+              "id": "heavy-construction-mining-agri",
+              "l3Name": "工程机械/矿山机械与大型农业机械",
+              "chainPosition": "下游工程机械、矿山机械与大型农机整机",
+              "chainOrder": 3,
+              "summary": "露天铜金矿山大型电驱矿卡挖掘机景气长牛，中国工程机械龙头正依托电动化成本优势与全球代理商网络在欧美新兴市场加速抢占份额。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "CAT",
+                  "name": "卡特彼勒 (Caterpillar)",
+                  "note": "百年全球工程机械、大型矿山机械与能源动力引擎绝对霸主"
+                },
+                {
+                  "market": "US",
+                  "ticker": "DE",
+                  "name": "迪尔股份 (John Deere)",
+                  "note": "全球第一大大型农业机械巨头，AI精准喷洒与无人拖拉机订阅先锋"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6301.T",
+                  "name": "小松制作所 (Komatsu)",
+                  "note": "全球第二大矿山工程机械巨头(无人矿卡先驱)与亚洲农机小挖霸主（同业代表：久保田(6326.T)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "600031.SH",
+                  "name": "三一重工",
+                  "note": "挖掘机、起重机与混凝土机械全球化出海领军中国双巨头（同业代表：徐工机械(000425.SZ)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "601100.SH",
+                  "name": "恒立液压",
+                  "note": "打破国际垄断的高压油缸泵阀核心件王者与高空机械起重机出海强企（同业代表：中联重科(000157.SZ)）"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "EPI-A.ST",
+                  "name": "安百拓 (Epiroc)",
+                  "note": "北欧地下硬岩矿山凿岩掘进与矿石破碎选矿装备全球隐形双雄（同业代表：美卓(METSO.HE)）"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "241560.KS",
+                  "name": "斗山山猫 (Doosan Bobcat)",
+                  "note": "垄断北美小型滑移装载机与紧凑型市政工程机械的韩资龙头"
+                }
+              ]
+            },
+            {
+              "id": "heavy-shipbuilding-offshore",
+              "l3Name": "民用造船/海洋工程与特种船配动力",
+              "chainPosition": "下游远洋船舶总装、海工装备与船用动力",
+              "chainOrder": 4,
+              "summary": "船龄老龄化替换叠加IMO碳排放双燃料绿色强制新规，中韩船厂船台排期饱和至2028年以后，大型LNG运输船、双燃料箱船与FPSO海工盈利高企。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "600150.SH",
+                  "name": "中国船舶 (合并中国重工)",
+                  "note": "全球手持订单规模最大的造船巨无霸，集齐航母邮轮LNG三颗明珠"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "600685.SH",
+                  "name": "中船防务",
+                  "note": "特种军民融合造船华南主力与低速双燃料船用柴油机核心龙头（同业代表：中国动力(600482.SH)）"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "009540.KS",
+                  "name": "HD韩国造船海洋 (HD KSOE)",
+                  "note": "现代重工母公司，全球大型高附加值LNG运输船与甲醇氨动力船霸主"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "042660.KS",
+                  "name": "韩华海洋 (Hanwha Ocean)",
+                  "note": "韩国三大造船巨头成员，深耕LNG船、FLNG浮式液化海工与潜艇（同业代表：三星重工(010140.KS)）"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "GTT.PA",
+                  "name": "法国GTT (Gaztransport & Technigaz)",
+                  "note": "专利授权净利率超50%、垄断全球超90%LNG船低温薄膜围护系统"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "7011.T",
+                  "name": "三菱重工",
+                  "note": "日本特种船与全球主流船用低速二冲程主机核心制造商（同业代表：今治造船产业链(三井E&S 7003.T)）"
+                }
+              ]
+            },
+            {
+              "id": "heavy-aerospace-defense",
+              "l3Name": "商业航天/民航大飞机产业链与国防航空发动机装备",
+              "chainPosition": "下游民航大飞机、商业航天与国防航发整机",
+              "chainOrder": 5,
+              "summary": "干线民航客机与航发靠长达30年高毛利备件大修(MRO)赚钱，地缘重塑引爆欧美韩防务补库，可回收火箭与低轨星座开启商业航天万亿蓝海。",
+              "seedCompanies": [
+                {
+                  "market": "EU",
+                  "ticker": "AIR.PA",
+                  "name": "空中客车 (Airbus)",
+                  "note": "全球干线民航客机交付霸主与LEAP窄体机航空发动机合资核心巨头（同业代表：赛峰(SAF.PA)）"
+                },
+                {
+                  "market": "US",
+                  "ticker": "GE",
+                  "name": "GE航空航天 (GE Aerospace)",
+                  "note": "垄断全球商用宽窄体客机航发售后MRO利润池的绝对皇冠双雄（同业代表：雷神技术(RTX)）"
+                },
+                {
+                  "market": "US",
+                  "ticker": "LMT",
+                  "name": "洛克希德·马丁",
+                  "note": "F-35五代机全球最大军工巨头与美股商业可回收运载火箭卫星先锋（同业代表：Rocket Lab(RKLB)）"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "RHM.DE",
+                  "name": "莱茵金属 (Rheinmetall)",
+                  "note": "欧洲防务重整再武装周期火炮弹药装甲车与跨国军工领涨龙头（同业代表：贝宜系统(BA.L)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "600760.SH",
+                  "name": "中航沈飞",
+                  "note": "中国歼击机整机核心总装上市平台与国产军民用航空发动机唯一主机厂（同业代表：航发动力(600893.SH)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "000768.SZ",
+                  "name": "中航西飞",
+                  "note": "运20与C919大飞机机体大部件主力及低轨星网卫星制造国家队（同业代表：中国卫星(600118.SH)）"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "012450.KS",
+                  "name": "韩华航空航天 (Hanwha Aerospace)",
+                  "note": "K9自行火炮畅销欧洲中东并主导韩国航发与运载火箭的军工霸主"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "7013.T",
+                  "name": "IHI株式会社",
+                  "note": "全球商用航发低压涡轮核心分包商与日本防卫装备预算倍增最大受益者（同业代表：三菱重工(7011.T)）"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "l1Id": "consumer-electronics",
+      "l1Name": "消费电子、家电与智能终端",
+      "l1Order": 5,
+      "l1Summary": "融合端侧AI交互创新、东亚精密硬件供应链制造红利与全球品牌渠道出海，覆盖智能手机PC果链、OLED显示面板及白电黑电清洁电动工具。",
+      "subsectors": [
+        {
+          "l2Id": "smart-devices",
+          "l2Name": "智能终端与果链",
+          "l2Order": 1,
+          "l2Summary": "端侧AI Agent重塑硬件换机周期，涵盖终端生态品牌、精密EMS整机代工、光学摄像、声学马达散热与AI眼镜穿戴终端。",
+          "segments": [
+            {
+              "id": "device-smartphone-pc-brands",
+              "l3Name": "智能手机与个人电脑PC整机品牌",
+              "chainPosition": "下游硬件入口与OS服务生态",
+              "chainOrder": 1,
+              "summary": "数十亿人类全天候数字入口，高端品牌凭自研芯片+闭环OS赚取硬件暴利与高毛利App服务抽成，新兴市场与AI PC驱动存量升级。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "AAPL",
+                  "name": "苹果 (Apple)",
+                  "note": "吃下全球智能手机超80%行业利润的iOS软硬一体生态帝国"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "01810.HK",
+                  "name": "小米集团-W",
+                  "note": "全球智能手机前三，手机×AIoT×智能电动车“人车家全生态”标杆"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "005930.KS",
+                  "name": "三星电子 (Galaxy MX)",
+                  "note": "全球智能手机出货量领先巨头与折叠屏、Galaxy AI安卓标杆"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "00992.HK",
+                  "name": "联想集团",
+                  "note": "全球个人电脑(PC)市占率第一霸主，领跑AI PC企业换机潮"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688036.SH",
+                  "name": "传音控股",
+                  "note": "垄断非洲并深耕南亚拉美新兴市场的“非洲手机之王”"
+                },
+                {
+                  "market": "US",
+                  "ticker": "HPQ",
+                  "name": "惠普 (HP Inc.)",
+                  "note": "全球商用PC工作站与高现金流打印耗材核心巨头（同业代表：戴尔(DELL)）"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "LOGN.SW",
+                  "name": "罗技国际 (Logitech)",
+                  "note": "瑞士全球PC键鼠办公外设、视频会议与电竞硬件第一品牌"
+                }
+              ]
+            },
+            {
+              "id": "device-ems-precision-parts",
+              "l3Name": "消费电子EMS整机代工与精密结构件模组",
+              "chainPosition": "中游大规模极限制造",
+              "chainOrder": 2,
+              "summary": "苹果与安卓旗舰硬件背后的精密制造基石，CNC钛合金/不锈钢中框、3D微晶玻璃盖板与FATP整机组装考验百万级工人调度与良率爬坡。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "002475.SZ",
+                  "name": "立讯精密",
+                  "note": "果链iPhone/AirPods/Vision Pro垂直一体化精密制造龙头并跨界AI铜连接汽零"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "00285.HK",
+                  "name": "比亚迪电子",
+                  "note": "安卓与苹果钛金属中框、iPad组装及AI服务器/车载电子制造平台巨头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300433.SZ",
+                  "name": "蓝思科技",
+                  "note": "全球消费电子超硬防护玻璃盖板、蓝宝石陶瓷与智能终端组装龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002600.SZ",
+                  "name": "领益智造",
+                  "note": "精密功能模切冲压结构件与全球FPC柔性线路板果链双龙头（同业代表：东山精密(002384.SZ)）"
+                },
+                {
+                  "market": "US",
+                  "ticker": "JBL",
+                  "name": "捷普科技 (Jabil)",
+                  "note": "欧美跨国高端电子制造服务(EMS)与云硬件医疗工业代工巨头（同业代表：伟创力(FLEX)）"
+                }
+              ]
+            },
+            {
+              "id": "device-optical-lenses-modules",
+              "l3Name": "手机与车载光学镜头及摄像模组",
+              "chainPosition": "上游高壁垒精密光学感知",
+              "chainOrder": 3,
+              "summary": "潜望式长焦棱镜、玻塑混合非球面镜片与OIS光学防抖音圈马达持续升级，同时车载800万像素ADAS摄像头与激光雷达光学件打开第二曲线。",
+              "seedCompanies": [
+                {
+                  "market": "HK",
+                  "ticker": "02382.HK",
+                  "name": "舜宇光学科技",
+                  "note": "全球车载镜头绝对第一霸主、手机镜头与摄像模组双料顶级龙头"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "011070.KS",
+                  "name": "LG伊诺特 (LG Innotek)",
+                  "note": "苹果iPhone高端潜望长焦摄像模组最大核心供应商"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "01415.HK",
+                  "name": "高伟电子",
+                  "note": "立讯控股的果链前置及后置摄像模组新贵与安卓高端模组主力（同业代表：丘钛科技(01478.HK)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002273.SZ",
+                  "name": "水晶光电",
+                  "note": "微棱镜红外截止滤光片与AR光波导光学元器件隐形冠军（同业代表：欧菲光(002456.SZ)）"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "7741.T",
+                  "name": "豪雅 (HOYA)",
+                  "note": "全球高端光学玻璃毛坯材料霸主与专业光学影像巨头（同业代表：佳能(7751.T)）"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "AMS.SW",
+                  "name": "艾迈斯欧司朗 (ams OSRAM)",
+                  "note": "奥地利/瑞士3D光学ToF传感与车用特种LED激光光源核心商"
+                }
+              ]
+            },
+            {
+              "id": "device-acoustics-battery-thermal",
+              "l3Name": "声学微型器件/微特马达/电池PACK与电磁屏蔽散热",
+              "chainPosition": "上游端侧AI硬件升级核心部件",
+              "chainOrder": 4,
+              "summary": "端侧AI大模型对语音拾音交互(高信噪比MEMS麦克风)、续航(硅碳负极异形钢壳电池)与散热(超薄VC均热板)提出全面极限要求。",
+              "seedCompanies": [
+                {
+                  "market": "HK",
+                  "ticker": "02018.HK",
+                  "name": "瑞声科技 (AAC Technologies)",
+                  "note": "微型声学扬声器、X轴线性触觉马达、VC均热板与玻塑镜头龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300207.SZ",
+                  "name": "欣旺达",
+                  "note": "全球智能手机与笔记本电脑消费锂离子电芯及PACK龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688772.SH",
+                  "name": "珠海冠宇",
+                  "note": "全球笔记本电脑及手机聚合物软包消费锂电池核心寡头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300136.SZ",
+                  "name": "信维通信",
+                  "note": "终端LCP天线、无线充电模组与EMI精密电磁屏蔽件龙头"
+                },
+                {
+                  "market": "US",
+                  "ticker": "CRUS",
+                  "name": "思睿逻辑 (Cirrus Logic)",
+                  "note": "苹果独家高保真音频编解码器、功放与触控电源IC设计专家"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6762.T",
+                  "name": "TDK株式会社",
+                  "note": "全资控股ATL新能源科技，垄断全球高端手机硅碳负极异形钢壳电池"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6981.T",
+                  "name": "村田制作所 (Murata)",
+                  "note": "垄断全球智能手机与AI终端超微型多层片式陶瓷电容(MLCC)"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "009150.KS",
+                  "name": "三星电机 (Samsung Electro-Mechanics)",
+                  "note": "旗舰手机高容值MLCC与光学防抖微驱动组件韩国巨头"
+                }
+              ]
+            },
+            {
+              "id": "device-xr-glasses-wearables",
+              "l3Name": "AR/VR/MR头显、智能眼镜与智能穿戴音频硬件",
+              "chainPosition": "下游AR/VR头显、AI智能眼镜与穿戴终端",
+              "chainOrder": 5,
+              "summary": "AI智能拍摄眼镜(Ray-Ban Meta范式)、Micro-OLED/光波导AR眼镜、运动健康手表指环与开放式TWS耳机正成为多模态AI第一视角最佳载体。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "META",
+                  "name": "Meta Platforms",
+                  "note": "Quest头显与Ray-Ban Meta AI智能眼镜引爆全球随身AI穿戴浪潮"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "EL.PA",
+                  "name": "依视路陆逊梯卡 (EssilorLuxottica)",
+                  "note": "坐拥雷朋(Ray-Ban)/Oakley与全球配镜渠道的AI智能眼镜核心盟友"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002241.SZ",
+                  "name": "歌尔股份",
+                  "note": "全球VR/MR头显、AI智能眼镜与TWS无线耳机声光电整机ODM绝对霸主"
+                },
+                {
+                  "market": "US",
+                  "ticker": "GRMN",
+                  "name": "佳明 (Garmin)",
+                  "note": "高净利率专业户外运动GPS智能腕表与航空航海穿戴霸主"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002351.SZ",
+                  "name": "漫步者",
+                  "note": "高性价比自主品牌TWS开放式智能音频耳机与桌面音响龙头"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6758.T",
+                  "name": "索尼集团 (Sony)",
+                  "note": "硅基Micro-OLED头显近眼微显示屏核心供应商与降噪音频标杆"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "l2Id": "display-panel",
+          "l2Name": "显示面板产业链",
+          "l2Order": 2,
+          "l2Summary": "中韩双强主导全球人机视觉窗口，LCD进入高集中度控产稳利时代，8.6代中大尺寸AMOLED产线与上游发光光学材料引领新一轮升级。",
+          "segments": [
+            {
+              "id": "panel-oled-lcd-manufacturing",
+              "l3Name": "OLED/LCD/Mini-LED显示面板制造",
+              "chainPosition": "中游重资产面板制造",
+              "chainOrder": 1,
+              "summary": "大尺寸TV LCD面板中国大陆市占超70%实现按需生产稳健盈利，柔性AMOLED正从智能手机向iPad/笔记本IT中尺寸与车载双层串联(Tandem)扩张。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "000725.SZ",
+                  "name": "京东方A",
+                  "note": "全球LCD显示面板产能第一霸主与柔性AMOLED果链/安卓主力"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "000100.SZ",
+                  "name": "TCL科技 (TCL华星)",
+                  "note": "大尺寸TV面板高盈利双寡头之一，整合LGD广州厂强化护城河"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "005930.KS",
+                  "name": "三星显示 (Samsung Display, 005930.KS)",
+                  "note": "统治全球中高端智能手机与IT用AMOLED/QD-OLED面板的技术霸主"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "034220.KS",
+                  "name": "LG显示 (LG Display)",
+                  "note": "全球唯一大尺寸WOLED电视面板与苹果串联式Tandem OLED核心商"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "000050.SZ",
+                  "name": "深天马A",
+                  "note": "全球车载显示面板市占第一龙头与中小尺寸AMOLED创新先锋（同业代表：维信诺(002387.SZ)）"
+                }
+              ]
+            },
+            {
+              "id": "panel-substrates-materials-ddic",
+              "l3Name": "显示玻璃基板/偏光片/OLED发光材料与显示驱动IC",
+              "chainPosition": "上游高毛利光学化学材料",
+              "chainOrder": 2,
+              "summary": "面板微笑曲线左端高利润区：高世代溢流法玻璃基板、PVA偏光膜、专利严密保护的红绿蓝OLED掺杂发光体及精细金属掩模版(FMM)高度集中于美日欧韩。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "GLW",
+                  "name": "康宁 (Corning)",
+                  "note": "全球10.5代超薄液晶与OLED显示玻璃基板熔融下拉工艺绝对霸主"
+                },
+                {
+                  "market": "US",
+                  "ticker": "OLED",
+                  "name": "Universal Display (UDC)",
+                  "note": "垄断全球磷光OLED红绿发光掺杂剂基础专利与材料销售的印钞机"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "MRK.DE",
+                  "name": "德国默克 (Merck KGaA)",
+                  "note": "全球液晶混晶材料霸主与OLED传输/主体材料欧洲龙头"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6988.T",
+                  "name": "日东电工 (Nitto Denko)",
+                  "note": "高端OLED偏光片光学膜霸主与全球蒸镀用FMM精细金属掩模版垄断者（同业代表：大日本印刷(7912.T)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "600884.SH",
+                  "name": "杉杉股份",
+                  "note": "全球LCD偏光片规模第一龙头与国产OLED终端有机发光材料突破先锋（同业代表：莱特光电(688150.SH)）"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "213420.KQ",
+                  "name": "Duksan Neolux (德山新鲁克斯)",
+                  "note": "韩国OLED发光功能层材料龙头与显示驱动芯片(DDIC)核心设计商（同业代表：LX Semicon(108320.KS)）"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "l2Id": "home-appliances",
+          "l2Name": "家电与工具家居",
+          "l2Order": 3,
+          "l2Summary": "中国制造供应链最具全球统治力的现金牛板块，覆盖高分红白电巨头、MiniLED黑电微投、扫地机清洁出海及无绳锂电专业工具。",
+          "segments": [
+            {
+              "id": "appli-white-goods-hvac",
+              "l3Name": "白色家电(空调/冰洗)整机与压缩机阀件核心部件",
+              "chainPosition": "下游高分红白色家电整机与核心压缩机",
+              "chainOrder": 1,
+              "summary": "竞争格局高度稳固的低估值现金牛，中国三大白电掌控全球超60%空调冰洗及旋转压缩机产能，并凭借OBM海外本土化并购收割全球新兴与欧美市场。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "000333.SZ",
+                  "name": "美的集团 (港股00300.HK)",
+                  "note": "全球最大综合白电与暖通空调巨头，库卡机器人与ToB业务多元共振"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "600690.SH",
+                  "name": "海尔智家 (港股06690.HK)",
+                  "note": "全球大型家电品牌零售量第一，GEA/卡萨帝高端全球化创牌典范"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "000651.SZ",
+                  "name": "格力电器",
+                  "note": "中国家用空调与凌达压缩机垂直一体高股息现金流巨头"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6367.T",
+                  "name": "大金工业 (Daikin Industries)",
+                  "note": "全球商用VRV多联机中央空调与欧洲空气源热泵绝对霸主"
+                },
+                {
+                  "market": "US",
+                  "ticker": "CARR",
+                  "name": "开利全球 (Carrier)",
+                  "note": "北美商用家用HVAC暖通空调、热泵与冷链设备顶级双巨头（同业代表：特灵科技(TT)）"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "ELUX-B.ST",
+                  "name": "伊莱克斯 (Electrolux)",
+                  "note": "瑞典老牌欧洲与北美厨电冰洗大型家用电器跨国集团"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "066570.KS",
+                  "name": "LG电子 (H&A家电事业部)",
+                  "note": "北美高端冰箱洗衣机市占率领先及韩国租赁家电生态巨头"
+                }
+              ]
+            },
+            {
+              "id": "appli-black-goods-tv",
+              "l3Name": "黑色家电(MiniLED电视)/智能微投与商用显示",
+              "chainPosition": "下游家庭MiniLED大屏影音与智能微投终端",
+              "chainOrder": 2,
+              "summary": "依托中国本土大尺寸LCD面板与高分区Mini-LED背光模组垂直整合优势，海信与TCL在全球百吋超大屏电视市场全面改写日韩传统统治格局。",
+              "seedCompanies": [
+                {
+                  "market": "HK",
+                  "ticker": "01070.HK",
+                  "name": "TCL电子",
+                  "note": "全球彩电出货量稳居前二，QD-Mini LED大屏电视欧美高增标杆"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "600060.SH",
+                  "name": "海信视像",
+                  "note": "ULED Mini-LED与激光电视全球领军者，体育营销出海典范"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688696.SH",
+                  "name": "极米科技",
+                  "note": "全球家用智能投影龙头(拓展车载投影)与全球液晶电视主控板卡/交互平板霸主（同业代表：视源股份(002841.SZ)）"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "005930.KS",
+                  "name": "三星电子 (VD)",
+                  "note": "连续多年全球高端QD-OLED与WOLED电视市场份额领头羊（同业代表：LG电子(066570.KS)）"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6758.T",
+                  "name": "索尼 (BRAVIA)",
+                  "note": "XR认知芯片画质调校加持的全球高端影音游戏电视标杆"
+                }
+              ]
+            },
+            {
+              "id": "appli-robot-vacuums-small",
+              "l3Name": "扫地机器人/洗地机清洁电器与厨房个护小家电",
+              "chainPosition": "下游智能扫地机器人与品质厨房小家电品牌",
+              "chainOrder": 3,
+              "summary": "激光/视觉SLAM导航、机械臂越障与全能自清洁基站推动中国扫地机器人横扫欧美日高端市场；咖啡机与小厨电则靠长青刚需与品牌心智稳健现金流。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "688169.SH",
+                  "name": "石头科技 (Roborock)",
+                  "note": "全球扫地机器人销售额第一龙头，欧美高端渠道产品力统治级表现"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "603486.SH",
+                  "name": "科沃斯",
+                  "note": "科沃斯扫地机/擦窗机与添可(Tineco)智能洗地机双品牌龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002032.SZ",
+                  "name": "苏泊尔",
+                  "note": "绑定法国SEB订单与本土刚需明火炊具小厨电高ROE高分红标杆"
+                },
+                {
+                  "market": "US",
+                  "ticker": "SN",
+                  "name": "SharkNinja",
+                  "note": "依托中越极致敏捷研发供应链在欧美市场狂飙的吸尘与厨房小家电黑马"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "DLG.MI",
+                  "name": "德龙集团 (De'Longhi)",
+                  "note": "意大利全球家用全自动浓缩咖啡机霸主与全球最大小家电炊具帝国（同业代表：法国SEB集团(SK.PA)）"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "021240.KS",
+                  "name": "Coway (科唯怡)",
+                  "note": "韩国订阅租赁制净水器、空气清净机与智能环境家电现金牛"
+                }
+              ]
+            },
+            {
+              "id": "appli-power-tools-smarthome",
+              "l3Name": "专业电动工具/园林机械与智能家居安防生态",
+              "chainPosition": "下游无绳锂电专业工具生态与智能家居安防",
+              "chainOrder": 4,
+              "summary": "专业工匠电动工具与骑乘式割草机通过同平台18V/40V锂电池包锁死用户复购生态(类剃须刀片模式)，泛美地产修缮周期与无绳化率提升双驱动。",
+              "seedCompanies": [
+                {
+                  "market": "HK",
+                  "ticker": "00669.HK",
+                  "name": "创科实业 (Techtronic Industries)",
+                  "note": "坐拥Milwaukee专业级与RYOBI消费级的全球无绳锂电电动工具霸主"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002444.SZ",
+                  "name": "巨星科技",
+                  "note": "全球手工具并购整合龙头与EGO高端锂电户外园林机械(OPE)领跑者（同业代表：泉峰控股(02285.HK)）"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6586.T",
+                  "name": "牧田 (Makita Corporation)",
+                  "note": "享誉全球建筑工地的日本专业级无刷锂电电动工具百年名企"
+                },
+                {
+                  "market": "US",
+                  "ticker": "SWK",
+                  "name": "史丹利百得 (Stanley Black & Decker)",
+                  "note": "拥有DeWalt得伟等标志性品牌的北美工具与工业紧固巨头"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "HUSQ-B.ST",
+                  "name": "富世华 (Husqvarna)",
+                  "note": "瑞典全球园林割草机器人鼻祖与全球智能门锁安防入口第一帝国（同业代表：亚萨合莱(ASSA-B.ST)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688475.SH",
+                  "name": "萤石网络",
+                  "note": "视觉云智能家居安防摄像头龙头与中国民用电工转换器智能照明绝对王者（同业代表：公牛集团(603195.SH)）"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "l1Id": "energy-materials",
+      "l1Name": "能源资源、有色金属与化工新材料",
+      "l1Order": 6,
+      "l1Summary": "全球宏观通胀锚点与现代工业基础物质底座，上游稀缺油气、煤炭、金铜战略矿产享资本开支约束下的强自由现金流与高股息，化工新材料赋能高端制造。",
+      "subsectors": [
+        {
+          "l2Id": "fossil-energy",
+          "l2Name": "传统能源",
+          "l2Order": 1,
+          "l2Summary": "能源安全底线与高股东回报典范，严守资本纪律的国际油气巨头、LNG储运油服与高长协煤电一体化龙头。",
+          "segments": [
+            {
+              "id": "fossil-oil-gas-majors",
+              "l3Name": "国际综合石油巨头与上游油气勘探开采",
+              "chainPosition": "上游核心碳氢能源资源",
+              "chainOrder": 1,
+              "summary": "掌控二叠纪页岩油、圭亚那深水与海上巨型低桶油成本区块，严控资本开支将海量自由现金流用于巨额分红与注销式回购。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "XOM",
+                  "name": "埃克森美孚 (ExxonMobil)",
+                  "note": "坐拥二叠纪盆地与圭亚那超低成本深水油田的西方超级石油双霸（同业代表：雪佛龙(CVX)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "600938.SH",
+                  "name": "中国海油 (港股00883.HK)",
+                  "note": "桶油完全成本低于30美元、储量产量双高增的全球低成本海上油气标杆"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "601857.SH",
+                  "name": "中国石油 (港股00857.HK)",
+                  "note": "中国陆上油气勘探开发天然气长输管网与炼化销售综合能源脊梁（同业代表：中国石化(600028.SH)）"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "SHEL.L",
+                  "name": "壳牌 (Shell)",
+                  "note": "全球最大LNG液化天然气贸易商与欧洲综合能源高回购双巨头（同业代表：道达尔能源(TTE.PA)）"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "1605.T",
+                  "name": "INPEX (国际石油开发帝石)",
+                  "note": "主导澳洲Ichthys大型LNG项目的日本最大上游油气勘探开发旗舰"
+                }
+              ]
+            },
+            {
+              "id": "fossil-oilfield-services-lng",
+              "l3Name": "油田技术服务/海工钻井设备与LNG油气管道储运",
+              "chainPosition": "上游勘探卖铲人与中游买路钱基础设施",
+              "chainOrder": 2,
+              "summary": "油服巨头垄断全球深水与复杂油藏测井完井数字化技术；北美天然气长输管道与LNG液化出口终端则按管输容量收取穿越油价周期的稳定通行费。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "SLB",
+                  "name": "斯伦贝谢 (SLB)",
+                  "note": "全球第一大油田技术服务霸主与全球LNG液化燃气轮机压缩机核心龙头（同业代表：贝克休斯(BKR)）"
+                },
+                {
+                  "market": "US",
+                  "ticker": "LNG",
+                  "name": "切尼尔能源 (Cheniere)",
+                  "note": "美国最大LNG液化出口终端运营商与北美最大天然气长输管道收租王（同业代表：金德摩根(KMI)）"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "TEN.MI",
+                  "name": "泰纳瑞斯 (Tenaris)",
+                  "note": "全球石油专用无缝管(OCTG)霸主与欧洲深水海底油气工程安装龙头（同业代表：Subsea 7(SUBC.OL)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "601808.SH",
+                  "name": "中海油服 (港股02883.HK)",
+                  "note": "亚洲最大海上钻井平台船队油服商与海洋油气平台EPC建造总包龙头（同业代表：海油工程(600583.SH)）"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "00135.HK",
+                  "name": "昆仑能源",
+                  "note": "中石油旗下天然气终端销售与LNG接收站储运稳健红利龙头"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "1963.T",
+                  "name": "日挥控股 (JGC Holdings)",
+                  "note": "全球大型LNG液化工厂与浮式FLNG海工EPC总承包工程顶级寡头"
+                }
+              ]
+            },
+            {
+              "id": "fossil-coal-mining",
+              "l3Name": "动力煤/焦煤开采与煤电一体化高股息龙头",
+              "chainPosition": "基荷电力压舱石与钢铁焦化上游",
+              "chainOrder": 3,
+              "summary": "中国“富煤贫油少气”资源禀赋下的能源压舱石，长协定价机制与煤电运一体化彻底平抑盈利波动，造就A/H股最具代表性的高股息红利资产群。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "601088.SH",
+                  "name": "中国神华 (港股01088.HK)",
+                  "note": "煤-电-路-港-航全产业链纵向一体化运营的全球煤炭高分红第一蓝筹"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "601225.SH",
+                  "name": "陕西煤业",
+                  "note": "坐拥陕北榆林极低开采成本优质高热值动力煤与参股煤电的现金牛"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "601898.SH",
+                  "name": "中煤能源(01898.HK)",
+                  "note": "大型动力煤煤化工央企与境内外(澳洲兖煤)跨区域高弹性煤炭巨头（同业代表：兖矿能源(600188.SH, 01171.HK)）"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "GLEN.L",
+                  "name": "嘉能可 (Glencore)",
+                  "note": "全球最大海运动力煤与炼焦煤贸易开采巨擘及综合矿业大宗霸主"
+                },
+                {
+                  "market": "US",
+                  "ticker": "AMR",
+                  "name": "Alpha Metallurgical",
+                  "note": "美国最大钢铁冶金焦煤出口商与跨国露天动力煤龙头（同业代表：Peabody Energy(BTU)）"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "8058.T",
+                  "name": "三菱商事 (澳洲BMA顶级炼焦煤核心权益方)",
+                  "note": "与必和必拓合资掌控全球最高品质昆士兰海运硬焦煤资源"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "l2Id": "metals-mining",
+          "l2Name": "金属与矿业",
+          "l2Order": 2,
+          "l2Summary": "逆全球化央行购金、AI电网铜紧缺与战略关键矿产博弈的核心载体，涵盖金银贵金属、铜铝工业金属、稀土铀钨小金属与特种钢材。",
+          "segments": [
+            {
+              "id": "metal-gold-silver-precious",
+              "l3Name": "黄金与白银贵金属矿业",
+              "chainPosition": "上游黄金与白银贵金属矿山采选",
+              "chainOrder": 1,
+              "summary": "受益全球央行去美元化持续购金与主权债务货币化，矿产金全维持成本(AISC)基本固定，金价上涨直接转化为矿企指数级自由现金流弹性。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "601899.SH",
+                  "name": "紫金矿业 (港股02899.HK)",
+                  "note": "逆周期全球并购典范，矿产金与矿产铜产量增速领跑全球顶级矿企"
+                },
+                {
+                  "market": "US",
+                  "ticker": "NEM",
+                  "name": "纽蒙特 (Newmont)",
+                  "note": "全球矿产黄金储量与年产量最大的两大跨国金矿巨头（同业代表：巴里克黄金(GOLD)）"
+                },
+                {
+                  "market": "US",
+                  "ticker": "AEM",
+                  "name": "伊格尔矿业 (Agnico Eagle)",
+                  "note": "聚焦加拿大北欧低地缘风险高品位金矿标杆与高净利贵金属流(Streaming)典范（同业代表：惠顿贵金属(WPM)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "600547.SH",
+                  "name": "山东黄金(01787.HK)",
+                  "note": "坐拥胶东世界级金矿带的本土纯正黄金矿业国家队双龙头（同业代表：中金黄金(600489.SH)）"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "FRES.L",
+                  "name": "弗雷斯尼洛 (Fresnillo)",
+                  "note": "伦敦上市全球最大原生白银生产商与西非低成本大型金矿龙头（同业代表：奋进矿业(EDV.L)）"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "5713.T",
+                  "name": "住友金属矿山 (Sumitomo Metal Mining)",
+                  "note": "运营日本菱刈超高品位金矿及北美金铜矿资产的日本矿业旗舰"
+                }
+              ]
+            },
+            {
+              "id": "metal-copper-aluminum-base",
+              "l3Name": "铜铝工业有色金属矿山与冶炼加工",
+              "chainPosition": "上游铜铝工业有色矿山采选与绿色冶炼",
+              "chainOrder": 2,
+              "summary": "铜因新矿山长达15年开发周期与品位下滑面临结构性硬缺口(AI数据中心与电网刚需)；中国电解铝受4500万吨产能天花板硬约束变身高分红现金牛。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "FCX",
+                  "name": "自由港麦克莫兰 (Freeport-McMoRan)",
+                  "note": "坐拥印尼Grasberg巨型铜金矿与秘鲁墨西哥百年超低成本铜矿的美股双王（同业代表：南方铜业(SCCO)）"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "BHP.L",
+                  "name": "必和必拓 (BHP)",
+                  "note": "掌控智利Escondida与蒙古Oyu Tolgoi巨型铜矿及全球铁矿铝土矿的矿业霸主（同业代表：力拓集团(RIO.L)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "603993.SH",
+                  "name": "洛阳钼业 (港股03993.HK)",
+                  "note": "刚果金TFM与KFM世界级高品位铜钴矿满产跃居全球前十铜企"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "01378.HK",
+                  "name": "中国宏桥",
+                  "note": "云南绿电水电铝与几内亚铝土矿全产业链一体化的全球电解铝高股息双雄（同业代表：中国铝业(601600.SH, 02600.HK)）"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "NHY.OL",
+                  "name": "挪威海德鲁 (Norsk Hydro)",
+                  "note": "欧洲100%水电低碳原铝巨头与北欧铜锌冶炼采矿标杆（同业代表：博利登(BOL.ST)）"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "010130.KS",
+                  "name": "高丽亚铅 (Korea Zinc)",
+                  "note": "全球规模第一、多金属综合回收率极致的锌铅银铟精炼霸主"
+                }
+              ]
+            },
+            {
+              "id": "metal-rare-earth-uranium-minor",
+              "l3Name": "稀土永磁/钨钼锑锡与天然铀战略小金属",
+              "chainPosition": "上游稀土永磁、天然铀与战略小金属资源",
+              "chainOrder": 3,
+              "summary": "钕铁硼稀土永磁是新能源车与人形机器人电机心脏，天然铀受益全球核电复兴长协跳涨，钨锑锡受资源枯竭与出口管制赋予极强供给刚性。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "600111.SH",
+                  "name": "北方稀土",
+                  "note": "依托白云鄂博世界第一大稀土矿的全球轻稀土分离冶炼绝对龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300748.SZ",
+                  "name": "金力永磁 (港股06680.HK)",
+                  "note": "晶界渗透技术领先的高性能钕铁硼稀土永磁材料全球龙头(车用/风电/机器人)"
+                },
+                {
+                  "market": "US",
+                  "ticker": "CCJ",
+                  "name": "卡梅科 (Cameco)",
+                  "note": "西方最大高品位天然铀矿与核燃料巨头及美国本土唯一稀土矿山磁材基地（同业代表：MP Materials(MP)）"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "01164.HK",
+                  "name": "中广核矿业",
+                  "note": "包销哈萨克斯坦低成本原铀、亚太最纯正的天然铀资源上市平台"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "600549.SH",
+                  "name": "厦门钨业",
+                  "note": "钨钼稀土深加工硬质合金国家队与全球锡金属产销第一霸主(半导体焊料刚需)（同业代表：锡业股份(000960.SZ)）"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "5471.T",
+                  "name": "大同特殊钢",
+                  "note": "无重稀土磁体与烧结钕铁硼车用高端磁材日系技术标杆（同业代表：信越化学(4063.T)）"
+                }
+              ]
+            },
+            {
+              "id": "metal-steel-superalloys",
+              "l3Name": "普钢特钢冶炼与高温合金特种金属材料",
+              "chainPosition": "中游精品特钢冶炼与航空高温钛合金材料",
+              "chainOrder": 4,
+              "summary": "高牌号取向硅钢、轴承齿轮特钢凭高技术附加值穿越地产基建周期；镍基高温合金与航空钛合金则是航发涡轮与火箭耐极端高温高压的战略材料。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "600019.SH",
+                  "name": "宝钢股份",
+                  "note": "全球最大高等级汽车板与变压器取向硅钢精品钢巨头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "000708.SZ",
+                  "name": "中信特钢",
+                  "note": "全球规模最大、品种最全的专业化轴承齿轮能源特殊钢龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "600399.SH",
+                  "name": "抚顺特钢",
+                  "note": "中国航空航天超高强度钢与变形高温合金核心军工特钢基地"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "600456.SH",
+                  "name": "宝钛股份",
+                  "note": "中国军民用航空大飞机与深海装备钛及钛合金材绝对龙头"
+                },
+                {
+                  "market": "US",
+                  "ticker": "NUE",
+                  "name": "纽柯钢铁 (Nucor)",
+                  "note": "北美短流程电弧炉废钢循环低成本高分红钢铁典范"
+                },
+                {
+                  "market": "US",
+                  "ticker": "CRS",
+                  "name": "卡彭特科技 (Carpenter Technology)",
+                  "note": "商用航发与国防高毛利特种高温合金、钛合金核心寡头"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "MT.AS",
+                  "name": "安赛乐米塔尔 (ArcelorMittal)",
+                  "note": "欧美跨国钢铁冶炼与铁矿石自有率领先的综合钢铁霸主"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "5401.T",
+                  "name": "日本制铁 (Nippon Steel)",
+                  "note": "高牌号无取向/取向电磁钢板与超高强汽车钢全球技术标杆"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "005490.KS",
+                  "name": "POSCO Holdings (浦项控股)",
+                  "note": "全球极具成本竞争力的沿海一体化精品钢企并转型锂镍新材料"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "l2Id": "chemicals-materials",
+          "l2Name": "化工与新材料",
+          "l2Order": 3,
+          "l2Summary": "通过园区化物料互供极致的规模成本壁垒或高研发配方的专利护城河，支撑农业粮食安全、制冷新能源、工业气体与空天生物新材料。",
+          "segments": [
+            {
+              "id": "chem-integrated-petrochem",
+              "l3Name": "综合化学一体化巨头与大炼化烯烃聚酯",
+              "chainPosition": "中游综合化学一体化与大炼化聚氨酯链主",
+              "chainOrder": 1,
+              "summary": "MDI聚氨酯光气化反应壁垒造就全球寡头高ROE印钞机，煤制烯烃与大型炼化一体化则比拼原料路线套利(煤/乙烷/石脑油)与极致副产物吃干榨净。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "600309.SH",
+                  "name": "万华化学",
+                  "note": "全球第一大MDI/TDI聚氨酯绝对霸主，向POE/尼龙12/香精精细材料全面进军"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "600989.SH",
+                  "name": "宝丰能源",
+                  "note": "低成本现代煤制烯烃成本曲线最左端标杆，绿氢耦合煤化工先锋"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002493.SZ",
+                  "name": "荣盛石化",
+                  "note": "沙特阿美战略入股的舟山世界级大炼化PX-PTA-聚酯长丝巨头（同业代表：恒力石化(600346.SH)）"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "BAS.DE",
+                  "name": "巴斯夫 (BASF SE)",
+                  "note": "德国路德维希港与湛江Verbund一体化全球最大综合化工帝国"
+                },
+                {
+                  "market": "US",
+                  "ticker": "DOW",
+                  "name": "陶氏公司 (Dow)",
+                  "note": "依托美国廉价页岩乙烷裂解乙烯聚烯烃成本优势的北美化工双雄（同业代表：利安德巴塞尔(LYB)）"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "051910.KS",
+                  "name": "LG化学 (LG Chem)",
+                  "note": "韩国最大石油化工、ABS工程塑料与电池生命科学综合巨头"
+                }
+              ]
+            },
+            {
+              "id": "chem-agrochemicals-fertilizers",
+              "l3Name": "农用化工(磷肥/钾肥/氮肥与创制原药制剂农药)",
+              "chainPosition": "上游磷钾肥矿化一体与中游专利创制农药",
+              "chainOrder": 2,
+              "summary": "钾肥与高品位磷矿受全球极度集中的矿产地理分布约束，创制专利农药与低成本非专利除草/杀虫原药合成则决定全球农作物单产上限。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "NTR",
+                  "name": "Nutrien",
+                  "note": "掌控加拿大萨斯喀彻温巨型钾盐矿的全球最大钾肥与北美农资零售霸主（同业代表：美盛(MOS)）"
+                },
+                {
+                  "market": "US",
+                  "ticker": "CTVA",
+                  "name": "科迪华 (Corteva)",
+                  "note": "杜邦陶氏农化分拆的全球专利创制植保农药与先锋商业种业巨头"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "YAR.OL",
+                  "name": "雅苒国际 (Yara)",
+                  "note": "挪威全球氮肥与绿氨领跑者及德国全球植保除草剂制剂巨擘（同业代表：拜耳作物科学(BAYN.DE)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "600096.SH",
+                  "name": "云天化",
+                  "note": "坐拥云南湖北优质磷矿自给的磷肥、磷酸铁与草甘膦精细磷化工龙头（同业代表：兴发集团(600141.SH)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "600486.SH",
+                  "name": "扬农化工",
+                  "note": "中化旗下菊酯与创制农药原药标杆及中国煤气化平台低成本尿素有机胺王者（同业代表：华鲁恒升(600426.SH)）"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "4005.T",
+                  "name": "住友化学",
+                  "note": "日本高附加值专利创制农用杀虫除草剂分子研发重镇（同业代表：日产化学(4021.T)）"
+                }
+              ]
+            },
+            {
+              "id": "chem-fluorochem-silicones-soda",
+              "l3Name": "氟化工制冷剂/有机硅与氯碱纯碱基础化工",
+              "chainPosition": "上游萤石天然碱资源与中游氟硅制冷剂化工",
+              "chainOrder": 3,
+              "summary": "《基加利修正案》锁死三代氟制冷剂(HFCs)供给配额开启长景气提价周期，含氟液冷氟化液与天然碱低成本纯碱构筑强确定性壁垒。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "600160.SH",
+                  "name": "巨化股份",
+                  "note": "中国三代氟制冷剂配额第一绝对霸主，并领跑数据中心含氟冷却液（同业代表：三美股份(603379.SH)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "000683.SZ",
+                  "name": "博源化工(远兴能源)",
+                  "note": "阿拉善天然碱法极低成本纯碱龙头与有机硅草甘膦循环代表（同业代表：新安股份(600596.SH)）"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "AKE.PA",
+                  "name": "阿科玛 (Arkema)",
+                  "note": "欧洲高端含氟气体聚合物与全球特种有机硅密封胶技术双标杆（同业代表：瓦克化学(WCH.DE)）"
+                },
+                {
+                  "market": "US",
+                  "ticker": "CC",
+                  "name": "科慕 (Chemours)",
+                  "note": "特氟龙(PTFE)与Opteon四代HFO环保低GWP制冷剂专利寡头（同业代表：霍尼韦尔(HON)）"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6367.T",
+                  "name": "大金工业 (氟化学事业部)",
+                  "note": "全球前二氟化工全氟醚橡胶ETFE与欧洲离子膜氯碱特种氟材巨头（同业代表：AGC(5201.T)）"
+                }
+              ]
+            },
+            {
+              "id": "chem-industrial-gases-specialty",
+              "l3Name": "大宗与电子工业气体及日韩精细功能化学品",
+              "chainPosition": "上游大宗电子工业气体与精细功能化学品",
+              "chainOrder": 4,
+              "summary": "现场管道制气(On-Site)签订15-20年照付不议(Take-or-Pay)通胀挂钩合同，现金流堪比公用事业，叠加日欧建筑胶粘剂、涂料与香精添加剂高壁垒复利。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "LIN",
+                  "name": "林德集团 (Linde plc)",
+                  "note": "全球市值与利润第一的工业气体绝对霸主，工程回报率长期复利神话"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "AI.PA",
+                  "name": "液化空气集团 (Air Liquide)",
+                  "note": "法国百年工业大宗气体、医疗氧与氢能电子气全球双寡头之一"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "SIKA.SW",
+                  "name": "西卡 (Sika AG)",
+                  "note": "瑞士全球特种建筑结构胶防水化学品王者与全球第一大日化食用香精垄断者（同业代表：奇华顿(GIVN.SW)）"
+                },
+                {
+                  "market": "US",
+                  "ticker": "SHW",
+                  "name": "宣伟 (Sherwin-Williams)",
+                  "note": "北美建筑工业涂料长牛复利传奇与全球工业水处理清洁卫生服务霸主（同业代表：艺康(ECL)）"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "4091.T",
+                  "name": "日本酸素控股 (Nippon Sanso)",
+                  "note": "全球第四大跨国工业气体集团与高端工业胶带功能膜隐形冠军（同业代表：日东电工(6988.T)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002430.SZ",
+                  "name": "杭氧股份",
+                  "note": "中国大型空分设备垄断龙头转型管道工业气体运营与大宗零售特气代表（同业代表：金宏气体(688106.SH)）"
+                }
+              ]
+            },
+            {
+              "id": "chem-engineering-plastics-carbonfiber-bio",
+              "l3Name": "特种工程塑料/碳纤维芳纶玻纤与生物基合成生物材料",
+              "chainPosition": "中游特种工程塑料、碳纤维芳纶与合成生物材料",
+              "chainOrder": 5,
+              "summary": "PEEK聚醚醚酮、LCP与T800/T1000碳纤维芳纶赋能航空大飞机、低空eVTOL与人形机器人减重，合成生物学细胞工厂则重塑传统高污染化工合成路径。",
+              "seedCompanies": [
+                {
+                  "market": "JP",
+                  "ticker": "3402.T",
+                  "name": "东丽 (Toray Industries)",
+                  "note": "垄断波音空客民航客机结构件碳纤维复合材料的全球第一绝对霸主"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "SYENS.BR",
+                  "name": "世索科 (Syensqo)",
+                  "note": "欧洲超高耐热特种工程塑料与全球第一大PEEK聚醚醚酮材料发明垄断者（同业代表：威格斯(VCT.L)）"
+                },
+                {
+                  "market": "US",
+                  "ticker": "DD",
+                  "name": "杜邦 (Kevlar芳纶/Nomex)",
+                  "note": "全球对位/间位芳纶防弹耐热纤维鼻祖与全球POM/工程塑料龙头（同业代表：塞拉尼斯(CE)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688065.SH",
+                  "name": "凯赛生物",
+                  "note": "全球合成生物学长链二元酸生物基聚酰胺与生物制造氨基酸产业化双龙头（同业代表：华恒生物(688639.SH)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300699.SZ",
+                  "name": "光威复材",
+                  "note": "中国航空军工碳纤维主力与干喷湿纺高性能民用碳纤维龙头（同业代表：中复神鹰(688295.SH)）"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002254.SZ",
+                  "name": "泰和新材",
+                  "note": "国产芳纶纤维涂覆龙头与全球第四家千吨级PEEK特种塑料生产商（同业代表：中研股份(688716.SH)）"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "298020.KS",
+                  "name": "晓星TNC",
+                  "note": "全球氨纶第一巨头与韩国高压储氢瓶碳纤维及轮胎帘子布龙头（同业代表：晓星尖端材料(298050.KS, 现HS Hyosung)）"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

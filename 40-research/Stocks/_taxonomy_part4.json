@@ -1,0 +1,2017 @@
+{
+  "part": 4,
+  "sectors": [
+    {
+      "l1Id": "digital-assets-web3",
+      "l1Name": "数字资产、合规加密金融与安全算力基建",
+      "l1Order": 18,
+      "l1Summary": "围绕全球监管框架落地后的合规虚拟资产交易托管、法币稳定币与RWA链上结算、企业级比特币储备财库，以及定制算力ASIC、硬件安全模块(HSM/FIDO2)与绿电矿场AI HPC转型基建。",
+      "subsectors": [
+        {
+          "l2Id": "digital-asset-platforms",
+          "l2Name": "合规数字资产交易、托管与财库生态",
+          "l2Order": 1,
+          "l2Summary": "持牌数字资产交易所与机构冷钱包托管底座、稳定币与链上跨境清结算网络，以及上市公司比特币资产负债表储备与现货ETP生态。",
+          "segments": [
+            {
+              "id": "crypto-exchanges-custody",
+              "l3Name": "持牌加密货币交易所、机构数字托管与合规交易经纪",
+              "chainPosition": "中游合规交易与机构托管",
+              "chainOrder": 1,
+              "summary": "依托美欧港日严格金融牌照壁垒，承接现货ETF底层冷存储托管、做市清结算及合规零售交易佣金的核心金融基础设施。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "COIN",
+                  "name": "Coinbase Global",
+                  "note": "全美最大合规加密交易所兼绝大多数美股现货比特币/以太坊ETF官方托管机构"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "00863.HK",
+                  "name": "OSL集团",
+                  "note": "香港证监会首批持牌虚拟资产交易所并服务香港现货虚拟资产ETF底层托管"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "SQN.SW",
+                  "name": "瑞讯银行 (Swissquote)",
+                  "note": "瑞士首家内置合规加密资产交易、质押与机构级数字银行托管的上市在线银行"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "8698.T",
+                  "name": "Monex集团 (Monex Group)",
+                  "note": "控股日本头部合规加密交易所Coincheck并推动其纳斯达克上市的数字金融先驱"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "FTK.DE",
+                  "name": "flatexDEGIRO",
+                  "note": "顺应欧盟MiCA法规向数百万欧洲零售投资者开放合规低费率加密交易的在线经纪龙头"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "01611.HK",
+                  "name": "新火科技控股",
+                  "note": "深耕香港合规虚拟资产资管、MPC多方计算自托管技术与场外大宗经纪服务"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "041190.KQ",
+                  "name": "Woori Technology Investment",
+                  "note": "参股韩国绝对第一大合规加密交易所Upbit母公司Dunamu的核心上市权益标的"
+                }
+              ]
+            },
+            {
+              "id": "stablecoin-onchain-rwa-settlement",
+              "l3Name": "合规法币稳定币、RWA链上清结算与跨境Web3支付网络",
+              "chainPosition": "下游稳定币发行与跨境清结算",
+              "chainOrder": 2,
+              "summary": "将美元、港元、欧元及国债货币基金代币化上链(RWA)，构建7×24小时秒级到账、近零汇损的全球贸易与B2B跨境支付新铁轨。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "PYPL",
+                  "name": "PayPal Holdings",
+                  "note": "推出合规美元稳定币PYUSD打通数千万全球商户与Venmo链上即时清结算"
+                },
+                {
+                  "market": "US",
+                  "ticker": "XYZ",
+                  "name": "Block (原Square)",
+                  "note": "Cash App深度集成比特币闪电网络支付并自研Bitkey硬件钱包与开源挖矿生态"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "06060.HK",
+                  "name": "众安在线",
+                  "note": "旗下香港第一大数字银行ZA Bank垄断超八成香港Web3企业及稳定币发行人储备账户"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "09959.HK",
+                  "name": "连连数字",
+                  "note": "握有全球60余张支付牌照并携子公司参与香港金管局稳定币发行人沙盒测试"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300468.SZ",
+                  "name": "四方精创",
+                  "note": "深度参与多边央行数字货币桥mBridge、数码港元及香港稳定币沙盒清结算IT底座"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "WISE.L",
+                  "name": "Wise plc",
+                  "note": "英国全球跨境本币直连清结算标杆，构建挑战传统SWIFT代理行的高效汇款基础设施"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "3696.T",
+                  "name": "Ceres (セレス)",
+                  "note": "运营日本金融厅持牌加密交易所Mercury并将海量消费积分通证化兑换的Web3先锋"
+                }
+              ]
+            },
+            {
+              "id": "corporate-btc-treasury-etp",
+              "l3Name": "企业级比特币数字资产财库储备与现货虚拟资产ETP生态",
+              "chainPosition": "下游企业财库储备与资产证券化",
+              "chainOrder": 3,
+              "summary": "通过低息可转债与优先股融资将比特币纳入资产负债表核心储备以放大每股含币量，以及欧洲受监管交易所交易加密产品(ETP)管理人。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "MSTR",
+                  "name": "Strategy (原MicroStrategy)",
+                  "note": "持有数十万枚比特币、开创可转债与永续优先股杠杆增持BTC范式的全球最大企业财库"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "3350.T",
+                  "name": "Metaplanet",
+                  "note": "利用低息日元融资持续增持比特币对冲本币贬值、素有亚洲版Strategy之称的日本龙头"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "CS.ST",
+                  "name": "CoinShares International",
+                  "note": "纳斯达克哥德堡/斯德哥尔摩上市、管理规模稳居欧洲第一的合规数字资产ETP发行霸主"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "00434.HK",
+                  "name": "博雅互动",
+                  "note": "将经营现金流大规模配置比特币与以太坊储备的港股持币量第一Web3游戏代表"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "ADE.DE",
+                  "name": "Bitcoin Group SE",
+                  "note": "运营德国合规交易平台Bitcoin.de并长期在资产负债表自持高额加密货币储备的控股公司"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "01357.HK",
+                  "name": "美图公司",
+                  "note": "开创港股上市公司董事会合规配置加密资产先河并成功兑现投入AI影像大模型的样本"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "l2Id": "hpc-mining-security",
+          "l2Name": "加密算力芯片、绿电矿场HPC转型与硬件安全",
+          "l2Order": 2,
+          "l2Summary": "从上游超低电压定制ASIC算力芯片与物理安全密钥硬件加密机，到中游稀缺吉瓦级绿电变电站矿场向AI智算HPC托管的价值跃迁。",
+          "segments": [
+            {
+              "id": "crypto-asic-mining-rigs",
+              "l3Name": "高能效定制加密算力ASIC芯片与浸没式液冷矿机硬件",
+              "chainPosition": "上游定制算力ASIC芯片与液冷整机",
+              "chainOrder": 1,
+              "summary": "围绕先进制程全定制电路设计与J/TH极致能效比迭代的SHA-256算力芯片、风冷及浸没式液冷矿机整机研发供应链。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "CAN",
+                  "name": "嘉楠科技 (Canaan)",
+                  "note": "全球首款区块链ASIC矿机阿瓦隆Avalon开创者，持续推进超低功耗芯片流片与北美自营算力"
+                },
+                {
+                  "market": "US",
+                  "ticker": "BTDR",
+                  "name": "比特小鹿 (Bitdeer Technologies)",
+                  "note": "自研SEALMINER高能效矿机芯片贯通不丹水电、挪威与北美自建数据中心的全栈算力巨头"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "01263.HK",
+                  "name": "柏能集团 (PC Partner)",
+                  "note": "索泰ZOTAC母公司，全球核心GPU显卡与高性能并行算力硬件整机研发制造龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300077.SZ",
+                  "name": "国民技术",
+                  "note": "可信计算TPM安全芯片、通用MCU与低功耗算法硬件协同设计的国产芯片代表"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "NB2.DE",
+                  "name": "Northern Data",
+                  "note": "从欧洲大规模加密算力硬件部署升级为顶配液冷H100/B200 GPU云集群的德国算力先锋"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "3825.T",
+                  "name": "Remixpoint",
+                  "note": "横跨日本电力零售削峰填谷、集装箱式节能算力设施与数字资产储备的综合能源算力商"
+                }
+              ]
+            },
+            {
+              "id": "security-hsm-fido-tokens",
+              "l3Name": "硬件安全模块(HSM)、物理安全密钥(FIDO2)与金融IC安全芯片",
+              "chainPosition": "上游密码安全硬件与防篡改芯片",
+              "chainOrder": 2,
+              "summary": "守护全球央行清算网、云厂商根密钥、冷钱包私钥及抗钓鱼零信任登录的物理防拆解加密机(HSM)、FIDO2硬件密钥与EAL6+安全芯片。",
+              "seedCompanies": [
+                {
+                  "market": "EU",
+                  "ticker": "HO.PA",
+                  "name": "泰雷兹 (Thales - Luna HSM)",
+                  "note": "并购金雅拓与Imperva，旗下Luna硬件安全模块垄断全球银行支付清算与数字资产托管根密钥"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "YUBICO.ST",
+                  "name": "Yubico AB",
+                  "note": "瑞典YubiKey物理硬件身份安全密钥开创者，垄断全球科技巨头与金融机构抗钓鱼FIDO2硬件标准"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002049.SZ",
+                  "name": "紫光国微",
+                  "note": "THD89获国际最高安全认证等级的金融IC卡、eSIM与特种高可靠安全芯片国产绝对龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300386.SZ",
+                  "name": "飞天诚信",
+                  "note": "银行网银USB Key密码令牌、FIDO多因子认证器与区块链硬件冷钱包方案核心厂商"
+                },
+                {
+                  "market": "US",
+                  "ticker": "OSPN",
+                  "name": "OneSpan",
+                  "note": "Digipass银行硬件动态密码器与高安全交易反欺诈签名验证欧美主流供应商"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "7912.T",
+                  "name": "大日本印刷 (DNP)",
+                  "note": "垄断日本绝大多数EMV金融IC信用卡、指纹生物识别安全智能卡与电子护照制造"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "043260.KQ",
+                  "name": "Kona I",
+                  "note": "自研Java Card芯片操作系统并向全球银行供应高端金属IC智能卡与区域数字货币平台"
+                }
+              ]
+            },
+            {
+              "id": "digital-identity-kyc-pki",
+              "l3Name": "生物识别数字身份KYC、商用密码PKI与抗篡改数字安全",
+              "chainPosition": "中游数字身份认证与商用密码平台",
+              "chainOrder": 3,
+              "summary": "为金融机构、Web3平台与政务云提供活体防伪电子身份核验(eKYC)、商用密码公钥基础设施(PKI)、SSL数字证书及后量子密码迁移。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "OKTA",
+                  "name": "Okta",
+                  "note": "中立型云原生身份与访问管理IAM及客户身份认证Auth0全球行业标准制定者"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "YOU.L",
+                  "name": "GB Group (GBG)",
+                  "note": "英国全球跨境金融与数字资产开户eKYC身份核验、地址核实及反欺诈数据龙头"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "IDIA.SW",
+                  "name": "库德尔斯基集团 (Kudelski)",
+                  "note": "瑞士百年数字内容条件接收加密、物联网芯片根信任与区块链安全审计隐形冠军"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "603232.SH",
+                  "name": "格尔软件",
+                  "note": "中国商用密码PKI公钥基础设施国家标准核心起草单位与抗量子密码政务金融先行者"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688023.SH",
+                  "name": "安恒信息",
+                  "note": "数据安全岛隐私计算、密码安全合规与政务云态势感知领军企业"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "3769.T",
+                  "name": "GMO Payment Gateway",
+                  "note": "结合集团GlobalSign全球权威CA数字证书体系构建日本在线支付实名防伪清算底座"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "053800.KQ",
+                  "name": "安博士 (AhnLab)",
+                  "note": "韩国国家级端点网络安全霸主并拓展区块链Web3数字钱包安全审计生态"
+                }
+              ]
+            },
+            {
+              "id": "green-hpc-btc-datacenters",
+              "l3Name": "北美及北欧绿电数字矿场、水核电力园与AI智算HPC混合基建",
+              "chainPosition": "中游高压变电配额与液冷智算矿场",
+              "chainOrder": 4,
+              "summary": "手握欧美电网排队数年难求的数百兆瓦至吉瓦级高压变电接入许可与水核绿电长协，正从单一比特币算力向高毛利AI超算GPU托管重估。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "CORZ",
+                  "name": "Core Scientific",
+                  "note": "凭借稀缺吉瓦级高功率变电基础设施斩获CoreWeave逾百亿美元长期AI HPC算力托管合同"
+                },
+                {
+                  "market": "US",
+                  "ticker": "MARA",
+                  "name": "MARA Holdings",
+                  "note": "全球上市矿企中自营算力EH/s与资产负债表持有比特币规模第一的行业巨无霸"
+                },
+                {
+                  "market": "US",
+                  "ticker": "IREN",
+                  "name": "IREN Limited",
+                  "note": "100%可再生水风电直供的低成本比特币矿场与液冷AI云GPU智算中心双轮高增标杆"
+                },
+                {
+                  "market": "US",
+                  "ticker": "WULF",
+                  "name": "TeraWulf",
+                  "note": "直接毗邻宾州核电站与纽约水电站获取全天候低价零碳电力建设AI超算园区的先锋"
+                },
+                {
+                  "market": "US",
+                  "ticker": "RIOT",
+                  "name": "Riot Platforms",
+                  "note": "坐拥得克萨斯州Corsicana吉瓦级超级变电园区并享受电网削峰填谷电力补贴返还的龙头"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "NB2.DE",
+                  "name": "Northern Data (Taiga Cloud)",
+                  "note": "依托瑞典挪威廉价水电构建欧洲最大绿色液冷生成式AI云算力基础设施"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "01686.HK",
+                  "name": "新意网集团 (SUNeVision)",
+                  "note": "新鸿基地产旗下垄断香港海底光缆登陆站与MEGA IDC高功率密度AI算力中心的收租旗舰"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "l1Id": "b2b-distribution-rental",
+      "l1Name": "工业品MRO、电子元器件分销与设备租赁后勤",
+      "l1Order": 19,
+      "l1Summary": "撮合上游万千分散制造商与下游百万企业客户的高周转轻资产隐形复利阵地，涵盖MRO工业目录电商、FA标准件、水暖电气化学品分销、半导体技术分销，以及工程设备、飞机集装箱租赁与工装IFM后勤。",
+      "subsectors": [
+        {
+          "l2Id": "mro-industrial-supply",
+          "l2Name": "工业品MRO数字化集采与FA标准件",
+          "l2Order": 1,
+          "l2Summary": "解决工厂非生产性维护维修耗材(MRO)与自动化标准件极度长尾碎片化痛点，以SKU广度、智能VMI售货柜与次日达仓网构筑超高ROE。",
+          "segments": [
+            {
+              "id": "mro-digital-catalog-platforms",
+              "l3Name": "工业品MRO全品类数字化目录分销与智能VMI集采平台",
+              "chainPosition": "中游MRO数字化目录集采平台",
+              "chainOrder": 1,
+              "summary": "以数百万长尾SKU目录、ERP阳光集采对接与驻厂自动领料柜消除制造业隐性采购腐败和停机风险，造就美日工业电商长牛奇迹。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "GWW",
+                  "name": "固安捷 (W.W. Grainger)",
+                  "note": "北美第一大MRO工业品分销帝国并控股日本MonotaRO，ROIC超40%的复利教科书"
+                },
+                {
+                  "market": "US",
+                  "ticker": "FAST",
+                  "name": "快扣 (Fastenal)",
+                  "note": "将十余万台智能传感自动售货柜与Onsite驻厂仓植入客户车间的工业紧固件MRO百倍牛股"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "3064.T",
+                  "name": "MonotaRO",
+                  "note": "以搜索引擎数据算法管理两千万级长尾工业品SKU、连续二十年高增长高ROE的日本工业电商"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "9830.T",
+                  "name": "Trusco中山 (トラスコ中山)",
+                  "note": "坚持“库存在社”重仓备货50万种工厂专业工具实现日本全国极速即配的批发霸主"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "RS1.L",
+                  "name": "RS Group",
+                  "note": "英国近百年历史的全球工业自动化维护、测试仪表与电子备件数字化目录分销龙头"
+                },
+                {
+                  "market": "US",
+                  "ticker": "ZKH",
+                  "name": "震坤行 (ZKH Group)",
+                  "note": "服务中国逾十万家先进制造企业的AI数字化一站式工业用品MRO采购与履约龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "605056.SH",
+                  "name": "咸亨国际",
+                  "note": "深耕国家电网、能源核电与应急领域的工器具仪器仪表MRO集约化供应绝对龙头"
+                }
+              ]
+            },
+            {
+              "id": "fa-standard-mechanical-parts",
+              "l3Name": "FA工厂自动化精密标准件、紧固件与直线传动目录快交平台",
+              "chainPosition": "上游FA精密标准件与紧固系统",
+              "chainOrder": 2,
+              "summary": "将非标机械零件标准化参数化，工程师上传3D CAD图纸即可1秒AI自动报价、最快次日发货，大幅缩短全球自动化产线与模具研发周期。",
+              "seedCompanies": [
+                {
+                  "market": "JP",
+                  "ticker": "9962.T",
+                  "name": "米思米集团本社 (MISUMI Group)",
+                  "note": "开创FA自动化与冲压模具目录标准件模式并以meviy 3D图纸AI报价平台颠覆非标机加工"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "301029.SZ",
+                  "name": "怡合达",
+                  "note": "提炼百万级SKU赋能中国新能源锂电光伏3C非标自动化设备降本提速的FA标准件龙头"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "BOSN.SW",
+                  "name": "博萨德控股 (Bossard Holding)",
+                  "note": "瑞士全球高强度工业紧固连接工程与SmartBin物联网称重自动补货系统隐形冠军"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "TREL-B.ST",
+                  "name": "特瑞堡 (Trelleborg AB)",
+                  "note": "瑞典全球航空航天、医疗与工业流体液压高精密聚合物密封件绝对霸主"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6481.T",
+                  "name": "THK株式会社",
+                  "note": "全球率先实现直线运动导轨LM Guide商业化量产的半导体与机床传动标准件鼻祖"
+                },
+                {
+                  "market": "US",
+                  "ticker": "AIT",
+                  "name": "Applied Industrial Technologies",
+                  "note": "深耕北美精密轴承、线性传动、液压气动与流体控制工程分销的技术型龙头"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "058470.KQ",
+                  "name": "Leeno Industrial (丽诺工业)",
+                  "note": "营业利润率超40%、垄断全球移动与AI芯片研发测试探针Leeno Pin标准件的韩国隐形冠军"
+                }
+              ]
+            },
+            {
+              "id": "plumbing-hvac-pool-distribution",
+              "l3Name": "水暖卫浴管件、商用暖通制冷(HVACR)与泳池设施专业工程分销",
+              "chainPosition": "中游水暖暖通专业工程分销",
+              "chainOrder": 3,
+              "summary": "上游冷媒热泵主机厂集中而下游数十万独立水暖空调安装承包商极度分散，区域密集网点现货可得性赋予专业分销巨头极强议价权。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "FERG",
+                  "name": "弗格森企业 (Ferguson Enterprises)",
+                  "note": "连接数万供应商与百万北美水暖管道、市政给排水及暖通承包商的第一专业分销巨擘"
+                },
+                {
+                  "market": "US",
+                  "ticker": "WSO",
+                  "name": "沃茨克 (Watsco)",
+                  "note": "占据北美炎热阳光带空调热泵制冷剂维修替换分销最大份额的美股三十载长牛标杆"
+                },
+                {
+                  "market": "US",
+                  "ticker": "POOL",
+                  "name": "Pool Corporation",
+                  "note": "垄断北美存量私家泳池水处理化学品、热泵滤芯刚性维护耗材分销的百倍复利传奇"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "BEIJ-B.ST",
+                  "name": "比泽尔/Beijer Ref",
+                  "note": "瑞典全球前三大商用冷链制冷设备、环保冷媒与变频热泵HVAC批发分销霸主"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "9934.T",
+                  "name": "因幡电机产业 (Inaba Denki Sangyo)",
+                  "note": "日本电气施工材料批发龙头且自有品牌因幡电工空调冷媒配管配件市占率全国第一"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002372.SZ",
+                  "name": "伟星新材",
+                  "note": "以星管家免费试压验收服务赋能全国水电工渠道构筑高ROE护城河的高端PPR管材标杆"
+                }
+              ]
+            },
+            {
+              "id": "electrical-cable-industrial-chem-dist",
+              "l3Name": "工业电气配电、数据中心线缆与特种化学品B2B配方分销",
+              "chainPosition": "中游电气线缆与特种化学品分销",
+              "chainOrder": 4,
+              "summary": "受益电网电气化改造与AI数据中心低压配电线缆集采的电气分销商，以及自带应用实验室为医药美妆涂料客户做配方赋能的特种化工分销寡头。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "WCC",
+                  "name": "WESCO International",
+                  "note": "并购Anixter后统治北美公用事业电网、超大规模AI数据中心光铜线缆与工业电气分销"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "RXL.PA",
+                  "name": "蓝格赛 (Rexel)",
+                  "note": "法国全球领先的专业电气自动化、充电桩光伏与楼宇节能设备多渠道分销巨头"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "BNR.DE",
+                  "name": "布伦泰格 (Brenntag)",
+                  "note": "德国连接巴斯夫陶氏与全球数十万中小客户的全球第一大工业与特种化学品分销霸主"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "IMCD.AS",
+                  "name": "IMCD N.V.",
+                  "note": "荷兰以全球70余座配方实验室提供高附加值医药食品美妆特种化学品技术分销的轻资产牛股"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "603613.SH",
+                  "name": "国联股份",
+                  "note": "涂多多、卫多多、玻多多垂直产业互联网平台推进大宗工业原料拼单集采与云工厂协同"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "8078.T",
+                  "name": "阪和兴业 (Hanwa)",
+                  "note": "深耕日本及东南亚建筑工业特种钢材、电池金属与化工原料现货分销的独立商贸龙头"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "l2Id": "electronics-distribution",
+          "l2Name": "电子元器件授权分销与供应链技术服务",
+          "l2Order": 2,
+          "l2Summary": "在原厂芯片巨头与全球数十万电子制造客户之间承担账期缓冲、保税晶圆库存管理及FAE现场应用工程师参考设计赋能的关键桥梁。",
+          "segments": [
+            {
+              "id": "global-semiconductor-tech-distributors",
+              "l3Name": "全球半导体芯片授权分销、FAE参考设计与企业计算分销",
+              "chainPosition": "中游全球半导体授权技术分销",
+              "chainOrder": 1,
+              "summary": "代理TI、NXP、英伟达等数百条核心产线，依靠庞大现场应用工程师(FAE)团队将芯片嵌入工业汽车AI终端BOM表的跨国分销寡头。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "ARW",
+                  "name": "艾睿电子 (Arrow Electronics)",
+                  "note": "横跨全球电子元器件授权分销与企业级云算力存储增值分销的行业规模第一巨头"
+                },
+                {
+                  "market": "US",
+                  "ticker": "SNX",
+                  "name": "TD SYNNEX",
+                  "note": "合并Tech Data与SYNNEX后稳居欧美企业级IT硬件、AI服务器及网络安全软件聚合分销霸主"
+                },
+                {
+                  "market": "US",
+                  "ticker": "AVT",
+                  "name": "安富利 (Avnet)",
+                  "note": "百年全球半导体与互连无源机电元件IP&E技术分销及供应链设计服务双寡头"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "3132.T",
+                  "name": "Macnica Holdings (マクニカ控股)",
+                  "note": "英伟达日本AI算力核心总代兼CrowdStrike网安代理的日本第一、全球前五技术型芯片分销商"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "BC8.DE",
+                  "name": "Bechtle AG",
+                  "note": "服务德国及欧洲七万余家工业政企客户IT基础设施采购与多云系统集成的B2B流通标杆"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "8154.T",
+                  "name": "加贺电子 (Kaga Electronics)",
+                  "note": "融合独立系半导体元器件分销与海外车载工控EMS代工服务的日本高股息电子商社"
+                }
+              ]
+            },
+            {
+              "id": "asia-ict-component-distribution",
+              "l3Name": "本土ICT算力服务器、车规存储与电子元器件综合分销",
+              "chainPosition": "中游亚太ICT算力与元器件分销",
+              "chainOrder": 2,
+              "summary": "深度受益于亚洲智能电动车崛起、国产算力芯片生态放量与东南亚科技基建普及的区域性ICT总代与元器件综合供应链平台。",
+              "seedCompanies": [
+                {
+                  "market": "HK",
+                  "ticker": "00856.HK",
+                  "name": "伟仕佳杰 (VSTECS)",
+                  "note": "覆盖中国与东盟九国五万家渠道伙伴、全面代理英伟达华为星链的泛亚太第一ICT分销龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "000034.SZ",
+                  "name": "神州数码",
+                  "note": "中国最大IT增值分销商并打造神州鲲泰华为鲲鹏昇腾国产AI算力服务器核心整机生态"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "001287.SZ",
+                  "name": "中电港",
+                  "note": "中国电子CEC旗下代理国内外百余条顶级产线、营收规模稳居本土第一的元器件分销国家队"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "000062.SZ",
+                  "name": "深圳华强",
+                  "note": "依托华强电子网线上大数据撮合与线下授权分销并购整合的车规工控元器件流通龙头"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "CCC.L",
+                  "name": "Computacenter",
+                  "note": "为英德及北美超大型云与金融客户提供数据中心算力硬件跨国集采上架与全生命周期管理"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "2760.T",
+                  "name": "东京电子器件 (Tokyo Electron Device)",
+                  "note": "TEL集团渊源下兼具海外高端芯片代理分销与自有Inrevium高速图像FPGA板卡研发的特色龙头"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "l2Id": "equipment-rental-facility",
+          "l2Name": "设备经营性租赁与企业设施制服服务",
+          "l2Order": 3,
+          "l2Summary": "重资产规模集采折扣、跨区域机队调配高出租率与路线密度经济学铸就的欧美日超级牛股摇篮，涵盖工程机械、飞机罐车、循环载具与制服IFM。",
+          "segments": [
+            {
+              "id": "heavy-equipment-aerial-power-rental",
+              "l3Name": "工程机械、高空作业平台(AWP)与临时温控电力设备经营性租赁",
+              "chainPosition": "中游工程与特种机电设备租赁",
+              "chainOrder": 1,
+              "summary": "随着大型晶圆厂、数据中心与基建项目从自购设备全面转向按需经营租赁，头部寡头凭借机队集采折价与数字化调度网点实现十年十倍增长。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "URI",
+                  "name": "联合租赁 (United Rentals)",
+                  "note": "占据北美工程与特种电力温控沟槽防护设备租赁最大份额、并购整合自由现金流惊人的十倍牛股"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "AHT.L",
+                  "name": "阿什特德集团 (Ashtead Group)",
+                  "note": "旗下Sunbelt Rentals与联合租赁双寡头统治北美高空车、应急发电及影视场馆特种设备租赁"
+                },
+                {
+                  "market": "US",
+                  "ticker": "HRI",
+                  "name": "Herc Holdings",
+                  "note": "源自赫兹设备租赁独立拆分、聚焦北美大都市圈工业与大型工程特种机队租赁的第三极巨头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "603300.SH",
+                  "name": "海南华铁 (原华铁应急)",
+                  "note": "高空作业平台管理规模突破十万台并战略延伸企业级GPU智算算力设备租赁的本土龙头"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "09930.HK",
+                  "name": "宏信建发",
+                  "note": "管理二十万台高空作业车与百万吨新型模架支护系统并加速拓展东南亚中东租赁市场的龙头"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "9678.T",
+                  "name": "Kanamoto (カナモト)",
+                  "note": "受益日本国土强韧化防灾基建与北海道半导体大厂建设浪潮的日本建机工程租赁名企"
+                }
+              ]
+            },
+            {
+              "id": "aircraft-railcar-container-leasing",
+              "l3Name": "商用飞机发动机、铁路特种罐车与海运集装箱经营性租赁",
+              "chainPosition": "上游全球交通运载资产经营租赁",
+              "chainOrder": 2,
+              "summary": "手握波音空客未来数年稀缺机位订单簿，以投资级低融资成本购入25年超长寿命飞机、化工铁路罐车与集装箱长租给全球航司货主。",
+              "seedCompanies": [
+                {
+                  "market": "EU",
+                  "ticker": "AER",
+                  "name": "AerCap Holdings",
+                  "note": "总部爱尔兰都柏林、吞并GECAS后坐拥逾3500架飞机发动机及直升机的全球航空租赁绝对霸主"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "02588.HK",
+                  "name": "中银航空租赁 (BOC Aviation)",
+                  "note": "背靠中国银行低息美元融资优势、机队平均机龄最年轻且连续盈利分红的亚洲第一飞机租赁商"
+                },
+                {
+                  "market": "US",
+                  "ticker": "GATX",
+                  "name": "GATX Corporation",
+                  "note": "连续百余年不间断派息、掌控北美与欧洲高度严监管特种危化品铁路罐车及航空备发租赁的隐形冠军"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "601866.SH",
+                  "name": "中远海发",
+                  "note": "集装箱制造与全球前三集装箱经营租赁规模联动的航运产融一体化央企平台"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "000415.SZ",
+                  "name": "渤海租赁",
+                  "note": "控股全球第二大飞机租赁商Avolon与全球头部集装箱租赁商Seaco的跨国租赁巨头"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "8593.T",
+                  "name": "三菱HC资本 (Mitsubishi HC Capital)",
+                  "note": "全资整合CAI国际集装箱租赁与JSA航空发动机租赁、连续25年以上增配股息的日本租赁旗舰"
+                }
+              ]
+            },
+            {
+              "id": "pallet-pooling-modular-fleet-rental",
+              "l3Name": "循环共用周转包装池、模块化移动空间与商用车队经营租赁",
+              "chainPosition": "中游循环载具池与商业车队租赁",
+              "chainOrder": 3,
+              "summary": "以闭环回收网络运营可循环塑料围板箱托盘、工地即插即用模块化办公房及百万辆企业商用长租车队，具备极高客户转换成本。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "WSC",
+                  "name": "WillScot Holdings",
+                  "note": "垄断北美建筑能源现场即插即用模块化移动办公室与便携冷链仓储集装箱长租的高毛利霸主"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "AYV.PA",
+                  "name": "Ayvens (原ALD + LeasePlan)",
+                  "note": "法兴银行控股、管理全球超330万辆企业长租乘用与轻型商用新能源车队的全球第一车队租赁巨头"
+                },
+                {
+                  "market": "US",
+                  "ticker": "UHAL",
+                  "name": "U-Haul Holding",
+                  "note": "二十万台橙白搬家卡车拖车与两千座北美社区自存仓互相导流构筑不可撼动网络效应的家族神企"
+                },
+                {
+                  "market": "US",
+                  "ticker": "R",
+                  "name": "莱德系统 (Ryder System)",
+                  "note": "提供北美重卡商用车队全包维保租赁、专用合同运输与端到端供应链的百年物流资产管家"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "301198.SZ",
+                  "name": "喜悦智行",
+                  "note": "为宁德时代、比亚迪与主机厂提供定制化可循环塑料包装器具租赁共用池运营的绿色包装先锋"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "8439.T",
+                  "name": "东京世纪 (Tokyo Century)",
+                  "note": "伊藤忠战略协同下深耕日本Nippon Rent-A-Car汽车租赁、特种IT设备与环保基础设施租赁龙头"
+                }
+              ]
+            },
+            {
+              "id": "uniform-cleanroom-ifm-services",
+              "l3Name": "企业工装制服洗消租赁、洁净室超净服与综合设施管理(IFM)后勤",
+              "chainPosition": "下游工装洗消路线与驻场IFM后勤",
+              "chainOrder": 4,
+              "summary": "区域送洗卡车路线越密则单客履约成本越低、新进入者完全无法竞争的工装布草洗消租赁与虫害消杀，以及跨国工厂医院综合设施外包。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "CTAS",
+                  "name": "信达思 (Cintas)",
+                  "note": "每周定时上门为百万北美企业换洗制服、防尘地垫与补充急救消防设备的百倍复利传奇"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "ELIS.PA",
+                  "name": "伊丽斯 (Elis SA)",
+                  "note": "垄断欧洲与拉美酒店床品布草、工业防护制服及医药半导体ISO洁净室无尘服循环洗消租赁"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "RTO.L",
+                  "name": "能多洁 (Rentokil Initial)",
+                  "note": "并购Terminix后一统全球餐饮食品工厂商业虫害鼠患防治与写字楼卫生间香氛护理的英国霸主"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "ISS.CO",
+                  "name": "ISS A/S",
+                  "note": "丹麦百年综合设施管理IFM巨擘，在全球30余国为跨国银行药企管理驻场清洁机电安保与团餐"
+                },
+                {
+                  "market": "US",
+                  "ticker": "ABM",
+                  "name": "ABM Industries",
+                  "note": "服务全美商业写字楼、国际机场机舱保洁充电桩机电工程并连续五十余年增加分红的后勤龙头"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "9787.T",
+                  "name": "永旺永乐 (Aeon Delight)",
+                  "note": "将大型商业综合体、医院与洁净工厂安保清洁节能运维数字化的日本第一大IFM综合设施服务商"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "l1Id": "sports-outdoor-lifestyle",
+      "l1Name": "体育产业、硬核户外装备、乐器音响与视光生活",
+      "l1Order": 20,
+      "l1Summary": "中产发烧友专业技术信仰、百年工匠声学光学积淀与高粘性健康生活方式的交汇点，涵盖骑行垂钓高尔夫球拍冰雪器材、健身房与职业赛事俱乐部、乐器Hi-Fi声学、验光配镜及保温杯厨具露营。",
+      "subsectors": [
+        {
+          "l2Id": "sports-outdoor-gear",
+          "l2Name": "户外硬核运动器材、健身器械与体育赛事",
+          "l2Order": 1,
+          "l2Summary": "区别于大众时尚鞋服，硬核运动器材凭碳纤维材料力学、精密齿轮加工与赛事冠军背书构筑接近垄断的高毛利壁垒。",
+          "segments": [
+            {
+              "id": "cycling-fishing-outdoor-hardgoods",
+              "l3Name": "自行车精密变速套件、头盔防撞装载系统与路亚垂钓硬核装备",
+              "chainPosition": "上游精密运动套件与硬核户外装备",
+              "chainOrder": 1,
+              "summary": "公路车电变齿轮组堪比机械腕表级冷锻工艺，叠加车顶自行车运动架与头盔旋转防脑震荡专利，在垂直发烧友圈层拥有绝对定价权。",
+              "seedCompanies": [
+                {
+                  "market": "JP",
+                  "ticker": "7309.T",
+                  "name": "禧玛诺 (Shimano)",
+                  "note": "垄断全球中高端公路山地自行车变速制动套件超70%份额并与达亿瓦共治全球顶级路亚渔轮"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "THULE.ST",
+                  "name": "拓乐集团 (Thule Group)",
+                  "note": "瑞典全球第一大汽车车顶行李箱、自行车滑雪板车载挂架与户外运动婴儿推车品牌霸主"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "MIPS.ST",
+                  "name": "Mips AB",
+                  "note": "瑞典专利黄色低摩擦内衬嵌入全球超千款骑行滑雪摩托车头盔，毛利率超70%的安全隐形冠军"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "7990.T",
+                  "name": "Globeride (DAIWA达亿瓦)",
+                  "note": "以碳纤鱼竿与精密磁油密封纺车轮风靡全球海钓路亚圈的日本垂钓装备第一专业巨头"
+                },
+                {
+                  "market": "US",
+                  "ticker": "FOXF",
+                  "name": "Fox Factory Holding",
+                  "note": "统治全球专业速降山地自行车空气避震前叉与皮卡全地形越野车高性能悬架系统的技术标杆"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300994.SZ",
+                  "name": "久祺股份",
+                  "note": "覆盖电助力自行车E-Bike、公路砾石车与精密配件出口欧美主流户外渠道的中国龙头"
+                }
+              ]
+            },
+            {
+              "id": "golf-racket-winter-sports-gear",
+              "l3Name": "职业高尔夫球具、碳纤网羽球拍与高山冰雪摩托车头盔器材",
+              "chainPosition": "中游专业球具球拍与冰雪防护器材",
+              "chainOrder": 2,
+              "summary": "高尔夫球消耗品高频复购与巡回赛大满贯球员使用率形成闭环护城河，日本匠心碳素羽网球拍与手工头盔享誉世界。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "GOLF",
+                  "name": "Acushnet Holdings",
+                  "note": "Titleist Pro V1高尔夫球占据美巡赛超70%选手使用率，携FootJoy与Scotty Cameron推杆稳健印钞"
+                },
+                {
+                  "market": "US",
+                  "ticker": "AS",
+                  "name": "亚玛芬体育 (Amer Sports)",
+                  "note": "除始祖鸟外坐拥Wilson威尔胜大满贯网球拍、Louisville棒球棒与Atomic高山滑雪板全球霸权"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "7906.T",
+                  "name": "尤尼克斯 (Yonex)",
+                  "note": "日本新潟自产高模量碳素羽毛球拍统治全球奥运羽坛近九成份额，大坂直美效应带动网球拍猛增"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "7839.T",
+                  "name": "SHOEI株式会社",
+                  "note": "坚持100%日本茨城岩手匠人手工涂装组装、垄断MotoGP与全球高端摩托车全盔超半壁江山"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "8022.T",
+                  "name": "美津浓 (Mizuno)",
+                  "note": "广岛养老工坊一体锻造高尔夫铁杆、职业棒球装备与碳板田径钉鞋全面复兴的百年运动名门"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "06858.HK",
+                  "name": "本间高尔夫 (HONMA Golf)",
+                  "note": "日本酒田工匠纯手工BERES星级奢华高尔夫球杆深耕东亚富裕商务客群的经典品牌"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "215000.KQ",
+                  "name": "Golfzon",
+                  "note": "高速传感器三维拟真球场软件垄断韩国街头室内屏幕高尔夫球馆连锁与模拟器出海龙头"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "SKIS-B.ST",
+                  "name": "SkiStar AB",
+                  "note": "垄断瑞典挪威核心高山滑雪度假胜地SkiPass缆车通行证与冰雪运动器材租售生态的北欧龙头"
+                }
+              ]
+            },
+            {
+              "id": "fitness-equipment-gym-chains",
+              "l3Name": "商用家用智能健身力量器械与高坪效连锁自助健身房",
+              "chainPosition": "下游商用健身器械与连锁健身俱乐部",
+              "chainOrder": 3,
+              "summary": "欧美健身渗透率突破25%，分化为平价24小时无人自助高续费率卡模式与高端全家庭网球泳池康体乡村俱乐部两大高现金流业态。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "PLNT",
+                  "name": "星球健身 (Planet Fitness)",
+                  "note": "以无评判社交氛围与每月15美元低门槛自动扣费吸引两千万会员的特许加盟连锁健身霸主"
+                },
+                {
+                  "market": "US",
+                  "ticker": "LTH",
+                  "name": "Life Time Group",
+                  "note": "融合匹克球场、恒温泳池、托育SPA与高客单家庭会员制的北美中产运动生活度假村龙头"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "TGYM.MI",
+                  "name": "泰诺健 (Technogym)",
+                  "note": "连续九届奥运会官方独家健身器材供应商，统治全球奢华酒店、超跑俱乐部与豪宅健身房"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "BFIT.AS",
+                  "name": "Basic-Fit",
+                  "note": "以密集集群开店与智能门禁无人值守单店模型横扫荷法比西德五国的欧洲最大连锁健身房"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "03650.HK",
+                  "name": "Keep",
+                  "note": "连接数千万中国居家健身跟练用户、虚拟马拉松爆款IP完赛奖牌与智能运动装备的线上平台"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "605299.SH",
+                  "name": "舒华体育",
+                  "note": "入驻奥运亚运村并提供智能商用力量有氧器材与校园全民健身解决方案的国产龙头"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "7085.T",
+                  "name": "Curves Holdings",
+                  "note": "精准定位日本50–80岁中老年女性社区30分钟液压抗阻环形健身、拥有八十万高粘性会员"
+                }
+              ]
+            },
+            {
+              "id": "pro-sports-clubs-ticketing-ip",
+              "l3Name": "职业足球篮球豪门俱乐部商业运营、F1赛车联盟与大众路跑赛事",
+              "chainPosition": "下游顶级职业体育赛事联盟与豪门俱乐部",
+              "chainOrder": 4,
+              "summary": "稀缺体育联盟席位与百年豪门俱乐部具备独一无二的城市精神垄断与天价流媒体转播权重估价值，不受技术颠覆威胁。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "FWONK",
+                  "name": "Liberty Media Formula One (F1集团)",
+                  "note": "借助Netflix纪录片与拉斯维加斯大奖赛引爆北美市场、独占全球F1媒体版权与车队商业宪章"
+                },
+                {
+                  "market": "US",
+                  "ticker": "MSGS",
+                  "name": "麦迪逊广场花园体育 (MSG Sports)",
+                  "note": "坐拥NBA市值前三豪门纽约尼克斯队与NHL纽约游骑兵队两大纽约城市图腾"
+                },
+                {
+                  "market": "US",
+                  "ticker": "MANU",
+                  "name": "曼联足球俱乐部 (Manchester United)",
+                  "note": "老特拉福德红魔百年底蕴、全球数亿球迷商业赞助变现能力顶级的英超上市豪门"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "BVB.DE",
+                  "name": "多特蒙德足球俱乐部 (Borussia Dortmund)",
+                  "note": "西格纳伊杜纳公园八万魔鬼主场高上座率与世界级青年球星孵化转会盈利的德甲唯一上市俱乐部"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "JUVE.MI",
+                  "name": "尤文图斯足球俱乐部 (Juventus)",
+                  "note": "阿涅利家族控股逾百年、夺得意甲冠军次数最多且拥有自有安联球场的意大利足坛旗舰"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "600158.SH",
+                  "name": "中体产业",
+                  "note": "国家体育总局旗下运营北京马拉松、武汉马拉松等金牌路跑赛事与体育彩票核心终端系统的龙头"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "2432.T",
+                  "name": "DeNA (横滨海湾之星职棒母企)",
+                  "note": "全资运营日本职业棒球NPB总冠军横滨DeNA海湾之星及满座球场商业生态的文体游戏集团"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "l2Id": "instruments-eyewear-lifestyle",
+          "l2Name": "乐器专业音频、视光眼镜与品质家居器具",
+          "l2Order": 2,
+          "l2Summary": "兼具匠心精密制造、个人审美表达与日常高频陪伴属性的品质生活器物，涵盖钢琴电声乐器、空间音频Hi-Fi、视光验配镜片及保温杯餐厨露营。",
+          "segments": [
+            {
+              "id": "acoustic-digital-musical-instruments",
+              "l3Name": "声学三角立式钢琴、管弦打击乐器与电子合成器电鼓制造",
+              "chainPosition": "中游声学与电子乐器制造",
+              "chainOrder": 1,
+              "summary": "云杉音板百年陈化调律工艺与数字音频DSP采样芯片双重壁垒，日企垄断全球音乐厅三角钢琴、铜管木管及舞台电钢琴电子鼓主流份额。",
+              "seedCompanies": [
+                {
+                  "market": "JP",
+                  "ticker": "7951.T",
+                  "name": "雅马哈株式会社 (Yamaha Corp.)",
+                  "note": "横跨音乐厅CFX三角钢琴、管弦打击吉他、数字电钢与商用演播室调音台的全球第一乐器帝国"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "7944.T",
+                  "name": "罗兰 (Roland Corporation)",
+                  "note": "TR-808鼓机奠定现代流行电音基石，全球电子鼓V-Drums、舞台合成器与BOSS吉他效果器霸主"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "7952.T",
+                  "name": "河合乐器制作所 (Kawai Musical Instruments)",
+                  "note": "首创ABS碳纤维钢琴击弦机、Shigeru Kawai手工三角钢琴频登国际肖邦大赛领奖台的百年名门"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002678.SZ",
+                  "name": "珠江钢琴",
+                  "note": "全球产销规模最大的声学钢琴制造商并全资拥有德国百年顶级钢琴品牌舒密尔Schimmel"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "G4M.L",
+                  "name": "Gear4music",
+                  "note": "英国最大在线乐器与录音室音频器材跨境垂直电商及高性价比自有乐器品牌运营商"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300329.SZ",
+                  "name": "海伦钢琴",
+                  "note": "深耕国产中高端立式三角钢琴精密部件制造与智能数码钢琴音乐教育生态"
+                }
+              ]
+            },
+            {
+              "id": "pro-audio-hifi-spatial-sound",
+              "l3Name": "专业演播音频接口、丹麦奢华Hi-Fi音响与空间声学编码生态",
+              "chainPosition": "中游空间声学专利与专业Hi-Fi音响",
+              "chainOrder": 2,
+              "summary": "从底层空间音频编解码专利授权，到全球独立音乐人播客标配USB声卡监听音箱，再到家居雕塑级无线Hi-Fi声学系统。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "DLB",
+                  "name": "杜比实验室 (Dolby Laboratories)",
+                  "note": "Dolby Atmos杜比全景声与Dolby Vision视界向全球影院、智能电视手机与车载音响收取近90%毛利专利税"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "TUNE.L",
+                  "name": "Focusrite plc",
+                  "note": "英国红盒子Scarlett音频接口成为全球音乐制作人与播客创作者桌面标配，并坐拥ADAM专业监听与Martin演出扩声"
+                },
+                {
+                  "market": "US",
+                  "ticker": "SONO",
+                  "name": "Sonos",
+                  "note": "开创全屋Wi-Fi多房间无损同步回音壁音响系统、拥有极高老用户复购加购粘性的美国家庭声学龙头"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "BO.CO",
+                  "name": "Bang & Olufsen (B&O)",
+                  "note": "丹麦百年铝材阳极氧化极简工业设计与殿堂级声学调校，并深度赋能顶级豪车定制音响"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002351.SZ",
+                  "name": "漫步者",
+                  "note": "全栈自研平面振膜电声单元与木质Hi-Res桌面监听音箱行销全球的中国自主声学品牌标杆"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6632.T",
+                  "name": "JVC建伍 (JVCKenwood)",
+                  "note": "融合北美公共安全专业数字无线电对讲系统、车载声学与8K激光家庭影院投影的日本名企"
+                }
+              ]
+            },
+            {
+              "id": "eyewear-optical-retail-chains",
+              "l3Name": "功能性树脂离焦镜片、时尚镜架设计与快时尚连锁验光配镜",
+              "chainPosition": "下游视光镜片与配镜连锁",
+              "chainOrder": 3,
+              "summary": "上游高折射率车房定制树脂镜片向AI智能眼镜贴合延伸，下游SPA一口价配镜模式打破传统暴利并将眼镜变为高频穿搭快消品。",
+              "seedCompanies": [
+                {
+                  "market": "EU",
+                  "ticker": "FIE.DE",
+                  "name": "菲尔曼集团 (Fielmann Group)",
+                  "note": "在德瑞奥意西等国运营逾千家专业验光配镜门店、售出德国超半数处方眼镜的欧洲视光连锁霸主"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "3046.T",
+                  "name": "JINS控股 (JINS Holdings)",
+                  "note": "首创镜框镜片一口价30分钟取镜SPA模式覆盖中日美超700店并研发紫光近视防控眼镜的龙头"
+                },
+                {
+                  "market": "US",
+                  "ticker": "WRBY",
+                  "name": "Warby Parker",
+                  "note": "以百美元高颜值板材镜架与驻店视光师服务持续抢占北美传统高价眼镜店份额的DTC标杆"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "02276.HK",
+                  "name": "康耐特光学",
+                  "note": "全球排名前列的树脂眼镜镜片定制出口龙头，率先卡位海外科技巨头AI/AR智能眼镜光学配镜方案"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "301101.SZ",
+                  "name": "明月镜片",
+                  "note": "上游高折光率树脂单体原料自给、主品牌与轻松控青少年离焦镜片齐升的国产镜片第一品牌"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300622.SZ",
+                  "name": "博士眼镜",
+                  "note": "深耕核心购物中心直营验光服务并与雷鸟、华为、Rokid等多家AI智能眼镜品牌达成线下验配合作"
+                }
+              ]
+            },
+            {
+              "id": "insulated-drinkware-outdoor-coolers",
+              "l3Name": "不锈钢真空保温杯壶、硬核户外保温箱与运动随行水具",
+              "chainPosition": "下游保温杯壶与户外水具",
+              "chainOrder": 4,
+              "summary": "多巴胺撞色与车载吸管杯设计使不锈钢保温杯从耐用品变为Z世代时尚配饰，中国精密旋薄焊接产能与美日潮流老牌深度共振。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "YETI",
+                  "name": "YETI Holdings",
+                  "note": "以防熊级滚塑户外保温冰桶起家，成功扩展高端不锈钢保温随行杯与户外防水包袋的硬核潮牌"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "301004.SZ",
+                  "name": "嘉益股份",
+                  "note": "深度绑定北美现象级网红吸管巨无霸杯Stanley核心份额并在越南扩产的不锈钢真空杯ODM冠军"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "7965.T",
+                  "name": "象印魔法瓶 (Zojirushi)",
+                  "note": "超轻薄真空断热内胆技术享誉亚洲百年的一键开合保温杯壶与炎舞炊煮电饭煲匠心龙头"
+                },
+                {
+                  "market": "US",
+                  "ticker": "HELE",
+                  "name": "Helen of Troy",
+                  "note": "坐拥北美校园与户外爆款宽口保温水壶Hydro Flask及OXO厨房人性化工具的品牌运营集团"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002615.SZ",
+                  "name": "哈尔斯",
+                  "note": "收购瑞士百年水具品牌SIGG并兼具全球大客户OEM代工与自主品牌矩阵的杯壶产销龙头"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "SK.PA",
+                  "name": "法国赛博集团 (Groupe SEB - Emsa)",
+                  "note": "旗下德国Emsa爱慕莎保温壶与Tefal随行杯稳居欧洲家庭桌面保温器皿市场第一阵营"
+                }
+              ]
+            },
+            {
+              "id": "premium-cookware-tableware-camping",
+              "l3Name": "精品不粘珐琅餐厨具、皇室骨瓷生活器皿与精致露营房车装备",
+              "chainPosition": "下游精品餐厨器皿与露营房车生活",
+              "chainOrder": 5,
+              "summary": "承载中产家庭烹饪仪式感与周末自然微度假向往的百年不粘锅、不锈钢餐具、欧洲皇室骨瓷玻璃器皿及自行式露营房车。",
+              "seedCompanies": [
+                {
+                  "market": "EU",
+                  "ticker": "SK.PA",
+                  "name": "法国赛博集团 (Groupe SEB)",
+                  "note": "发明世界首口不粘锅Tefal，统辖德国WMF福腾宝、拉歌蒂尼、All-Clad与苏泊尔的全球炊具帝国"
+                },
+                {
+                  "market": "US",
+                  "ticker": "WSM",
+                  "name": "威廉姆斯-索诺玛 (Williams-Sonoma)",
+                  "note": "旗下Williams Sonoma精品厨具与Pottery Barn家居自有设计占比超九成、ROIC傲视北美零售"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "FSKRS.HE",
+                  "name": "菲斯卡斯 (Fiskars Group)",
+                  "note": "1649年创立的芬兰最古老上市企业，坐拥Fiskars剪刀、Iittala玻璃、皇家哥本哈根与Wedgwood骨瓷"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "TRI.PA",
+                  "name": "Trigano SA",
+                  "note": "法国欧洲第一大自行式与拖挂式露营房车(Motorhome)及户外花园野营装备制造霸主"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002032.SZ",
+                  "name": "苏泊尔",
+                  "note": "明火炊具炒锅高压锅国内市占率常年第一且外贸代工SEB订单稳健的高ROE高分红白马"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "5331.T",
+                  "name": "诺里塔克 (Noritake)",
+                  "note": "日本首套西式皇室国宴骨瓷餐具缔造者，并将千年窑炉烧结技艺转化为MLCC电子陶瓷辊道窑霸主"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "603908.SH",
+                  "name": "牧高笛",
+                  "note": "冷山专业高海拔徒步帐篷口碑深厚并拓展全球户外露营装备ODM与自主品牌的国产龙头"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "l1Id": "scientific-ip-edtech-advisory",
+      "l1Name": "科研文献、财税法律信息、数字教育与战略咨询",
+      "l1Order": 21,
+      "l1Summary": "拥有人类最高质量专有结构化知识语料库的AI最大受益阵地：涵盖STM科学医学期刊、企业财税SaaS、法律判例AI、专利版权标准数据库，以及在线学位终身教育、职业考证与Gartner式IT战略咨询。",
+      "subsectors": [
+        {
+          "l2Id": "scientific-legal-info",
+          "l2Name": "学术科研数据库、财税法律AI与专利知识产权",
+          "l2Order": 1,
+          "l2Summary": "无惧大模型幻觉冲击——因为底层权威审稿论文、百年法院判例、税法变更规则与全球专利年费记录本身就是不可复制的垄断矿山。",
+          "segments": [
+            {
+              "id": "stm-academic-publishing-databases",
+              "l3Name": "全球STM科学医学学术期刊出版、SCI引文索引与循证科研情报",
+              "chainPosition": "上游科学医学期刊与引文情报底座",
+              "chainOrder": 1,
+              "summary": "高校图书馆与三甲医院年度必采的百年同行评审科学期刊库、SCI影响因子评价体系与临床床旁诊疗知识库，续订率高达98%。",
+              "seedCompanies": [
+                {
+                  "market": "EU",
+                  "ticker": "WKL.AS",
+                  "name": "威科集团 (Wolters Kluwer)",
+                  "note": "荷兰全球临床医生床旁循证医学圣经UpToDate母公司，经常性数字订阅收入超八成的复利标杆"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "SPG.DE",
+                  "name": "施普林格·自然 (Springer Nature)",
+                  "note": "坐拥百年科学皇冠《Nature》自然系列期刊与全球最大开放获取OA科研论文出版平台的德国巨头"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "INF.L",
+                  "name": "英富曼 (Informa)",
+                  "note": "整合Taylor & Francis人文社科理工学术出版与全球顶级医药科技B2B专业会展情报的英国巨头"
+                },
+                {
+                  "market": "US",
+                  "ticker": "WLY",
+                  "name": "约翰威立 (John Wiley & Sons)",
+                  "note": "创立于1807年的STM科学学会期刊出版重镇，率先向科技巨头授权高质量科学训练语料库"
+                },
+                {
+                  "market": "US",
+                  "ticker": "CLVT",
+                  "name": "科睿唯安 (Clarivate)",
+                  "note": "掌控全球科研绩效黄金标尺Web of Science(SCI)、Cortellis新药情报与德温特专利索引数据库"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "601858.SH",
+                  "name": "中国科传",
+                  "note": "中国科学院控股的科学出版社，《中国科学》《国家科学评论》英文SCI顶刊集群与专业图书国家队"
+                }
+              ]
+            },
+            {
+              "id": "smb-tax-accounting-payroll-cloud",
+              "l3Name": "企业智能财税记账、电子发票自动化申报与云端薪资合规SaaS",
+              "chainPosition": "中游企业财税记账与发票合规云",
+              "chainOrder": 2,
+              "summary": "各国税法电子发票强制化改革推动数千万中小企业与会计师事务所深度绑定云财税软件，历史账套迁移成本极高、提价能力极强。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "INTU",
+                  "name": "财捷集团 (Intuit)",
+                  "note": "QuickBooks垄断北美八成中小企业云会计账套，协同TurboTax个人报税AI助手铸就千亿SaaS帝国"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "SGE.L",
+                  "name": "赛捷集团 (The Sage Group)",
+                  "note": "英国最大上市软件巨头，Sage Intacct云财务与薪资税务合规系统深耕英法德及北美中型企业"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "FNOX.ST",
+                  "name": "Fortnox AB",
+                  "note": "渗透瑞典过半数注册企业、营业利润率超40%的北欧云端自动化记账电子发票与企业金融神股"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "3994.T",
+                  "name": "Money Forward",
+                  "note": "乘日本合格账单インボイス制度东风高速整合企业云会计、报销发薪与个人记账生态的SaaS龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "603171.SH",
+                  "name": "税友股份",
+                  "note": "承建国家税务总局金税工程核心系统并以亿企赢AI财税SaaS服务全国数百万中小微与代账机构"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "012510.KS",
+                  "name": "Douzone Bizon",
+                  "note": "韩国税务会计师事务所标配Amaranth 10云ERP与ONE AI智能报税助手的本土绝对霸主"
+                }
+              ]
+            },
+            {
+              "id": "legal-regulatory-esg-ai-databases",
+              "l3Name": "法律判例生成式AI助手、监管合规披露与商业精算情报数据库",
+              "chainPosition": "中游法律判例AI与监管合规情报",
+              "chainOrder": 3,
+              "summary": "零幻觉溯源引用百年权威判例法条是律所与企业法务刚需，生成式AI法律起草审查助手正在直接推动客单价(ACV)实现两位数跃升。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "TRI",
+                  "name": "汤森路透 (Thomson Reuters)",
+                  "note": "Westlaw法律数据库搭载CoCounsel生成式AI法律助理赋能全球顶级律所、法院及四大税务所"
+                },
+                {
+                  "market": "US",
+                  "ticker": "WK",
+                  "name": "Workiva",
+                  "note": "财富500强向美国SEC提交10-K年报、SOX内控审计与欧盟CSRD碳排放ESG协同披露的事实标准云"
+                },
+                {
+                  "market": "US",
+                  "ticker": "VRSK",
+                  "name": "Verisk Analytics",
+                  "note": "独家维护全美财产险行业ISO标准保单精算损失数据库，享受类交易所级高利润率与自由现金流"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "KAR.ST",
+                  "name": "Karnov Group",
+                  "note": "并购整合法国西班牙法律出版资产、垄断斯堪的纳维亚半岛法官律师权威法律注释数据库的龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "300271.SZ",
+                  "name": "华宇软件",
+                  "note": "长期深耕全国法院检察院智慧审判检务电子卷宗与元典法律垂直大模型应用的法律科技龙头"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6027.T",
+                  "name": "Bengoshi.com (弁護士ドットコム)",
+                  "note": "运营日本最大法律咨询门户并凭CloudSign占据日本电子印章合同签署合规市场头把交椅"
+                }
+              ]
+            },
+            {
+              "id": "ip-patent-trademark-standards",
+              "l3Name": "全球专利商标代理翻译、数字版权指纹确权与工业标准检测信息",
+              "chainPosition": "上游知识产权确权与技术标准认证",
+              "chainOrder": 4,
+              "summary": "跨国科技药企PCT国际专利多语种注册续费、AIGC影视音乐版权基因指纹追踪分账，以及新产品上市强制性安全法规标准认证。",
+              "seedCompanies": [
+                {
+                  "market": "EU",
+                  "ticker": "ITRK.L",
+                  "name": "天祥集团 (Intertek Group)",
+                  "note": "源自爱迪生实验室与ETL北美安全认证标志，为全球消费电子纺织化工提供质量保证ATQ认证"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "RWS.L",
+                  "name": "RWS Holdings",
+                  "note": "英国全球第一大跨国专利翻译递交平台inovia运营方兼跨国药企临床注册文档与AI训练数据服务商"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "03738.HK",
+                  "name": "阜博集团 (Vobile Group)",
+                  "note": "好莱坞片厂与YouTube标配的数字影视音频VDNA基因指纹识别反盗版与AI版权确权分账全球霸主"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "601965.SH",
+                  "name": "中国汽研",
+                  "note": "掌控中国智能网联新能源整车强制法规公告检测、C-AHI指数标准与国家级汽车风洞碰撞试验场"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "9449.T",
+                  "name": "GMO互联网集团 (GMO Internet Group)",
+                  "note": "垄断日本90%以上域名注册管理、品牌商标全球防抢注监控与GlobalSign SSL加密证书底座"
+                },
+                {
+                  "market": "US",
+                  "ticker": "CSGP",
+                  "name": "CoStar Group",
+                  "note": "耗资数十亿美元无人机街景扫街建立不可复制产权租约专利数据库、统治北美商业地产信息的寡头"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "l2Id": "edtech-consulting",
+          "l2Name": "数字终身教育、IT研究与管理数字化咨询",
+          "l2Order": 2,
+          "l2Summary": "AI技术加速白领技能重塑与企业架构重构，驱动在线高等教育微证书、高含金量执业资格考证培训及全球CIO研究战略顾问需求。",
+          "segments": [
+            {
+              "id": "online-higher-ed-lifelong-learning",
+              "l3Name": "在线高等教育学位合作(OPM)、MOOC微证书与应用型民办高校",
+              "chainPosition": "下游高等教育与终身在线学习平台",
+              "chainOrder": 1,
+              "summary": "连接顶尖学府与全球过亿职场人的AI技能微证书MOOC平台，以及现金流高度可预期的医护工程应用型本科高校集团。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "COUR",
+                  "name": "Coursera",
+                  "note": "汇聚超1.5亿注册学习者与斯坦福谷歌IBM合作颁发生成式AI专业证书及在线学位的MOOC鼻祖"
+                },
+                {
+                  "market": "US",
+                  "ticker": "ATGE",
+                  "name": "Adtalem Global Education",
+                  "note": "执掌Chamberlain护理学院与Ross医学院、精准缓解全美医护短缺痛点的最大医疗高等教育集团"
+                },
+                {
+                  "market": "US",
+                  "ticker": "LOPE",
+                  "name": "Grand Canyon Education",
+                  "note": "轻资产高利润率为合作大学提供在线学位LMS研发、招生辅导与临床实习对接的教育服务标杆"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "ACAD.ST",
+                  "name": "AcadeMedia AB",
+                  "note": "瑞典北欧最大民办教育集团，贯通德国瑞典学前教育、职业预科高中与成人再就业技能培训"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "00839.HK",
+                  "name": "中教控股",
+                  "note": "扎根粤港澳大湾区与成渝经济圈、在校生规模超三十万人的中国应用型民办本科大学龙头"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "4714.T",
+                  "name": "Riso教育集团 (リソー教育)",
+                  "note": "大股东Hulic不动产赋能下坚持100%全直营一对一TOMAS名校升学个性化指导的高分红教育名企"
+                }
+              ]
+            },
+            {
+              "id": "professional-exam-corporate-training",
+              "l3Name": "职业资格考证(CFA/公考/医考)、企业家管理实训与员工数字化内训",
+              "chainPosition": "下游执业资格考证与企业管理内训",
+              "chainOrder": 2,
+              "summary": "就业竞争与金融医护合规持牌上岗要求支撑高参培率刚需考证，企业浓缩EMBA与全员AI数字化内训享有预收学费高现金流。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "GHC",
+                  "name": "格雷厄姆控股 (Graham Holdings - Kaplan)",
+                  "note": "原华盛顿邮报集团，核心支柱卡普兰Kaplan垄断全球CFA金融、USMLE美医与Bar律考权威培训"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "605098.SH",
+                  "name": "行动教育",
+                  "note": "聚焦民营上市公司与专精特新实控人《浓缩EMBA》大客户复购转介绍的高净利率高分红标杆"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "WIL.L",
+                  "name": "威尔明顿集团 (Wilmington plc)",
+                  "note": "英国全球银行业保险业国际合规协会ICA反洗钱与风险治理认证培训高利润率隐形龙头"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "02469.HK",
+                  "name": "粉笔",
+                  "note": "以极致性价比精品题库与AI智能批改面试系统聚集数千万公考事业编考生的中国职教线上第一品牌"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6200.T",
+                  "name": "Insource (インソース)",
+                  "note": "按周高频迭代数千门标准化公开课与政府大企业DX数字化员工内训、ROE超25%的日本企业培训王"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002607.SZ",
+                  "name": "中公教育",
+                  "note": "覆盖全国地市县级学习中心网点的招录考试、基层就业与职教融合老牌渠道龙头"
+                }
+              ]
+            },
+            {
+              "id": "it-research-advisory-strategy-consulting",
+              "l3Name": "全球IT研究顾问(Gartner魔力象限)、政府防务智库与数字化转型战略咨询",
+              "chainPosition": "中游CIO研究订阅与战略数字化咨询",
+              "chainOrder": 3,
+              "summary": "Gartner凭借中立评测魔力象限让全球买方CIO与卖方软件厂商双边付费订阅，顶级技术战略咨询则主导国家级与跨国巨头AI架构落地。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "IT",
+                  "name": "高德纳 (Gartner)",
+                  "note": "魔力象限Magic Quadrant定义全球科技采购黄金标准，预收年费负营运资本模式铸就十倍大牛股"
+                },
+                {
+                  "market": "US",
+                  "ticker": "BAH",
+                  "name": "博思艾伦汉密尔顿 (Booz Allen Hamilton)",
+                  "note": "百年华盛顿顶级管理科技智库，美国国防部与情报界最大AI算法、网络战与量子技术顾问商"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "CAP.PA",
+                  "name": "凯捷集团 (Capgemini)",
+                  "note": "并购Altran工程研发咨询后贯通管理战略、智能制造数字孪生与企业AI云落地的欧洲第一咨询航母"
+                },
+                {
+                  "market": "US",
+                  "ticker": "FCN",
+                  "name": "FTI Consulting",
+                  "note": "经济周期越动荡业务越繁荣的全球第一大企业债务破产重组、跨境反垄断取证与危机诉讼智囊团"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "9757.T",
+                  "name": "船井总研控股 (Funai Soken Holdings)",
+                  "note": "独创按细分行业组建月度同业经营研究会订阅会员模式、赋能日本中小企业的本土管理咨询标杆"
+                },
+                {
+                  "market": "KR",
+                  "ticker": "018260.KS",
+                  "name": "三星SDS (Samsung SDS)",
+                  "note": "依托FabriX企业生成式AI平台主导韩国财阀金融政务云化战略咨询与全球智慧供应链IT架构"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "l1Id": "silver-longevity-care",
+      "l1Name": "银发经济、康复辅具、特医介护与生命关怀服务",
+      "l1Order": 22,
+      "l1Summary": "东亚与欧美深度老龄化不可逆人口结构下最具长达三十年确定性的长寿福祉赛道，涵盖AI助听器、外骨骼电动护理床、居家制氧慢病硬件、特医吞咽介护食品失禁护理，以及CCRC认知症养老院、中医慢病康复与现代人文殡葬终活服务。",
+      "subsectors": [
+        {
+          "l2Id": "rehab-assistive-nutrition",
+          "l2Name": "助听视力康复辅具与特医介护营养",
+          "l2Order": 1,
+          "l2Summary": "弥补高龄老人感官退化、行动失能与吞咽营养不良痛点的福祉硬科技与刚需高频耗材，欧洲助听器与日本介护床软食堪称全球领先样本。",
+          "segments": [
+            {
+              "id": "hearing-aids-cochlear-audiology",
+              "l3Name": "数字AI助听器、人工耳蜗植入系统与全球专业听力验配连锁",
+              "chainPosition": "下游AI助听器与验配连锁",
+              "chainOrder": 1,
+              "summary": "全球超十亿老年性耳聋患者渗透率仍不足20%，瑞丹四大听力寡头凭借超低功耗蓝牙芯片、AI人声降噪算法及直营验配中心牢牢把控高毛利。",
+              "seedCompanies": [
+                {
+                  "market": "EU",
+                  "ticker": "SOON.SW",
+                  "name": "索诺瓦控股 (Sonova Holding)",
+                  "note": "瑞士全球第一大听力保健霸主，集峰力Phonak AI助听器、AB人工耳蜗与AudioNova数千验配店于一身"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "DEMANT.CO",
+                  "name": "戴蒙特 (Demant A/S)",
+                  "note": "丹麦百年听力慈善基金会控股，旗下奥迪康Oticon脑聆听深度神经网络助听器与诊断仪器享誉全球"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "AMPL.MI",
+                  "name": "Amplifon S.p.A.",
+                  "note": "不造硬件而以近万家专业测听验配门店统治欧澳美终端渠道、客单价与复购极稳的意大利听力零售王"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "301087.SZ",
+                  "name": "可孚医疗",
+                  "note": "家用康复护理全品类叠加旗下健耳听力全国数百店直营验配中心卡位中国银发助听蓝海"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6823.T",
+                  "name": "理音 (Rion Co.)",
+                  "note": "研制日本首枚国产助听器Rionet、深耕防水防汗适合亚洲耳道定制助听器与医用测听设备的百年工匠"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "GN.CO",
+                  "name": "大北集团 (GN Store Nord)",
+                  "note": "丹麦ReSound瑞声达智能无线助听器全球四大寡头之一兼Jabra办公声学领军企业"
+                }
+              ]
+            },
+            {
+              "id": "rehab-robotics-nursing-beds-mobility",
+              "l3Name": "医疗外骨骼康复机器人、智能电动护理病床与失能移位辅具",
+              "chainPosition": "中游智能护理病床与康复外骨骼辅具",
+              "chainOrder": 2,
+              "summary": "面对全球护工严重短缺，自带离床跌倒毫米波雷达监测的电动翻身护理床、防腰伤天轨移位机与脑卒中神经外骨骼成为养老院刚需装备。",
+              "seedCompanies": [
+                {
+                  "market": "JP",
+                  "ticker": "7817.T",
+                  "name": "帕拉玛特病床控股 (Paramount Bed)",
+                  "note": "垄断日本医院与介护保险居家租赁智能电动护理床超七成份额并内嵌非接触睡眠呼吸传感器的隐形霸主"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "ARJO-B.ST",
+                  "name": "Arjo AB",
+                  "note": "从洁定分拆的瑞典福祉辅具冠军，垄断欧美养老院失能老人电动升降移位机、沐浴床与防褥疮气垫"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "7779.T",
+                  "name": "CYBERDYNE",
+                  "note": "筑波大学孵化、全球唯一获美日欧医疗器械认证读取大脑微弱生物电信号驱动下肢行走的HAL外骨骼鼻祖"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688626.SH",
+                  "name": "翔宇医疗",
+                  "note": "覆盖声光电磁力热物理因子治疗与老年失能认知康复训练全科室方案的中国康复器械龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "688580.SH",
+                  "name": "伟思医疗",
+                  "note": "磁刺激、电刺激神经调控康复底座稳固并拓展上下肢运动外骨骼康复机器人的技术先锋"
+                },
+                {
+                  "market": "US",
+                  "ticker": "ENOV",
+                  "name": "Enovis Corporation",
+                  "note": "DJO骨科运动康复护具支具、电疗镇痛仪与老年人工关节重建协同增长的美国康复医疗龙头"
+                }
+              ]
+            },
+            {
+              "id": "home-oxygen-chronic-care-devices",
+              "l3Name": "居家制氧机、慢阻肺无创呼吸、互联血压血糖与自注射慢病硬件",
+              "chainPosition": "中游居家制氧与慢病硬件",
+              "chainOrder": 3,
+              "summary": "将三甲医院呼吸心内内分泌慢病监护延伸至老人卧室床头，制氧雾化、动态血压房颤筛查与无痛自动注射笔构筑庞大家庭健康入口。",
+              "seedCompanies": [
+                {
+                  "market": "CN",
+                  "ticker": "002223.SZ",
+                  "name": "鱼跃医疗",
+                  "note": "医用分子筛家用制氧机产销量全球第一，携电子血压计、动态血糖仪与AED除颤仪领跑中国银发器械"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6645.T",
+                  "name": "欧姆龙 (Omron Healthcare)",
+                  "note": "累计售出超3.5亿台家用电子血压计、心电血压一体机筛查老年房颤中风风险的全球家庭慢病霸主"
+                },
+                {
+                  "market": "US",
+                  "ticker": "PODD",
+                  "name": "Insulet Corporation",
+                  "note": "Omnipod无管路防水一次性可穿戴胰岛素贴片泵大幅降低老年2型与1型糖尿病注射负担"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "YPSN.SW",
+                  "name": "Ypsomed Holding",
+                  "note": "瑞士全球第一大独立预充式自动注射笔与胰岛素输注系统制造商，深度受益慢病居家自给药浪潮"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "PHH2.DE",
+                  "name": "保赫曼集团 (Paul Hartmann)",
+                  "note": "创立于1818年的德国医疗护理巨匠，专精老年糖尿病足慢性伤口敷料、压力治疗与家庭测温血压护理"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002432.SZ",
+                  "name": "九安医疗",
+                  "note": "iHealth互联血压血糖仪深耕北美商超与远程医疗医保报销RPM慢病管理平台"
+                }
+              ]
+            },
+            {
+              "id": "fsmp-dysphagia-adult-incontinence",
+              "l3Name": "特殊医学用途配方食品(FSMP)、吞咽障碍介护软食与成人失禁卫生护理",
+              "chainPosition": "下游特医介护营养与成人失禁耗材",
+              "chainOrder": 4,
+              "summary": "日本成人纸尿裤销量早已反超婴儿纸尿裤，高龄卧床老人刚需的防呛咳舌碎介护慕斯软食、肿瘤肾病肠内特医粉液及轻重度失禁裤进入长周期放量。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "KMB",
+                  "name": "金佰利 (Kimberly-Clark - Depend)",
+                  "note": "Depend得伴与Poise开创北美轻中重度成人失禁内裤品类并稳居高毛利银发个护市场头名"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "ONTEX.BR",
+                  "name": "Ontex Group",
+                  "note": "比利时欧洲最大商超药房自有品牌及医疗养老院专用成人失禁护理吸收用品核心制造商"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "KRZ.IR",
+                  "name": "凯瑞集团 (Kerry Group)",
+                  "note": "爱尔兰全球功能性临床医学营养肽、老年防肌少症乳清蛋白配料与清洁标签风味系统霸主"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "2809.T",
+                  "name": "丘比株式会社 (Kewpie)",
+                  "note": "日本“やさしい献立”按咀嚼吞咽等级细分的舌头牙龈可碎老年介护软食开创者与市占第一品牌"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "2264.T",
+                  "name": "森永乳业 (Morinaga Milk - Clinico)",
+                  "note": "全资子公司Clinico稳居日本医院养老院临床流质肠内营养剂、防呛咳增稠剂与康复蛋白果冻龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "301009.SZ",
+                  "name": "可靠股份",
+                  "note": "可靠Coco品牌深耕国内养老院福利采购与电商渠道的中国成人失禁纸尿裤护理用品第一股"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "605009.SH",
+                  "name": "豪悦护理",
+                  "note": "高速全伺服无纺布芯体制造工艺领先，赋能国内外头部成人失禁拉拉裤与护理垫ODM龙头"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "l2Id": "senior-care-life-services",
+          "l2Name": "养老社区介护机构、中医慢病与现代生命服务",
+          "l2Order": 2,
+          "l2Summary": "贯穿人生下半场健康调理、半失能失智专业医养照护到生命终点人文告别与遗产终活规划的高信任壁垒服务生态。",
+          "segments": [
+            {
+              "id": "ccrc-assisted-living-homecare",
+              "l3Name": "连锁CCRC持续照料养老社区、认知症照护院与上门失能介护服务",
+              "chainPosition": "下游连锁医养社区与上门失能介护",
+              "chainOrder": 1,
+              "summary": "80岁以上高龄人口洪峰推升刚性入住率，分化为险资重资产活力养老社区(CCRC)、专业阿尔茨海默记忆护理院(SNF)及介护险居家上门护理。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "ENSG",
+                  "name": "The Ensign Group",
+                  "note": "以小集群院长自主经营激励模型改造全美数百座专业医养康复护理院SNF、股价二十年涨超百倍"
+                },
+                {
+                  "market": "US",
+                  "ticker": "BKD",
+                  "name": "Brookdale Senior Living",
+                  "note": "在全美40余州运营超600座独立养老公寓、协助生活与阿尔茨海默记忆照护社区的规模第一龙头"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "8630.T",
+                  "name": "SOMPO控股 (SOMPO Care)",
+                  "note": "斥巨资整合Message与Watami介护业务、坐拥近3万间居室的日本规模第一收费养老院与认知症照护帝国"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "2175.T",
+                  "name": "SMS Co., Ltd.",
+                  "note": "“カイポケ”SaaS掌控日本超五万家中小居家介护站医保报销结算并垄断全国护士介护师招聘"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "LNA.PA",
+                  "name": "LNA Santé",
+                  "note": "法国财务最稳健的高端EHPAD阿尔茨海默失智老人专业医养院、住院康复与居家住院连锁标杆"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "601601.SH",
+                  "name": "中国太保 (太保家园CCRC)",
+                  "note": "在全国十余座核心城市落地太保家园高品质持续照料医养社区并与千万保单深度闭环的险资标杆"
+                },
+                {
+                  "market": "US",
+                  "ticker": "ADUS",
+                  "name": "Addus HomeCare",
+                  "note": "承接各州医疗补助Medicaid居家老人助浴做饭慢病看护与临终安宁疗护的全美上门介护龙头"
+                }
+              ]
+            },
+            {
+              "id": "tcm-chronic-geriatric-rehab",
+              "l3Name": "中医慢病调理连锁门诊、老年心脑血管慢病防治与术后重症康复医院",
+              "chainPosition": "下游中医慢病连锁与老年专科康复",
+              "chainOrder": 2,
+              "summary": "针对老年人多病共存、心脑血管亚健康、失眠疼痛及中风髋部骨折术后黄金恢复期的高复诊率中医名医馆与住院康复连锁。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "EHC",
+                  "name": "Encompass Health",
+                  "note": "运营全美超160家住院康复医院IRF，承接三分之一以上联邦老年医保Medicare脑卒中与骨折术后康复"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "02273.HK",
+                  "name": "固生堂",
+                  "note": "签约数万名三甲名老中医多点执业、线上互联网医院复诊结合智慧中药房代煎配送的中医连锁第一股"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "AMBEA.ST",
+                  "name": "Ambea AB",
+                  "note": "瑞典Vardaga老年痴呆医养院与Nytida身心障碍康复护理院覆盖瑞典挪威丹麦的北欧第一照护集团"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "600535.SH",
+                  "name": "天士力",
+                  "note": "华润入主赋能复方丹参滴丸、养血清脑颗粒与急性心梗溶栓生物药普佑克的老年心脑血管慢病龙头"
+                },
+                {
+                  "market": "CN",
+                  "ticker": "002603.SZ",
+                  "name": "以岭药业",
+                  "note": "络病理论原创通心络、参松养心与芪苈强心胶囊获循证医学顶刊验证的心脑血管慢病中药代表"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6197.T",
+                  "name": "Solasto (ソラスト)",
+                  "note": "日本医院前台医保结算外包领军者并在首都圈密集收购运营数百所老人日间康复中心Day Service"
+                }
+              ]
+            },
+            {
+              "id": "funeral-cemetery-end-of-life",
+              "l3Name": "现代人文殡葬礼仪、经营性景观陵园运营与日本“终活”遗产规划服务",
+              "chainPosition": "下游人文殡葬陵园与终活遗产服务",
+              "chainOrder": 3,
+              "summary": "土地审批彻底收紧赋予城市合法经营性墓园极强稀缺提价权，生前预售殡葬契约(Preneed)沉淀百亿级长久期资金，日本则催生庞大单身老人“终活”产业。",
+              "seedCompanies": [
+                {
+                  "market": "US",
+                  "ticker": "SCI",
+                  "name": "国际服务公司 (Service Corporation International)",
+                  "note": "整合美加近2000座Dignity Memorial殡仪馆与墓园、积淀超150亿美元生前预售信托积压订单的长牛寡头"
+                },
+                {
+                  "market": "HK",
+                  "ticker": "01448.HK",
+                  "name": "福寿园",
+                  "note": "将传统公墓升维为城市人文纪念公园并推广环保节地艺术墓、数字生命纪念与生前契约的中国殡葬一哥"
+                },
+                {
+                  "market": "EU",
+                  "ticker": "GCO.MC",
+                  "name": "Grupo Catalana Occidente (Mémora母企)",
+                  "note": "西班牙百年家庭殡葬险巨头并全资收购整合伊比利亚半岛第一大殡仪馆火化场网络Mémora"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "9628.T",
+                  "name": "灿控股 (SAN Holdings - 公益社)",
+                  "note": "旗下公益社拥有90余年国葬社葬服务声誉，顺应日本每年超150万死亡高峰扩建都市家族葬礼会馆"
+                },
+                {
+                  "market": "JP",
+                  "ticker": "6184.T",
+                  "name": "镰仓新书 (Kamakura Shinsho)",
+                  "note": "垄断日本“いい葬儀”“いいお墓”在线门户并高速拓展无子女老人身元保证、遗物整理与遗产继承终活服务"
+                },
+                {
+                  "market": "US",
+                  "ticker": "CSV",
+                  "name": "Carriage Services",
+                  "note": "专注并购美国高增长大都市郊区高口碑家族殡仪馆与纪念陵园、赋能去中心化经营的第二大上市殡葬商"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
