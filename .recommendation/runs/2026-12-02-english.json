@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "project": "english",
+  "date": "2026-12-02",
+  "operation_id": "english:2026-12-02",
+  "status": "passed_current_publication",
+  "recorded_at_utc": "2026-12-02T13:41:12Z",
+  "bundle_sha256": "e2dc04034308a547e9cedb1d4e77e2335e6fe13c0cbf1251b861e29baf0c9480",
+  "commit_sha": "37fac527261740c80dcdc9002c7b77376e65ec4f",
+  "candidate_pool_count": 34,
+  "selection": {
+    "title": "Sound intuition",
+    "source_url": "https://news.mit.edu/2026/sound-intuition-how-we-infer-objects-create-sounds-1130",
+    "source": "MIT News",
+    "component": "daily"
+  }
+}
