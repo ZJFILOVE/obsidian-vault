@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "project": "journal",
+  "date": "2026-11-30",
+  "operation_id": "journal:2026-11-30",
+  "phase": "published",
+  "status": "passed_current_publication",
+  "completed_at_utc": "2026-12-02T13:21:31Z",
+  "theme": "从头设计模块化蛋白逻辑与多步催化酶：从传感器-执行器界面、正交蛋白逻辑门到预组织丝氨酸水解酶",
+  "bundle_sha256": "94f9d4e104d6ffef64ad2482e02febeb1a8883d6870fd430fe33ff1b8f854e0f",
+  "commit_sha": "bcd02d97596ea16609bae10d1e0eb90a7e3c558a",
+  "papers": [
+    {
+      "title": "Computational design of a modular protein sense-response system",
+      "doi": "10.1126/science.aax8780"
+    },
+    {
+      "title": "De novo design of protein logic gates",
+      "doi": "10.1126/science.aay2790"
+    },
+    {
+      "title": "Computational design of serine hydrolases",
+      "doi": "10.1126/science.adu2454"
+    }
+  ]
+}
