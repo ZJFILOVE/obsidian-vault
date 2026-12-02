@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "project": "journal",
+  "date": "2026-11-29",
+  "operation_id": "journal:2026-11-29",
+  "phase": "published",
+  "status": "passed_current_publication",
+  "completed_at_utc": "2026-12-02T13:21:31Z",
+  "theme": "细菌视紫红质光驱动质子泵：从功能性水网络、纳米至毫秒三维结构电影到飞秒级激发态耦合",
+  "bundle_sha256": "0b82fb76fe2668af1f2544ad2d4343d95ea1c5304e04363109bf1a7d7e5af8fb",
+  "commit_sha": "441b7497ebeb1549f55ab5ad9da515a1e6f5673c",
+  "papers": [
+    {
+      "title": "Functional waters in intraprotein proton transfer monitored by FTIR difference spectroscopy",
+      "doi": "10.1038/nature04231"
+    },
+    {
+      "title": "A three-dimensional movie of structural changes in bacteriorhodopsin",
+      "doi": "10.1126/science.aah3497"
+    },
+    {
+      "title": "Three-dimensional view of ultrafast dynamics in photoexcited bacteriorhodopsin",
+      "doi": "10.1038/s41467-019-10758-0"
+    }
+  ]
+}
