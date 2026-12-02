@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "project": "journal",
+  "date": "2026-12-02",
+  "operation_id": "journal:2026-12-02",
+  "phase": "published",
+  "status": "passed_current_publication",
+  "completed_at_utc": "2026-12-02T13:21:32Z",
+  "theme": "基因编码神经荧光探针的演进：从 GCaMP6 单动作电位成像、GPCR 嵌合多巴胺传感器 dLight1 到 2 毫秒超快 jGCaMP8",
+  "bundle_sha256": "2887e6d16a67915c2540652c9d59fa710bdf7ace45b7752c9b87d48d1db2d336",
+  "commit_sha": "5a53e0e5f152a1eb84d394e195da446bb21fd08c",
+  "papers": [
+    {
+      "title": "Ultrasensitive fluorescent proteins for imaging neuronal activity",
+      "doi": "10.1038/nature12354"
+    },
+    {
+      "title": "Ultrafast neuronal imaging of dopamine dynamics with designed genetically encoded sensors",
+      "doi": "10.1126/science.aat4422"
+    },
+    {
+      "title": "Fast and sensitive GCaMP calcium indicators for imaging neural populations",
+      "doi": "10.1038/s41586-023-05828-9"
+    }
+  ]
+}
