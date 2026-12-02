@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "project": "news-youtube-reddit",
+  "date": "2026-11-30",
+  "operation_id": "news-youtube-reddit:2026-11-30",
+  "status": "passed_current_publication",
+  "recorded_at_utc": "2026-12-02T13:37:30Z",
+  "bundle_sha256": "888378161b8d2aedf37fc85704b43e3e64b642931b9aff2a6682fc6eb2ce3237",
+  "commit_sha": "c0e547310a65990cc619d8a83ddc40013de42883",
+  "counts": {
+    "news": 4,
+    "youtube": 5,
+    "reddit": 10,
+    "youtube_candidate_pool": 30,
+    "reddit_candidate_pool": 129
+  },
+  "verification": {
+    "news": "verified_live_http_200_articles",
+    "youtube": "youtube_oembed_and_watch_page_no_playback_test",
+    "reddit": "arctic_shift_archive_api_original_post_verification_not_performed_user_waived"
+  }
+}
