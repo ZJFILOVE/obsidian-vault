@@ -4,6 +4,7 @@ tags: [journal]
 ---
 # Journal 文献精选
 <!-- AUTO:START -->
+- [[00-inbox/Journal/2026-11-30|2026-11-30 · 从头设计模块化蛋白逻辑与多步催化酶：从传感器-执行器界面、正交蛋白逻辑门到预组织丝氨酸水解酶]] — 3 篇；精读 Lauko et al. 2025。
 - [[00-inbox/Journal/2026-11-29|2026-11-29 · 细菌视紫红质光驱动质子泵：从功能性水网络、纳米至毫秒三维结构电影到飞秒级激发态耦合]] — 3 篇；精读 Garczarek & Gerwert 2006。
 - [[00-inbox/Journal/2026-11-28|2026-11-28 · 可逆光开关荧光蛋白的顺反异构与质子转移：从早期晶体机制、飞秒激发态扭曲到微秒级完整开关轨迹]] — 3 篇；精读 Woodhouse et al. 2020。
 - [[00-inbox/Journal/2026-11-27|2026-11-27 · 全原子生物分子建模与设计：从 RoseTTAFold All-Atom、AlphaFold 3 扩散预测到 LigandMPNN 配体感知序列设计]] — 3 篇；精读 Dauparas et al. 2025。
