@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "project": "journal",
+  "date": "2026-12-01",
+  "operation_id": "journal:2026-12-01",
+  "phase": "published",
+  "status": "passed_current_publication",
+  "completed_at_utc": "2026-12-02T13:21:31Z",
+  "theme": "光合光保护的分子开关：蓝藻橙色类胡萝卜素蛋白（OCP）的光强感知、12 Å 色素迁移与藻胆体淬灭结构",
+  "bundle_sha256": "de165bb89c776d0145776b3ecb43872af34250998329831a2281cdd3d94ed437",
+  "commit_sha": "48b5f9ce85b035b1dbd2a35e8d503afaa60db99b",
+  "papers": [
+    {
+      "title": "A photoactive carotenoid protein acting as light intensity sensor",
+      "doi": "10.1073/pnas.0804636105"
+    },
+    {
+      "title": "A 12 Å carotenoid translocation in a photoswitch associated with cyanobacterial photoprotection",
+      "doi": "10.1126/science.aaa7234"
+    },
+    {
+      "title": "Structures of a phycobilisome in light-harvesting and photoprotected states",
+      "doi": "10.1038/s41586-022-05156-4"
+    }
+  ]
+}
