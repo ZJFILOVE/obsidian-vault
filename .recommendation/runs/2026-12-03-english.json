@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "project": "english",
+  "date": "2026-12-03",
+  "operation_id": "english:2026-12-03",
+  "status": "passed_current_publication",
+  "recorded_at_utc": "2026-12-06T07:37:57Z",
+  "bundle_sha256": "e09d2cb2ae0ca5aa4b1fd344e26bea900072ffcae99f1d50eda138ca8aa65e74",
+  "commit_sha": "70ffc58ff05d16a45e282dae96bc2fa0f28c500e",
+  "candidate_pool_count": 16,
+  "selection": {
+    "title": "How working toward climate goals might affect housing affordability",
+    "source_url": "https://news.mit.edu/2026/how-working-toward-climate-goals-might-affect-housing-affordability-1203",
+    "source": "MIT News",
+    "component": "daily"
+  }
+}
