@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "project": "journal",
+  "date": "2026-12-03",
+  "operation_id": "journal:2026-12-03",
+  "phase": "published",
+  "status": "passed_current_publication",
+  "completed_at_utc": "2026-12-06T07:15:21Z",
+  "theme": "基因编码膜电位荧光探针（GEVI）：从化学遗传染料耦合 Voltron、双光子超快成像 ASAP3 到正向响应 ASAP4",
+  "bundle_sha256": "d464484e0d3e97d2529e7197440fdafab593a72e8bfbba44b2ee4927f5126dd8",
+  "commit_sha": "67c1e3835b440b0eeeeb165185582c841fbb1ced",
+  "papers": [
+    {
+      "title": "Bright and photostable chemigenetic indicators for extended in vivo voltage imaging",
+      "doi": "10.1126/science.aav6416"
+    },
+    {
+      "title": "Ultrafast Two-Photon Imaging of a High-Gain Voltage Indicator in Awake Behaving Mice",
+      "doi": "10.1016/j.cell.2019.11.004"
+    },
+    {
+      "title": "A positively tuned voltage indicator for extended electrical recordings in the brain",
+      "doi": "10.1038/s41592-023-01913-z"
+    }
+  ]
+}
