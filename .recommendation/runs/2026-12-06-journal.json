@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "project": "journal",
+  "date": "2026-12-06",
+  "operation_id": "journal:2026-12-06",
+  "phase": "published",
+  "status": "passed_current_publication",
+  "completed_at_utc": "2026-12-06T07:15:21Z",
+  "theme": "合成光生物学与光学激活蛋白从头设计：从人工光化学反应中心、跨膜荧光激活蛋白到近红外 SWIR 蛋白探针",
+  "bundle_sha256": "d4d7a4d876a9e0e4034939ce28c505203ffca1a4782f00f3a68012374ea97676",
+  "commit_sha": "60c057f77c569fd1c9923ffd8b63023bffa89133",
+  "papers": [
+    {
+      "title": "De novo protein design of photochemical reaction centers",
+      "doi": "10.1038/s41467-022-32710-5"
+    },
+    {
+      "title": "De novo design of transmembrane fluorescence-activating proteins",
+      "doi": "10.1038/s41586-025-08598-8"
+    },
+    {
+      "title": "De Novo Design of Near-Infrared Fluorescence-Activating Proteins",
+      "doi": "10.1021/jacs.5c19594"
+    }
+  ]
+}
