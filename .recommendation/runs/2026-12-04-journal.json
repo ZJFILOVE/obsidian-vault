@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "project": "journal",
+  "date": "2026-12-04",
+  "operation_id": "journal:2026-12-04",
+  "phase": "published",
+  "status": "passed_current_publication",
+  "completed_at_utc": "2026-12-06T07:15:21Z",
+  "theme": "生成式从头蛋白设计：从可编程扩散模型 Chroma、一步式功能结合蛋白 BindCraft 到原子精度抗体设计 RFdiffusion",
+  "bundle_sha256": "b7c1108362e743312277eba0c9a8d99abec4d8f62916561c674c503b1279b3e6",
+  "commit_sha": "800462443962cf01f193eac479fb79d4aff66104",
+  "papers": [
+    {
+      "title": "Illuminating protein space with a programmable generative model",
+      "doi": "10.1038/s41586-023-06728-8"
+    },
+    {
+      "title": "One-shot design of functional protein binders with BindCraft",
+      "doi": "10.1038/s41586-025-09429-6"
+    },
+    {
+      "title": "Atomically accurate de novo design of antibodies with RFdiffusion",
+      "doi": "10.1038/s41586-025-09721-5"
+    }
+  ]
+}
