@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "project": "english",
+  "date": "2026-12-05",
+  "operation_id": "english:2026-12-05",
+  "status": "passed_current_publication",
+  "recorded_at_utc": "2026-12-06T07:37:57Z",
+  "bundle_sha256": "b2cf4a2f757e9e401be5cacf299b2fd3fec9409a9ba3eaee5539c7c417a0caf1",
+  "commit_sha": "1e44e8346f04ab3c2a5230a5a25aded5f899b8ab",
+  "candidate_pool_count": 10,
+  "selection": {
+    "title": "Severance",
+    "source_url": "https://tv.apple.com/us/show/severance/umc.cmc.1srk2goyh2q2zdxcx605w8vtx",
+    "source": "Apple TV+",
+    "component": "weekly-tv"
+  }
+}
