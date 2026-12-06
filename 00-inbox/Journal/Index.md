@@ -4,6 +4,7 @@ tags: [journal]
 ---
 # Journal 文献精选
 <!-- AUTO:START -->
+- [[00-inbox/Journal/2026-12-05|2026-12-05 · 分子机器与通道的冷冻电镜构象电影：从牛线粒体 ATP 合酶多态、质子驱动原核旋转催化到 AMPA 受体门控通路]] — 3 篇；精读 Newton et al. 2026。
 - [[00-inbox/Journal/2026-12-04|2026-12-04 · 生成式从头蛋白设计：从可编程扩散模型 Chroma、一步式功能结合蛋白 BindCraft 到原子精度抗体设计 RFdiffusion]] — 3 篇；精读 Bennett et al. 2026。
 - [[00-inbox/Journal/2026-12-03|2026-12-03 · 基因编码膜电位荧光探针（GEVI）：从化学遗传染料耦合 Voltron、双光子超快成像 ASAP3 到正向响应 ASAP4]] — 3 篇；精读 Evans et al. 2023。
 - [[00-inbox/Journal/2026-12-02|2026-12-02 · 基因编码神经荧光探针的演进：从 GCaMP6 单动作电位成像、GPCR 嵌合多巴胺传感器 dLight1 到 2 毫秒超快 jGCaMP8]] — 3 篇；精读 Zhang et al. 2023。
