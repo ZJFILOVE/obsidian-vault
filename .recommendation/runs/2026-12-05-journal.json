@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "project": "journal",
+  "date": "2026-12-05",
+  "operation_id": "journal:2026-12-05",
+  "phase": "published",
+  "status": "passed_current_publication",
+  "completed_at_utc": "2026-12-06T07:15:21Z",
+  "theme": "分子机器与通道的冷冻电镜构象电影：从牛线粒体 ATP 合酶多态、质子驱动原核旋转催化到 AMPA 受体门控通路",
+  "bundle_sha256": "6056de2ad32ab4b9048dec5d783c0e320c8f22b2e1821d5e45c394bb049451fd",
+  "commit_sha": "dcca23cdb76760e2018d2910071bffe9ce47386b",
+  "papers": [
+    {
+      "title": "Structure and conformational states of the bovine mitochondrial ATP synthase by cryo-EM",
+      "doi": "10.7554/elife.10180"
+    },
+    {
+      "title": "Structures of rotary ATP synthase from Thermus thermophilus during proton powered ATP synthesis",
+      "doi": "10.1126/sciadv.adx8771"
+    },
+    {
+      "title": "Pre-activation and gating pathway of AMPA receptors revealed by full and partial agonists",
+      "doi": "10.1038/s41594-026-01882-9"
+    }
+  ]
+}
