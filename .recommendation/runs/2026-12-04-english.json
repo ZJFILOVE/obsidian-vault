@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "project": "english",
+  "date": "2026-12-04",
+  "operation_id": "english:2026-12-04",
+  "status": "passed_current_publication",
+  "recorded_at_utc": "2026-12-06T07:37:57Z",
+  "bundle_sha256": "bd5a6547829d2de90395212c4c1c26389913cac36cabaebfe43d89193464fd45",
+  "commit_sha": "26e4512f3d5c8937cb9d2f6953f526448a6263ac",
+  "candidate_pool_count": 16,
+  "selection": {
+    "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
+    "source_url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
+    "source": "Quanta Magazine",
+    "component": "daily"
+  }
+}
