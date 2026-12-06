@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "project": "english",
+  "date": "2026-12-06",
+  "operation_id": "english:2026-12-06",
+  "status": "passed_current_publication",
+  "recorded_at_utc": "2026-12-06T07:37:57Z",
+  "bundle_sha256": "2e58bec4dda76220eb14ec9f113864d5a48b2f3552e16782ce94efbc2e484b86",
+  "commit_sha": "28e962b392f17e33dd59a61b496db1a182f5ffb8",
+  "candidate_pool_count": 12,
+  "selection": {
+    "title": "Programming existed before code. It will survive AI too",
+    "source_url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
+    "source": "Aeon",
+    "component": "weekly-long"
+  }
+}
