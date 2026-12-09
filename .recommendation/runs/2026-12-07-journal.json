@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "project": "journal",
+  "date": "2026-12-07",
+  "operation_id": "journal:2026-12-07",
+  "phase": "published",
+  "status": "passed_current_publication",
+  "completed_at_utc": "2026-12-09T07:14:40Z",
+  "theme": "光氧化还原与催化卡宾/自由基可控转化：从免疫细胞膜微环境 μMap、人工铈光酶到铁卡宾 α-消除",
+  "bundle_sha256": "26598dbe6a0dc383e5a9b112e9a0a76bafc417e885c65326b050a0d7d7260c9c",
+  "commit_sha": "c17655114521690dc1cf3a3412c84ed727752cef",
+  "papers": [
+    {
+      "title": "Microenvironment mapping via Dexter energy transfer on immune cells",
+      "doi": "10.1126/science.aay4106"
+    },
+    {
+      "title": "A De Novo Metalloenzyme for Cerium Photoredox Catalysis",
+      "doi": "10.1021/jacs.4c04618"
+    },
+    {
+      "title": "Unlocking carbene reactivity by metallaphotoredox α-elimination",
+      "doi": "10.1038/s41586-024-07628-1"
+    }
+  ]
+}
