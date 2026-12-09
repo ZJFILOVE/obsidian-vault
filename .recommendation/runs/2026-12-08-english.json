@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "project": "english",
+  "date": "2026-12-08",
+  "operation_id": "english:2026-12-08",
+  "status": "passed_current_publication",
+  "recorded_at_utc": "2026-12-09T07:28:10Z",
+  "bundle_sha256": "e3f2dfbd7f633a65576dad68d1c964a477df855007359724070b02c8fad7daaa",
+  "commit_sha": "73702c812f4a8afff64c469755107afc5af03ee9",
+  "candidate_pool_count": 10,
+  "selection": {
+    "title": "We need to rethink global capitalism to see Asia’s role",
+    "source_url": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
+    "source": "Aeon",
+    "component": "daily"
+  }
+}
