@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "project": "english",
+  "date": "2026-12-09",
+  "operation_id": "english:2026-12-09",
+  "status": "passed_current_publication",
+  "recorded_at_utc": "2026-12-09T07:28:10Z",
+  "bundle_sha256": "13494ac8062c241db1b7a5eb7b7f54b3e0ea7aff097defc7b4e5c76d5f727e86",
+  "commit_sha": "d9cc630fc577a6e3b885a2745b154187b64731ce",
+  "candidate_pool_count": 10,
+  "selection": {
+    "title": "Timely, far-reaching theta waves help organize cognition, study shows",
+    "source_url": "https://news.mit.edu/2026/timely-far-reaching-theta-waves-help-organize-cognition-1207",
+    "source": "MIT News",
+    "component": "daily"
+  }
+}
