@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "project": "journal",
+  "date": "2026-12-09",
+  "operation_id": "journal:2026-12-09",
+  "phase": "published",
+  "status": "passed_current_publication",
+  "completed_at_utc": "2026-12-09T07:14:40Z",
+  "theme": "核酶催化与可编程 RNA 分子机器：从序列特异性 DNA 切割 HYER、mRNA 反式拼接 StitchR 到 45 nt 自复制聚合酶核酶 QT45",
+  "bundle_sha256": "0cbee4effc564babd1c915d70b5bcff5fd61334493c4894dfcc36aaf3cfff31f",
+  "commit_sha": "f34f40fa76f011a663c34361674a0d54cd5dcf39",
+  "papers": [
+    {
+      "title": "Hydrolytic endonucleolytic ribozyme (HYER) is programmable for sequence-specific DNA cleavage",
+      "doi": "10.1126/science.adh4859"
+    },
+    {
+      "title": "Ribozyme-activated mRNA trans-ligation enables large gene delivery to treat muscular dystrophies",
+      "doi": "10.1126/science.adp8179"
+    },
+    {
+      "title": "A small polymerase ribozyme that can synthesize itself and its complementary strand",
+      "doi": "10.1126/science.adt2760"
+    }
+  ]
+}
