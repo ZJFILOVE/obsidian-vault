@@ -4,6 +4,7 @@ tags: [journal]
 ---
 # Journal 文献精选
 <!-- AUTO:START -->
+- [[00-inbox/Journal/2026-12-09|2026-12-09 · 核酶催化与可编程 RNA 分子机器：从序列特异性 DNA 切割 HYER、mRNA 反式拼接 StitchR 到 45 nt 自复制聚合酶核酶 QT45]] — 3 篇；精读 Gianni et al. 2026。
 - [[00-inbox/Journal/2026-12-08|2026-12-08 · 分子胶降解剂的理性发现与结构重编程：从 CR8 意外诱捕 Cyclin K、CELMoD 变构开关到 CRBN 靶点空间重定义]] — 3 篇；精读 Petzold et al. 2025。
 - [[00-inbox/Journal/2026-12-07|2026-12-07 · 光氧化还原与催化卡宾/自由基可控转化：从免疫细胞膜微环境 μMap、人工铈光酶到铁卡宾 α-消除]] — 3 篇；精读 Boyle et al. 2024。
 - [[00-inbox/Journal/2026-12-06|2026-12-06 · 合成光生物学与光学激活蛋白从头设计：从人工光化学反应中心、跨膜荧光激活蛋白到近红外 SWIR 蛋白探针]] — 3 篇；精读 Liu et al. 2026。
