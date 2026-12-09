@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "project": "journal",
+  "date": "2026-12-08",
+  "operation_id": "journal:2026-12-08",
+  "phase": "published",
+  "status": "passed_current_publication",
+  "completed_at_utc": "2026-12-09T07:14:40Z",
+  "theme": "分子胶降解剂的理性发现与结构重编程：从 CR8 意外诱捕 Cyclin K、CELMoD 变构开关到 CRBN 靶点空间重定义",
+  "bundle_sha256": "32a26ea08f3c91164bd459f4109d99b2dcf79246e3a432797eefe906936f2ba2",
+  "commit_sha": "d39fe6053ab1abdaab29e360f1558192c74b20f8",
+  "papers": [
+    {
+      "title": "The CDK inhibitor CR8 acts as a molecular glue degrader that depletes cyclin K",
+      "doi": "10.1038/s41586-020-2374-x"
+    },
+    {
+      "title": "Molecular glue CELMoD compounds are regulators of cereblon conformation",
+      "doi": "10.1126/science.add7574"
+    },
+    {
+      "title": "Mining the CRBN target space redefines rules for molecular glue-induced neosubstrate recognition",
+      "doi": "10.1126/science.adt6736"
+    }
+  ]
+}
