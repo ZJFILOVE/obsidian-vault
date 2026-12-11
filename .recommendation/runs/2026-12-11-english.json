@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "project": "english",
+  "date": "2026-12-11",
+  "operation_id": "english:2026-12-11",
+  "status": "passed_current_publication",
+  "recorded_at_utc": "2026-12-11T04:10:37Z",
+  "bundle_sha256": "0a1263acd47c6e8fff1258a6af91a6230d301ff22f2a42fda502c075472b7207",
+  "commit_sha": "0cf8974f158e7788f0c84aa20c4eda307e60d057",
+  "candidate_pool_count": 13,
+  "selection": {
+    "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
+    "source_url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
+    "source": "Quanta Magazine",
+    "component": "daily"
+  }
+}
