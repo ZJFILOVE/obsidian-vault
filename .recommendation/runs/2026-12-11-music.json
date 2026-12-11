@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "project": "music",
+  "date": "2026-12-11",
+  "operation_id": "music:2026-12-11",
+  "status": "passed_current_publication",
+  "recorded_at": "2026-12-11T04:39:10Z",
+  "bundle": {
+    "path": ".recommendation/transactions/music/2026-12-11.json",
+    "bundle_sha256": "65ca3df3c3f2f85f2f7a1682d8ddb5bddaa5e6ed8c697ad26e4a4274d012f523",
+    "plan_sha256": "f723a8e819dabadea3e8fb12e31226e911dc96795f6a8dde6d47876f2d974c81"
+  },
+  "commits": {
+    "music_daily": "c291a69b5d6c7eaf8c77608bfa72501f4335dc97",
+    "obsidian_vault": "f9c0a8c8e9ff4d17a222107fb19d8f49286354f9"
+  },
+  "track_ids": [
+    "297994309",
+    "536115195",
+    "834248226",
+    "1440813515",
+    "730971581"
+  ],
+  "candidate_pool_count": 42,
+  "verification": "apple_music_live_catalog_cn",
+  "composition": {
+    "pop_count": 4,
+    "wildcard_count": 1,
+    "wildcard_track_id": "730971581"
+  },
+  "artist_cooldown_override": {
+    "reason": "user_requested_artist_cooldown_override",
+    "artist": "孙燕姿",
+    "track_id": "297994309",
+    "canonical_id": "孙燕姿::绿光",
+    "note": "Explicitly requested by user (one distinct Sun Yanzi track on 2026-12-10 and one on 2026-12-11); never repeats previously recommended Sun Yanzi tracks (我怀念的, 克卜勒, 遇见). All other artists strictly satisfy the 7-day cooldown and do not repeat any 2026-12-10 artist."
+  },
+  "checks": {
+    "storefront": "cn",
+    "direct_url_http_200": "5/5",
+    "is_streamable_cn": "5/5",
+    "cross_repository_mirror": "passed_byte_exact",
+    "validate_py": "passed",
+    "validate_daily_recommendations": "passed"
+  }
+}
