@@ -4,6 +4,7 @@ tags: [journal]
 ---
 # Journal 文献精选
 <!-- AUTO:START -->
+- [[00-inbox/Journal/2026-12-10|2026-12-10 · 桥接 RNA 引导的可编程 DNA 重组机器：从 IS110 双环识别机制、复合丝氨酸活性位点冷冻电镜到 ISCro4 人类基因组兆碱基级重排]] — 3 篇；精读 Perry et al. 2026。
 - [[00-inbox/Journal/2026-12-09|2026-12-09 · 核酶催化与可编程 RNA 分子机器：从序列特异性 DNA 切割 HYER、mRNA 反式拼接 StitchR 到 45 nt 自复制聚合酶核酶 QT45]] — 3 篇；精读 Gianni et al. 2026。
 - [[00-inbox/Journal/2026-12-08|2026-12-08 · 分子胶降解剂的理性发现与结构重编程：从 CR8 意外诱捕 Cyclin K、CELMoD 变构开关到 CRBN 靶点空间重定义]] — 3 篇；精读 Petzold et al. 2025。
 - [[00-inbox/Journal/2026-12-07|2026-12-07 · 光氧化还原与催化卡宾/自由基可控转化：从免疫细胞膜微环境 μMap、人工铈光酶到铁卡宾 α-消除]] — 3 篇；精读 Boyle et al. 2024。
