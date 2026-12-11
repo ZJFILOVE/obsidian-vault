@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "project": "journal",
+  "date": "2026-12-10",
+  "operation_id": "journal:2026-12-10",
+  "phase": "published",
+  "status": "passed_current_publication",
+  "completed_at_utc": "2026-12-11T04:04:06Z",
+  "theme": "桥接 RNA 引导的可编程 DNA 重组机器：从 IS110 双环识别机制、复合丝氨酸活性位点冷冻电镜到 ISCro4 人类基因组兆碱基级重排",
+  "bundle_sha256": "740a1abc00582534e9a44812cb4bf22e9dc960c22b18605a40f3cae4146ab27c",
+  "commit_sha": "1508f4e7b86821b4e71c979ddd064cb1ee4ccdd4",
+  "papers": [
+    {
+      "title": "Bridge RNAs direct programmable recombination of target and donor DNA",
+      "doi": "10.1038/s41586-024-07552-4"
+    },
+    {
+      "title": "Structural mechanism of bridge RNA-guided recombination",
+      "doi": "10.1038/s41586-024-07570-2"
+    },
+    {
+      "title": "Megabase-scale human genome rearrangement with programmable bridge recombinases",
+      "doi": "10.1126/science.adz0276"
+    }
+  ]
+}
