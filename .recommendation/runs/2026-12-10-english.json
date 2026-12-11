@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "project": "english",
+  "date": "2026-12-10",
+  "operation_id": "english:2026-12-10",
+  "status": "passed_current_publication",
+  "recorded_at_utc": "2026-12-11T04:06:25Z",
+  "bundle_sha256": "79208eae3d29647c64ae8540db76fe2e2446159a15d7643d721fa357f22b777f",
+  "commit_sha": "b9f7072aca4f6f8a28d892fb88c0c9d794c282f6",
+  "candidate_pool_count": 10,
+  "selection": {
+    "title": "Why Robots Can Do a Backflip but Can’t Change a Diaper",
+    "source_url": "https://nautil.us/why-robots-can-do-a-backflip-but-cant-change-a-diaper-1287499/",
+    "source": "Nautilus",
+    "component": "daily"
+  }
+}
