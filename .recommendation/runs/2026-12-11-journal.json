@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "project": "journal",
+  "date": "2026-12-11",
+  "operation_id": "journal:2026-12-11",
+  "phase": "published",
+  "status": "passed_current_publication",
+  "completed_at_utc": "2026-12-11T04:08:27Z",
+  "theme": "直抵埃米（Ångström）极限的光学荧光显微术：从极简光子通量定位 MINFLUX、序列条形码成像 RESI 到单蛋白分子内埃米级直接测距",
+  "bundle_sha256": "36e56508aec82883980ea80d8532995165af0303a16d2a58d37cd369a3f33547",
+  "commit_sha": "043a7483f27f9f489c1e977498c24dbcc8c0ba43",
+  "papers": [
+    {
+      "title": "Nanometer resolution imaging and tracking of fluorescent molecules with minimal photon fluxes",
+      "doi": "10.1126/science.aak9913"
+    },
+    {
+      "title": "Ångström-resolution fluorescence microscopy",
+      "doi": "10.1038/s41586-023-05925-9"
+    },
+    {
+      "title": "Direct optical measurement of intramolecular distances with angstrom precision",
+      "doi": "10.1126/science.adj7368"
+    }
+  ]
+}
