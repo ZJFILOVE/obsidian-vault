@@ -4,6 +4,7 @@ tags: [journal]
 ---
 # Journal 文献精选
 <!-- AUTO:START -->
+- [[00-inbox/Journal/2026-12-20|2026-12-20 · DNA 折纸与可编程分子机器人：从二维像素图案、三维蜂窝骨架自组装到无外源供能的货物分拣 DNA 机器人]] — 3 篇；精读 Anupama J Thubagere et al. 2017。
 - [[00-inbox/Journal/2026-12-19|2026-12-19 · 核苷修饰与治疗性 mRNA 化学：从逃逸 TLR 先天免疫、假尿苷提升翻译产能到 N1-甲基假尿苷诱导 +1 核糖体移码]] — 3 篇；精读 Thomas E Mulroney et al. 2024。
 - [[00-inbox/Journal/2026-12-18|2026-12-18 · 活细胞超分辨有机荧光染料化学：从近红外硅罗丹明 SiR、氮杂环丁烷 Janelia Fluor 到 3-取代精准微调]] — 3 篇；精读 Jonathan B Grimm et al. 2017。
 - [[00-inbox/Journal/2026-12-17|2026-12-17 · 跨膜蛋白与人工纳米孔的从头设计：从多跨膜螺旋束、高选择性 12/16 螺旋孔道到可逆折叠跨膜 β-桶]] — 3 篇；精读 Anastassia A Vorobieva et al. 2021。
