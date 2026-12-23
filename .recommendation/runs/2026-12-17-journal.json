@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "project": "journal",
+  "date": "2026-12-17",
+  "operation_id": "journal:2026-12-17",
+  "status": "passed_current_publication",
+  "recorded_at": "2026-12-23T03:20:38Z",
+  "backfill_note": "User-requested backfill of missed daily publications (2026-12-12..2026-12-23).",
+  "bundle": {
+    "path": ".recommendation/transactions/journal/2026-12-17.json",
+    "plan_sha256": "a96251413d7e24957679f41e57cf127030f9c7d89c6d864c95ddcf7b214b0221",
+    "bundle_sha256": "e3dfa2510b0482b7d1a0873b54e8c6318266583ae4fe635ca08939e1334ee44c",
+    "prepare_commit": "f36d793583a246e9bd9963494bed3a5a06570dbe",
+    "publish_commit": "32122effcad3bb0b8c2a832c38b2a7f33b03b211"
+  },
+  "theme": "跨膜蛋白与人工纳米孔的从头设计：从多跨膜螺旋束、高选择性 12/16 螺旋孔道到可逆折叠跨膜 β-桶",
+  "paper_count": 3,
+  "verification": "PubMed E-utilities + OpenAlex API live verified; Crossref returned HTTP 429 during backfill."
+}
