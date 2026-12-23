@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "project": "music",
+  "date": "2026-12-12",
+  "operation_id": "music:2026-12-12",
+  "status": "passed_current_publication",
+  "recorded_at": "2026-12-23T03:22:10Z",
+  "backfill_note": "User-requested backfill (2026-12-12..2026-12-23) with all 6 Faye Wong 是名王菲 - EP vocal tracks and Western pop.",
+  "bundle": {
+    "path": ".recommendation/transactions/music/2026-12-12.json",
+    "plan_sha256": "9444d864b9cd707efc7d02dd6d3af901480ffdf71b63d7eaf220fe120f85e4f9",
+    "bundle_sha256": "044bcf316a0782d86c2f24349d4a784969a27bc3d4256423a5189d0ba921632f",
+    "prepare_commit": "dd8d6931b69a58ce31e7ef0a0645ea65fb22f2f5",
+    "stage1_commit": "a8249d763c189c234187f39480d86f88875ada98",
+    "stage2_commit": "bb69cfca7d9ebb180ff56524e3b12a2821aed65d"
+  },
+  "checks": {
+    "mirror_check": "exact_bytes_matched_across_repos",
+    "storefront": "cn",
+    "track_count": 5
+  },
+  "verification": "全部 5 首曲目均已通过 itunes.apple.com/lookup?id=<ID>&country=cn 实时核验（resultCount == 1，艺人/曲名/专辑精确匹配），与历史排除列表无重叠且符合 7 天艺人冷却规则。"
+}
