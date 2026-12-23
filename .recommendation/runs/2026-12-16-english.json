@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "project": "english",
+  "date": "2026-12-16",
+  "operation_id": "english:2026-12-16",
+  "status": "passed_current_publication",
+  "recorded_at": "2026-12-23T03:20:38Z",
+  "backfill_note": "User-requested backfill of missed daily publications (2026-12-12..2026-12-23).",
+  "bundle": {
+    "path": ".recommendation/transactions/english/2026-12-16.json",
+    "plan_sha256": "28c5ccf74a60f2aac1012d31712371fc8d3bc8b21048c685ea0b186e2415b2b9",
+    "bundle_sha256": "ff163a8ce068a318d63d90c433ac97f5d22e91612b07db0b9a60396b4e43824b",
+    "prepare_commit": "ed5d52a28f87011421a227504203aacb7614d1ea",
+    "publish_commit": "4f44682b488ebc0ddf8656f41da86ba9ef3d1b43"
+  },
+  "source_url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+  "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
+  "source": "Quanta Magazine",
+  "component": "daily",
+  "verification": "Live HTTP 200 verified on 2026-12-23."
+}
