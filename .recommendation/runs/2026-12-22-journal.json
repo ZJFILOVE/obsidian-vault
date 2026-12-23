@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "project": "journal",
+  "date": "2026-12-22",
+  "operation_id": "journal:2026-12-22",
+  "status": "passed_current_publication",
+  "recorded_at": "2026-12-23T03:20:38Z",
+  "backfill_note": "User-requested backfill of missed daily publications (2026-12-12..2026-12-23).",
+  "bundle": {
+    "path": ".recommendation/transactions/journal/2026-12-22.json",
+    "plan_sha256": "374cd3450b46b60345e0ea86d972b9f70cbf434b36687e2a49fc7c93a9121f17",
+    "bundle_sha256": "9fbe34573198434571410057e27b44da0f50c7b7cb6d81fbc8d93b4a3e90019f",
+    "prepare_commit": "8c7dfbcac5269290ca25b5746270837a4d9f32ef",
+    "publish_commit": "2589d38b6ce64220918ba81106e73fa102549eba"
+  },
+  "theme": "无膜细胞器与液-液相分离（LLPS）：从生殖系 P 颗粒液滴相变、多价信号蛋白组装到朊病毒样蛋白分子语法",
+  "paper_count": 3,
+  "verification": "PubMed E-utilities + OpenAlex API live verified; Crossref returned HTTP 429 during backfill."
+}
