@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "project": "english",
+  "date": "2026-12-17",
+  "operation_id": "english:2026-12-17",
+  "status": "passed_current_publication",
+  "recorded_at": "2026-12-23T03:20:38Z",
+  "backfill_note": "User-requested backfill of missed daily publications (2026-12-12..2026-12-23).",
+  "bundle": {
+    "path": ".recommendation/transactions/english/2026-12-17.json",
+    "plan_sha256": "d2fa15846416bdc563686d26c0ed1b9365fcb51d2ea9e0ce328df247879fa8ce",
+    "bundle_sha256": "d66d56eed5ea000e38b568d337b6d0216c2577ce9cb4ad2671d3b01be905cbc8",
+    "prepare_commit": "7d00406d7b52fa0ab2df8a42a793830cb2fc292a",
+    "publish_commit": "3c610db5d135c0e0c685c3d5c2fff93f1c177303"
+  },
+  "source_url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+  "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+  "source": "Ars Technica",
+  "component": "daily",
+  "verification": "Live HTTP 200 verified on 2026-12-23."
+}
