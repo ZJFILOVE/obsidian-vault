@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "project": "journal",
+  "date": "2026-12-18",
+  "operation_id": "journal:2026-12-18",
+  "status": "passed_current_publication",
+  "recorded_at": "2026-12-23T03:20:38Z",
+  "backfill_note": "User-requested backfill of missed daily publications (2026-12-12..2026-12-23).",
+  "bundle": {
+    "path": ".recommendation/transactions/journal/2026-12-18.json",
+    "plan_sha256": "6fa8a74fc5e745cc78fddc31f231977efee4294d554d29a1a2e266c13f15f0fb",
+    "bundle_sha256": "0555893b5a9a26f8f76697945e97f1e312375af38fb38f9c842aeaa8d1f1e32e",
+    "prepare_commit": "97e199c487a60cc4d3d9544cad71b91101125e2f",
+    "publish_commit": "a172947e2831016c472ea9fd0127965e264d3a28"
+  },
+  "theme": "活细胞超分辨有机荧光染料化学：从近红外硅罗丹明 SiR、氮杂环丁烷 Janelia Fluor 到 3-取代精准微调",
+  "paper_count": 3,
+  "verification": "PubMed E-utilities + OpenAlex API live verified; Crossref returned HTTP 429 during backfill."
+}
