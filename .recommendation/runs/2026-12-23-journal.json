@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "project": "journal",
+  "date": "2026-12-23",
+  "operation_id": "journal:2026-12-23",
+  "status": "passed_current_publication",
+  "recorded_at": "2026-12-23T03:20:38Z",
+  "backfill_note": "User-requested backfill of missed daily publications (2026-12-12..2026-12-23).",
+  "bundle": {
+    "path": ".recommendation/transactions/journal/2026-12-23.json",
+    "plan_sha256": "f2948fdfe5cc6ea899487a1072a8d27a76d9526fdb7e78a4aa3d43eade10e0f4",
+    "bundle_sha256": "d5673621d877be0a6296c66a29774dd45812ddd4c2eedffe05c0532bf04a5323",
+    "prepare_commit": "21d5348dbc7b33d5bb8d221d11dc4dd81b016460",
+    "publish_commit": "7011294a2721d647ba85bd77a796bc360daa46cf"
+  },
+  "theme": "正交遗传密码扩展与全基因组重编码：从大肠杆菌首例非天然氨基酸、真核酵母密码子扩展到 61 密码子合成大肠杆菌 Syn61",
+  "paper_count": 3,
+  "verification": "PubMed E-utilities + OpenAlex API live verified; Crossref returned HTTP 429 during backfill."
+}
