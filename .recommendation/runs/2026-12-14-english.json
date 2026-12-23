@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "project": "english",
+  "date": "2026-12-14",
+  "operation_id": "english:2026-12-14",
+  "status": "passed_current_publication",
+  "recorded_at": "2026-12-23T03:20:38Z",
+  "backfill_note": "User-requested backfill of missed daily publications (2026-12-12..2026-12-23).",
+  "bundle": {
+    "path": ".recommendation/transactions/english/2026-12-14.json",
+    "plan_sha256": "c4a55636df573b4ee5ff89b6e787242ec717bba9554ad7ec07e4fd852ff90348",
+    "bundle_sha256": "f2b9a2dfa7b00863e401923229d3d4d9599e3e4bdbc045300ef423eb9d4a7642",
+    "prepare_commit": "352da25ca07dccba9390a1334726d197be6ead29",
+    "publish_commit": "8eb833fe9e52a3f5f6cc2c4f4bdabe6313eace74"
+  },
+  "source_url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+  "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
+  "source": "Quanta Magazine",
+  "component": "daily",
+  "verification": "Live HTTP 200 verified on 2026-12-23."
+}
