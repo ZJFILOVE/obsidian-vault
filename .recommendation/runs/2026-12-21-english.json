@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "project": "english",
+  "date": "2026-12-21",
+  "operation_id": "english:2026-12-21",
+  "status": "passed_current_publication",
+  "recorded_at": "2026-12-23T03:20:38Z",
+  "backfill_note": "User-requested backfill of missed daily publications (2026-12-12..2026-12-23).",
+  "bundle": {
+    "path": ".recommendation/transactions/english/2026-12-21.json",
+    "plan_sha256": "a3997f25ccb16cf142b66b2d2d5a68151e75f7ce0f42277083971645fda4e73d",
+    "bundle_sha256": "50ba9c04a9665e50f5f52b7802122aae9c08304d2ed13220b7b6289b617a09e6",
+    "prepare_commit": "faaf2b33dbb122bff711499d71c4e28d8a79fb21",
+    "publish_commit": "f495664ea85b07405c09adf0fa4babad6d22b8a3"
+  },
+  "source_url": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221",
+  "title": "Study opens a route toward more sustainable ammonia production",
+  "source": "MIT News",
+  "component": "daily",
+  "verification": "Live HTTP 200 verified on 2026-12-23."
+}
