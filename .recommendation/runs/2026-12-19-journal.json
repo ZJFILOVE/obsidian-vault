@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "project": "journal",
+  "date": "2026-12-19",
+  "operation_id": "journal:2026-12-19",
+  "status": "passed_current_publication",
+  "recorded_at": "2026-12-23T03:20:38Z",
+  "backfill_note": "User-requested backfill of missed daily publications (2026-12-12..2026-12-23).",
+  "bundle": {
+    "path": ".recommendation/transactions/journal/2026-12-19.json",
+    "plan_sha256": "bb7bec89d7ee6d8ad4c9b889cb6129f418c25b1ad55d279d06ba58ba662f71ea",
+    "bundle_sha256": "458fa6e1e5c6c42caf97f945a8b15c695556d36dd5c1686c7bfed7ff9640b244",
+    "prepare_commit": "737edc282783c930e111dffae1683d81242dc193",
+    "publish_commit": "33803a8241f2059c825151e4e7326069d54a4e8d"
+  },
+  "theme": "核苷修饰与治疗性 mRNA 化学：从逃逸 TLR 先天免疫、假尿苷提升翻译产能到 N1-甲基假尿苷诱导 +1 核糖体移码",
+  "paper_count": 3,
+  "verification": "PubMed E-utilities + OpenAlex API live verified; Crossref returned HTTP 429 during backfill."
+}
