@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "project": "english",
+  "date": "2026-12-12",
+  "operation_id": "english:2026-12-12",
+  "status": "passed_current_publication",
+  "recorded_at": "2026-12-23T03:20:38Z",
+  "backfill_note": "User-requested backfill of missed daily publications (2026-12-12..2026-12-23).",
+  "bundle": {
+    "path": ".recommendation/transactions/english/2026-12-12.json",
+    "plan_sha256": "20e6431d41c88c5b4ccf4840a470c420839463df62878fe0287e2829f7a1668d",
+    "bundle_sha256": "3eea5d4dfabf1f735daf8989a8a05929672779ba048cbea8e8060bf2813c28c0",
+    "prepare_commit": "5f503d975100a47a148822bb5d44266f0bdc0f7a",
+    "publish_commit": "ca7e551e8764307b384df4fe4a39860f0adfe819"
+  },
+  "source_url": "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
+  "title": "What the science and fiction of Neanderthals says about us",
+  "source": "Aeon",
+  "component": "weekly",
+  "verification": "Live HTTP 200 verified on 2026-12-23."
+}
