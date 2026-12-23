@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "project": "english",
+  "date": "2026-12-15",
+  "operation_id": "english:2026-12-15",
+  "status": "passed_current_publication",
+  "recorded_at": "2026-12-23T03:20:38Z",
+  "backfill_note": "User-requested backfill of missed daily publications (2026-12-12..2026-12-23).",
+  "bundle": {
+    "path": ".recommendation/transactions/english/2026-12-15.json",
+    "plan_sha256": "feb48b560e3de66c0388c1242e652d18d6df3d4bbc6306ba03913b76a603093b",
+    "bundle_sha256": "aa11e5c7bec91890bb550ecb5a2a7d1fb03ee806e4f8e33aaa5b5272cc103eae",
+    "prepare_commit": "a08c1f95ad3f23ba94cd6f84a44bcf6271756ced",
+    "publish_commit": "d1d3c040cd4f5722274d97365f806ba1789c6e89"
+  },
+  "source_url": "https://nautil.us/unlocking-the-secrets-of-the-smallest-grains-of-sand-1287824/",
+  "title": "Unlocking the Secrets of the Smallest Grains of Sand",
+  "source": "Nautilus",
+  "component": "daily",
+  "verification": "Live HTTP 200 verified on 2026-12-23."
+}
