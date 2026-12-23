@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "project": "journal",
+  "date": "2026-12-21",
+  "operation_id": "journal:2026-12-21",
+  "status": "passed_current_publication",
+  "recorded_at": "2026-12-23T03:20:38Z",
+  "backfill_note": "User-requested backfill of missed daily publications (2026-12-12..2026-12-23).",
+  "bundle": {
+    "path": ".recommendation/transactions/journal/2026-12-21.json",
+    "plan_sha256": "94edc276212d80f85cbeb585005c942318a56b415aa8dec06c643b2c289a52ce",
+    "bundle_sha256": "d547ec68035889b80fa5725638b3d2c5d8bc2f650904f0e9d8b7b8455bb13f69",
+    "prepare_commit": "b89e74c30735dde0bac1e06ad7ac54997fbbf031",
+    "publish_commit": "dcffc9c9bc0d4bd58a136bc8854b087f4577426a"
+  },
+  "theme": "呼吸链复合物 I 的能量偶联机制：从首张完整晶体结构、2.3 Å 哺乳动物周转态电影到水分子质子通道解析",
+  "paper_count": 3,
+  "verification": "PubMed E-utilities + OpenAlex API live verified; Crossref returned HTTP 429 during backfill."
+}
