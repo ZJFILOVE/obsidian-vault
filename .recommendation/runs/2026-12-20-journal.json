@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "project": "journal",
+  "date": "2026-12-20",
+  "operation_id": "journal:2026-12-20",
+  "status": "passed_current_publication",
+  "recorded_at": "2026-12-23T03:20:38Z",
+  "backfill_note": "User-requested backfill of missed daily publications (2026-12-12..2026-12-23).",
+  "bundle": {
+    "path": ".recommendation/transactions/journal/2026-12-20.json",
+    "plan_sha256": "7b54143de397617837de62f13601d578c7124f7b0d887736bab9411f015e26ed",
+    "bundle_sha256": "a71b47efd1da8f55fa36f8a8f49b98552c9a5c0bb223839009393bbd19e36479",
+    "prepare_commit": "831f461a71f10751d1b26fe7cd7fa72dcf0963d7",
+    "publish_commit": "363cd79869dadfb6ce5b38519cd3ded85e75d36a"
+  },
+  "theme": "DNA 折纸与可编程分子机器人：从二维像素图案、三维蜂窝骨架自组装到无外源供能的货物分拣 DNA 机器人",
+  "paper_count": 3,
+  "verification": "PubMed E-utilities + OpenAlex API live verified; Crossref returned HTTP 429 during backfill."
+}
