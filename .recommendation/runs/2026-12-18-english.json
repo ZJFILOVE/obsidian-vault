@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "project": "english",
+  "date": "2026-12-18",
+  "operation_id": "english:2026-12-18",
+  "status": "passed_current_publication",
+  "recorded_at": "2026-12-23T03:20:38Z",
+  "backfill_note": "User-requested backfill of missed daily publications (2026-12-12..2026-12-23).",
+  "bundle": {
+    "path": ".recommendation/transactions/english/2026-12-18.json",
+    "plan_sha256": "43fdc946735efd0c197ff296953f3caeaa96e89e6c40db3a588ab597ff0b75f0",
+    "bundle_sha256": "d90beef25e1b7e239c69d849af4991be0431b714304519bf80dbffda0ce70c1a",
+    "prepare_commit": "69610428b98f63efb4cb96bd90366e106e0585b7",
+    "publish_commit": "dc85867824b46c3f01fa50864a3179b9ff7c4d95"
+  },
+  "source_url": "https://www.smithsonianmag.com/science-nature/the-massive-sandworms-from-dune-arent-real-but-heres-how-some-of-earths-actual-animals-became-giants-180990072/",
+  "title": "The Massive Sandworms From 'Dune' Aren't Real. But Here's How Some of Earth's Actual Animals Became Giants",
+  "source": "Smithsonian Magazine",
+  "component": "daily",
+  "verification": "Live HTTP 200 verified on 2026-12-23."
+}
