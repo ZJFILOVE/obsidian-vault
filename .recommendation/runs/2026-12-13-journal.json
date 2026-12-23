@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "project": "journal",
+  "date": "2026-12-13",
+  "operation_id": "journal:2026-12-13",
+  "status": "passed_current_publication",
+  "recorded_at": "2026-12-23T03:20:17Z",
+  "backfill_note": "User-requested backfill of missed daily publications (2026-12-12..2026-12-23).",
+  "bundle": {
+    "path": ".recommendation/transactions/journal/2026-12-13.json",
+    "plan_sha256": "d4340c1cfca8cf5f4776a9095b073a796f7764e03d5ffde9d5aa4b23eaa5ef2b",
+    "bundle_sha256": "b54db38edde81cb1f98a598f30ef0166f5e9e0e9f993ff8016575d5b851b6341",
+    "prepare_commit": "ac5bc778b2a285e99c7c208d9559935d8c1a2f95",
+    "publish_commit": "589f488fac940fb9dbf50f40dd8d15bbc0e28e0b"
+  },
+  "theme": "单分子定位与单分子 FRET（smFRET）：从肌球蛋白 V 1.5 nm 手递手步进、20 实验室盲测基准到 β2AR–Gs 别构门控",
+  "paper_count": 3,
+  "verification": "PubMed E-utilities + OpenAlex API live verified; Crossref returned HTTP 429 during backfill."
+}
