@@ -4,6 +4,7 @@ tags: [journal]
 ---
 # Journal 文献精选
 <!-- AUTO:START -->
+- [[00-inbox/Journal/2026-12-17|2026-12-17 · 跨膜蛋白与人工纳米孔的从头设计：从多跨膜螺旋束、高选择性 12/16 螺旋孔道到可逆折叠跨膜 β-桶]] — 3 篇；精读 Anastassia A Vorobieva et al. 2021。
 - [[00-inbox/Journal/2026-12-16|2026-12-16 · NMR 弛豫色散与蛋白质“不可见”激发态：从 CypA 内在集体运动、AdK 反应路径采样到 T4 溶菌酶瞬态结构求解]] — 3 篇；精读 Guillaume Bouvignies et al. 2011。
 - [[00-inbox/Journal/2026-12-15|2026-12-15 · 手性不对称光催化与激发态控制：从路易斯酸红移 ［2+2］、双催化可见光环加成到光驱动催化去外消旋化]] — 3 篇；精读 Alena Hölzl-Hobmeier et al. 2018。
 - [[00-inbox/Journal/2026-12-14|2026-12-14 · 无双链断裂精确基因编辑：从胞嘧啶碱基编辑器 CBE、腺嘌呤碱基编辑器 ABE 到“搜索-替换”先导编辑]] — 3 篇；精读 Andrew V Anzalone et al. 2019。
