@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "project": "journal",
+  "date": "2026-12-15",
+  "operation_id": "journal:2026-12-15",
+  "status": "passed_current_publication",
+  "recorded_at": "2026-12-23T03:20:38Z",
+  "backfill_note": "User-requested backfill of missed daily publications (2026-12-12..2026-12-23).",
+  "bundle": {
+    "path": ".recommendation/transactions/journal/2026-12-15.json",
+    "plan_sha256": "d46354658e1c947c22f16ff74685b1204558e82e58f26faab8124b41ddff3eae",
+    "bundle_sha256": "c11956e4e4a2dd10652fc2b7a82f2c5e7b8b83b036a8bceb4ccec889200bc65c",
+    "prepare_commit": "9043be1d5340e9151c3b934508f81d9094e31e8c",
+    "publish_commit": "38f02518f9d747d7297e63d5782f5edce62fbac5"
+  },
+  "theme": "手性不对称光催化与激发态控制：从路易斯酸红移 [2+2]、双催化可见光环加成到光驱动催化去外消旋化",
+  "paper_count": 3,
+  "verification": "PubMed E-utilities + OpenAlex API live verified; Crossref returned HTTP 429 during backfill."
+}
