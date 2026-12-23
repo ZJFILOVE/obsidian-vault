@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "project": "journal",
+  "date": "2026-12-16",
+  "operation_id": "journal:2026-12-16",
+  "status": "passed_current_publication",
+  "recorded_at": "2026-12-23T03:20:38Z",
+  "backfill_note": "User-requested backfill of missed daily publications (2026-12-12..2026-12-23).",
+  "bundle": {
+    "path": ".recommendation/transactions/journal/2026-12-16.json",
+    "plan_sha256": "0bfc0a9cd947f2a97ad8e2a3f8c19a5a7132e581e3f65d265ed096acd8b3a335",
+    "bundle_sha256": "3bc9121afa7e867b1fb80e148511f7c6d74e112b27dbcea8dd1da25b198808e2",
+    "prepare_commit": "7971ef331ee15a9bef3c9942c83455491f9bf94c",
+    "publish_commit": "3667b0fe0ddc7d974e574d8bfa6e8b79099a22e2"
+  },
+  "theme": "NMR 弛豫色散与蛋白质“不可见”激发态：从 CypA 内在集体运动、AdK 反应路径采样到 T4 溶菌酶瞬态结构求解",
+  "paper_count": 3,
+  "verification": "PubMed E-utilities + OpenAlex API live verified; Crossref returned HTTP 429 during backfill."
+}
