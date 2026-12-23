@@ -4,6 +4,7 @@ tags: [journal]
 ---
 # Journal 文献精选
 <!-- AUTO:START -->
+- [[00-inbox/Journal/2026-12-12|2026-12-12 · 冷冻电子断层扫描（Cryo-ET）与原位结构生物学：从核孔扩张收缩、细菌细胞原子级翻译到 AI 赋能 70 MDa 人源 NPC 建模]] — 3 篇；精读 Shyamal Mosalaganti et al. 2022。
 - [[00-inbox/Journal/2026-12-11|2026-12-11 · 直抵埃米（Ångström）极限的光学荧光显微术：从极简光子通量定位 MINFLUX、序列条形码成像 RESI 到单蛋白分子内埃米级直接测距]] — 3 篇；精读 Sahl et al. 2024。
 - [[00-inbox/Journal/2026-12-10|2026-12-10 · 桥接 RNA 引导的可编程 DNA 重组机器：从 IS110 双环识别机制、复合丝氨酸活性位点冷冻电镜到 ISCro4 人类基因组兆碱基级重排]] — 3 篇；精读 Perry et al. 2026。
 - [[00-inbox/Journal/2026-12-09|2026-12-09 · 核酶催化与可编程 RNA 分子机器：从序列特异性 DNA 切割 HYER、mRNA 反式拼接 StitchR 到 45 nt 自复制聚合酶核酶 QT45]] — 3 篇；精读 Gianni et al. 2026。
