@@ -4,6 +4,7 @@ tags: [journal]
 ---
 # Journal 文献精选
 <!-- AUTO:START -->
+- [[00-inbox/Journal/2026-12-14|2026-12-14 · 无双链断裂精确基因编辑：从胞嘧啶碱基编辑器 CBE、腺嘌呤碱基编辑器 ABE 到“搜索-替换”先导编辑]] — 3 篇；精读 Andrew V Anzalone et al. 2019。
 - [[00-inbox/Journal/2026-12-13|2026-12-13 · 单分子定位与单分子 FRET（smFRET）：从肌球蛋白 V 1.5 nm 手递手步进、20 实验室盲测基准到 β2AR–Gs 别构门控]] — 3 篇；精读 G Glenn Gregorio et al. 2017。
 - [[00-inbox/Journal/2026-12-12|2026-12-12 · 冷冻电子断层扫描（Cryo-ET）与原位结构生物学：从核孔扩张收缩、细菌细胞原子级翻译到 AI 赋能 70 MDa 人源 NPC 建模]] — 3 篇；精读 Shyamal Mosalaganti et al. 2022。
 - [[00-inbox/Journal/2026-12-11|2026-12-11 · 直抵埃米（Ångström）极限的光学荧光显微术：从极简光子通量定位 MINFLUX、序列条形码成像 RESI 到单蛋白分子内埃米级直接测距]] — 3 篇；精读 Sahl et al. 2024。
