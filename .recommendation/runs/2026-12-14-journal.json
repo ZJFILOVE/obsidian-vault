@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "project": "journal",
+  "date": "2026-12-14",
+  "operation_id": "journal:2026-12-14",
+  "status": "passed_current_publication",
+  "recorded_at": "2026-12-23T03:20:17Z",
+  "backfill_note": "User-requested backfill of missed daily publications (2026-12-12..2026-12-23).",
+  "bundle": {
+    "path": ".recommendation/transactions/journal/2026-12-14.json",
+    "plan_sha256": "93a609cb3a886c983af9dd1ea9676e7cb0798bb02a800bbd957f2bfeac968eca",
+    "bundle_sha256": "42439067c04c5cd61ef83d1061a4294b6f5d6124ceee76a55fbb38d3e3d3b8b7",
+    "prepare_commit": "673187e5b7577b54f44c751320cea819c03b236f",
+    "publish_commit": "955689731e88ae1ebb1e2f9eef42735efbc0ca47"
+  },
+  "theme": "无双链断裂精确基因编辑：从胞嘧啶碱基编辑器 CBE、腺嘌呤碱基编辑器 ABE 到“搜索-替换”先导编辑",
+  "paper_count": 3,
+  "verification": "PubMed E-utilities + OpenAlex API live verified; Crossref returned HTTP 429 during backfill."
+}
