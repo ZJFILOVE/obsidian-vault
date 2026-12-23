@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "project": "english",
+  "date": "2026-12-23",
+  "operation_id": "english:2026-12-23",
+  "status": "passed_current_publication",
+  "recorded_at": "2026-12-23T03:20:38Z",
+  "backfill_note": "User-requested backfill of missed daily publications (2026-12-12..2026-12-23).",
+  "bundle": {
+    "path": ".recommendation/transactions/english/2026-12-23.json",
+    "plan_sha256": "929003a22121a302aeb76593de2c0351dadd083a269bd40fc156165bca6da89e",
+    "bundle_sha256": "d5aa816ef777a172b0e88ed92757860b719856baefcfe044006538f90edf2203",
+    "prepare_commit": "5177a5e34a66cd342361cdd29df67ad127998898",
+    "publish_commit": "a1260931315536e3aa1a24191e15d11f93d1cdae"
+  },
+  "source_url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+  "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+  "source": "Quanta Magazine",
+  "component": "daily",
+  "verification": "Live HTTP 200 verified on 2026-12-23."
+}
