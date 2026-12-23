@@ -4,6 +4,7 @@ tags: [journal]
 ---
 # Journal 文献精选
 <!-- AUTO:START -->
+- [[00-inbox/Journal/2026-12-19|2026-12-19 · 核苷修饰与治疗性 mRNA 化学：从逃逸 TLR 先天免疫、假尿苷提升翻译产能到 N1-甲基假尿苷诱导 +1 核糖体移码]] — 3 篇；精读 Thomas E Mulroney et al. 2024。
 - [[00-inbox/Journal/2026-12-18|2026-12-18 · 活细胞超分辨有机荧光染料化学：从近红外硅罗丹明 SiR、氮杂环丁烷 Janelia Fluor 到 3-取代精准微调]] — 3 篇；精读 Jonathan B Grimm et al. 2017。
 - [[00-inbox/Journal/2026-12-17|2026-12-17 · 跨膜蛋白与人工纳米孔的从头设计：从多跨膜螺旋束、高选择性 12/16 螺旋孔道到可逆折叠跨膜 β-桶]] — 3 篇；精读 Anastassia A Vorobieva et al. 2021。
 - [[00-inbox/Journal/2026-12-16|2026-12-16 · NMR 弛豫色散与蛋白质“不可见”激发态：从 CypA 内在集体运动、AdK 反应路径采样到 T4 溶菌酶瞬态结构求解]] — 3 篇；精读 Guillaume Bouvignies et al. 2011。
