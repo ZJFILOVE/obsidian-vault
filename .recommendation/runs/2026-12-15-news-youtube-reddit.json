@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "project": "news-youtube-reddit",
+  "date": "2026-12-15",
+  "operation_id": "news-youtube-reddit:2026-12-15",
+  "status": "passed_current_publication",
+  "recorded_at": "2026-12-23T03:20:38Z",
+  "backfill_note": "User-requested backfill of missed daily publications (2026-12-12..2026-12-23).",
+  "bundle": {
+    "path": ".recommendation/transactions/news-youtube-reddit/2026-12-15.json",
+    "plan_sha256": "724baa5a846cb0ab6da1f19a6f9c0e1ae8b59eabb2d7fc8789b8937f1ea207ea",
+    "bundle_sha256": "9c9afe817449f9051e3d97675b476b273d5ee353d1a28f62ad15a4ae4997abbf",
+    "prepare_commit": "84b8b51dc085db1e16f4f7035b1f10b6eee3efe0",
+    "publish_commit": "fdeec1dc828dcdf6121f41eb6740dfc6d9c17ed0"
+  },
+  "youtube_count": 5,
+  "reddit_count": 10,
+  "verification": {
+    "youtube": "Live verified via YouTube oEmbed (and watch page for batch B).",
+    "reddit": "original_post_verification: not_performed_user_waived (real search-resolved post URLs/IDs)."
+  }
+}
