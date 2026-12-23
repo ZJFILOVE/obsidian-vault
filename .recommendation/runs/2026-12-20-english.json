@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "project": "english",
+  "date": "2026-12-20",
+  "operation_id": "english:2026-12-20",
+  "status": "passed_current_publication",
+  "recorded_at": "2026-12-23T03:20:38Z",
+  "backfill_note": "User-requested backfill of missed daily publications (2026-12-12..2026-12-23).",
+  "bundle": {
+    "path": ".recommendation/transactions/english/2026-12-20.json",
+    "plan_sha256": "14af82b7f66f6d7c0354a32f257f00c25e769c0d0e671c3923c7d42ef1b9b081",
+    "bundle_sha256": "72f8ff2c153102d6d8715bd5ab07e078a1a48278be43158b2a99561457906f5a",
+    "prepare_commit": "4380b32be8992f9478267624e34f27d50b558267",
+    "publish_commit": "11d7b73fa9854639bdf48610d8fb24acf1ac04d6"
+  },
+  "source_url": "https://theconversation.com/is-the-un-still-fit-for-purpose-and-how-do-we-fix-it-297220",
+  "title": "Is the UN still fit for purpose, and how do we fix it?",
+  "source": "The Conversation",
+  "component": "weekly",
+  "verification": "Live HTTP 200 verified on 2026-12-23."
+}
