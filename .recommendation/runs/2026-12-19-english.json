@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "project": "english",
+  "date": "2026-12-19",
+  "operation_id": "english:2026-12-19",
+  "status": "passed_current_publication",
+  "recorded_at": "2026-12-23T03:20:38Z",
+  "backfill_note": "User-requested backfill of missed daily publications (2026-12-12..2026-12-23).",
+  "bundle": {
+    "path": ".recommendation/transactions/english/2026-12-19.json",
+    "plan_sha256": "94c0c7430eeea371c1748cd47c8abf324666813f9239ef6006fde6e8ab7b6a71",
+    "bundle_sha256": "b3555ea0058d7f47f20c82923855939316ad963ba2f77d6e2bed18980d213a4d",
+    "prepare_commit": "871165c3b655e7d5257026fc691f25cf30f6175d",
+    "publish_commit": "2fb04f0b8791aea3ced73689705749e7334f7f32"
+  },
+  "source_url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
+  "title": "How whole-brain models map our turbulent consciousness",
+  "source": "Aeon",
+  "component": "weekly",
+  "verification": "Live HTTP 200 verified on 2026-12-23."
+}
