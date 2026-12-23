@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "project": "english",
+  "date": "2026-12-22",
+  "operation_id": "english:2026-12-22",
+  "status": "passed_current_publication",
+  "recorded_at": "2026-12-23T03:20:38Z",
+  "backfill_note": "User-requested backfill of missed daily publications (2026-12-12..2026-12-23).",
+  "bundle": {
+    "path": ".recommendation/transactions/english/2026-12-22.json",
+    "plan_sha256": "026912b59ec2401c0d9c0a50c5d2e7fd4d8abdf295d557b240afdab8908a5d5e",
+    "bundle_sha256": "c4b11bde72cd4fb70a05df75c53a28636514275b0d9b48e17aa9ca7c02e5622e",
+    "prepare_commit": "31246049c77d62153b6939b5711e579331caa490",
+    "publish_commit": "6fbf5ab247821ebbc54844281acfef76389870fd"
+  },
+  "source_url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+  "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+  "source": "Ars Technica",
+  "component": "daily",
+  "verification": "Live HTTP 200 verified on 2026-12-23."
+}
