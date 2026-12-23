@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "project": "journal",
+  "date": "2026-12-12",
+  "operation_id": "journal:2026-12-12",
+  "status": "passed_current_publication",
+  "recorded_at": "2026-12-23T03:19:55Z",
+  "backfill_note": "User-requested backfill of missed daily publications (2026-12-12..2026-12-23).",
+  "bundle": {
+    "path": ".recommendation/transactions/journal/2026-12-12.json",
+    "plan_sha256": "d0bd052de4cfa707815ceccfc26e7bc2f3d541c0664ca559745205a1f8660860",
+    "bundle_sha256": "17005a655b02f103314f5bb49c94f7fd0824a4db68e83c337d3c393acb8214cc",
+    "prepare_commit": "7e0e46c0cc00708d1a02f22eefe16be99c5be794",
+    "publish_commit": "71e72c3f1e6253228286e4f6b66ad262867b4f66"
+  },
+  "theme": "冷冻电子断层扫描（Cryo-ET）与原位结构生物学：从核孔扩张收缩、细菌细胞原子级翻译到 AI 赋能 70 MDa 人源 NPC 建模",
+  "paper_count": 3,
+  "verification": "PubMed E-utilities + OpenAlex API live verified; Crossref returned HTTP 429 during backfill."
+}
