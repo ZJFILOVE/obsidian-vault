@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "project": "english",
+  "date": "2026-12-13",
+  "operation_id": "english:2026-12-13",
+  "status": "passed_current_publication",
+  "recorded_at": "2026-12-23T03:20:38Z",
+  "backfill_note": "User-requested backfill of missed daily publications (2026-12-12..2026-12-23).",
+  "bundle": {
+    "path": ".recommendation/transactions/english/2026-12-13.json",
+    "plan_sha256": "17ecebf5df0a3a43164f7efc936da377ded11a84db73f137a6001dd50d6ebaa1",
+    "bundle_sha256": "de223c2b5197c7be49dc6b8cd42dcffdcc0c2e71300a5cebf6c5e1b894511703",
+    "prepare_commit": "94145143ed7ed0f48f2c5f82e07c1fadc463c9a9",
+    "publish_commit": "97316da3bbe443555e018d80266433f07ae0bdd8"
+  },
+  "source_url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+  "title": "The AI Avalanche Continues to Sweep Over Math",
+  "source": "Quanta Magazine",
+  "component": "weekly",
+  "verification": "Live HTTP 200 verified on 2026-12-23."
+}
