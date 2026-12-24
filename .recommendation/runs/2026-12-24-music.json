@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "project": "music",
+  "date": "2026-12-24",
+  "operation_id": "music:2026-12-24",
+  "status": "passed_current_publication",
+  "recorded_at": "2026-12-24T03:23:32Z",
+  "backfill_note": "User-requested backfill (2026-12-12..2026-12-23) with all 6 Faye Wong 是名王菲 - EP vocal tracks and Western pop.",
+  "bundle": {
+    "path": ".recommendation/transactions/music/2026-12-24.json",
+    "plan_sha256": "12b5810d0b79aa1c767e868f0aaf2ad539d0cbf88e7530f7d0e6350a30fdbf73",
+    "bundle_sha256": "92661ff01a619eb900a15ee1c9b13628553b8944f2d0202e4e5beff4124f0295",
+    "prepare_commit": "9e7e6606615f6a811d74d549868ccb72f77dfd4d",
+    "stage1_commit": "7c22a4cb6e856e13e832bb70f30e3b4db63da6f2",
+    "stage2_commit": "cd9f6d876096eedbd4c42ce33fa4864f1e9c6243"
+  },
+  "checks": {
+    "mirror_check": "exact_bytes_matched_across_repos",
+    "storefront": "cn",
+    "track_count": 5
+  },
+  "verification": "全部 5 首曲目均已通过 itunes.apple.com/lookup?id=<ID>&country=cn 实时核验（resultCount == 1，艺人、曲名与专辑完全匹配）；已交叉比对 music_excluded.json 中的 excluded_song_ids 与 excluded_canonical_ids（0 重叠），并严格遵守 2026-12-17 至 2026-12-23 的 7 天艺人冷却规则。"
+}
