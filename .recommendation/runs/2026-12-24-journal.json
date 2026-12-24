@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "project": "journal",
+  "date": "2026-12-24",
+  "operation_id": "journal:2026-12-24",
+  "status": "passed_current_publication",
+  "recorded_at": "2026-12-24T03:23:32Z",
+  "backfill_note": "User-requested backfill of missed daily publications (2026-12-12..2026-12-23).",
+  "bundle": {
+    "path": ".recommendation/transactions/journal/2026-12-24.json",
+    "plan_sha256": "0c70b523b4d016e67052fbd6b4616e53f5fb13be3ec716727161d54d60f52b47",
+    "bundle_sha256": "1c11715aa7d32d2374a8b5adac46dde0acd7daaf458dece2fcefd05de5109233",
+    "prepare_commit": "8bad1cec74fa8dedd0baa8ea74c43d96ee8e644a",
+    "publish_commit": "ebf35c6d0540f0c12f78de1a0e0bdfa5544bbdfe"
+  },
+  "theme": "从头蛋白设计的原子级跨越：从首个全新人工球状折叠 Top7、理想蛋白折叠规则到仅凭靶点结构设计结合蛋白",
+  "paper_count": 3,
+  "verification": "PubMed E-utilities + OpenAlex API live verified; Crossref returned HTTP 429 during backfill."
+}
