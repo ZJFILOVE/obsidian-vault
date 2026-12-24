@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "project": "english",
+  "date": "2026-12-24",
+  "operation_id": "english:2026-12-24",
+  "status": "passed_current_publication",
+  "recorded_at": "2026-12-24T03:23:32Z",
+  "backfill_note": "User-requested backfill of missed daily publications (2026-12-12..2026-12-23).",
+  "bundle": {
+    "path": ".recommendation/transactions/english/2026-12-24.json",
+    "plan_sha256": "e629a3de32411999b6f91124f0dc7f96bf0bf54fdf52ad93ed97acf247dba486",
+    "bundle_sha256": "e10b23a6232ae6e41dc82779c70ca03a96c389f49aa2b69dd3660ff34fa1f074",
+    "prepare_commit": "eb2d122ec5d98722d45738e77f365936b37c761d",
+    "publish_commit": "b4d3face82b46676c9655becde56265d89b56905"
+  },
+  "source_url": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223",
+  "title": "Study may explain how the adult brain can learn new information quickly",
+  "source": "MIT News",
+  "component": "daily",
+  "verification": "Live HTTP 200 verified on 2026-12-23."
+}
